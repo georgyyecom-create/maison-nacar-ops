@@ -33,7 +33,7 @@
   endif
 -%}
 
-{% render 'zn-bar', text: S.bar_text, deadline: S.deadline_iso, tag: S.bar_tag, label: S.bar_label, after: S.bar_after %}
+{% render 'zn-bar', msgs: S.bar_msgs %}
 
 <header class="zn-head">
   <div class="zn-in zn-head__row">
@@ -81,10 +81,15 @@
         <span class="zc-price__b">{% render 'zn-money', cents: p2 %}</span>
         {%- if cmp2 > p2 -%}<s class="zc-price__s">{% render 'zn-money', cents: cmp2 %}</s>{%- endif -%}
         {%- if S.price_pill != blank -%}<span class="zc-price__pill">{{ S.price_pill }}</span>{%- endif -%}
-        <p class="zc-price__note"><b>2 masajeadores</b> con regalos y envío gratis: {% render 'zn-money', cents: per2 %} cada uno. Uno suelto: {% render 'zn-money', cents: v1.price %}.</p>
+        <p class="zc-price__note"><b>Por los 2 masajeadores</b> · {% render 'zn-money', cents: per2 %} cada uno</p>
       </div>
       {%- if S.xmas_line != blank and before_end -%}
-        <p class="zc-xmas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7c-1.5-3.5-6-3.5-5 0M12 7c1.5-3.5 6-3.5 5 0"/></svg><span>{{ S.xmas_line }}</span></p>
+        <div class="zc-xmas zn-dclock">
+          <p class="zc-xmas__t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7c-1.5-3.5-6-3.5-5 0M12 7c1.5-3.5 6-3.5 5 0"/></svg><span>{{ S.xmas_line }}</span></p>
+          <div class="zn-clock zc-xmas__clock" data-deadline="{{ S.deadline_iso }}" aria-label="Tiempo que queda">
+            <span><b data-u="d">--</b><i>días</i></span><span><b data-u="h">--</b><i>horas</i></span><span><b data-u="m">--</b><i>min</i></span><span><b data-u="s">--</b><i>seg</i></span>
+          </div>
+        </div>
       {%- endif -%}
 
       <div class="zn-offer zc-offer" id="oferta">
@@ -139,7 +144,7 @@
     </div>
   </section>
 
-  {%- if S.video != blank or request.design_mode -%}
+  {%- if S.show_video and S.video != blank -%}
   <section class="zc-sec zc-vid" id="video">
     <div class="zn-in zc-narrow">
       {%- if S.video_title != blank -%}<h2 class="zc-h2">{{ S.video_title }}</h2>{%- endif -%}
@@ -147,18 +152,14 @@
       <div class="zc-vid__box">
         {%- if S.video != blank -%}
           {{ S.video | video_tag: autoplay: true, loop: true, muted: true, controls: true, playsinline: true, preload: 'metadata', image_size: '900x' }}
-        {%- else -%}
-          {% render 'zn-img', label: 'Vídeo 9:16 · el masajeador real en uso (15–30 s). Súbelo en «Vídeo de la ficha»', ratio: '9/16' %}
-        {%- endif -%}
+{%- endif -%}
       </div>
     </div>
   </section>
   {%- endif -%}
 
-  <section class="zc-photo zn-in">
-    <div class="zc-photo__img">{% render 'zn-img', img: S.img_after, label: 'Foto tras los desplegables', ratio: '4/5' %}</div>
-  </section>
 
+  {%- if S.show_why -%}
   <section class="zc-sec zc-sec--tint">
     <div class="zn-in zc-narrow">
       <h2 class="zc-h2">{{ S.suena_title }}</h2>
@@ -178,7 +179,9 @@
       </div>
     </div>
   </section>
+  {%- endif -%}
 
+  {%- if S.show_test -%}
   <section class="zc-sec">
     <div class="zn-in zc-narrow">
       <h2 class="zc-h2">{{ S.test_title }}</h2>
@@ -192,6 +195,7 @@
       </div>
     </div>
   </section>
+  {%- endif -%}
 
   <section class="zc-sec zc-sec--tint">
     <div class="zn-in zc-split">
@@ -394,8 +398,14 @@
 .zc-bul li b{color:var(--zc-navy)}
 .zc-bul svg,.zc-chips svg{flex:none;width:22px;height:22px;margin-top:1px}
 .zc-bul svg circle,.zc-chips svg circle{fill:var(--zc-navy)}.zc-bul svg path,.zc-chips svg path{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.zc-xmas{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:10px 12px;border-radius:12px;background:#EAF3EE;color:#123A2C;font-size:15.5px;line-height:1.35}
-.zc-xmas svg{flex:none;width:24px;height:24px;fill:none;stroke:#B3202A;stroke-width:1.7;stroke-linejoin:round}
+.zc-xmas{margin:0 0 16px;padding:12px 14px;border-radius:14px;background:#F1F3F8;color:var(--zc-navy,#16244A)}
+.zc-xmas__t{display:flex;align-items:center;gap:10px;margin:0;font:800 17px/1.3 var(--zn-font)}
+.zc-xmas__t svg{flex:none;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.zc-xmas__clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.zc-xmas__clock span{display:flex;flex-direction:column;align-items:center;padding:7px 0 6px;border-radius:10px;background:#fff}
+.zc-xmas__clock b{font:800 24px/1 var(--zn-font);font-variant-numeric:tabular-nums;color:var(--zc-navy,#16244A)}
+.zc-xmas__clock i{margin-top:3px;font:600 12px/1 var(--zn-font);font-style:normal;color:#5B6170}
+.zc-xmas.is-over .zc-xmas__clock{display:none}
 .zc-value{margin-top:14px;padding:14px;border:1px solid #E3E7F0;border-radius:14px;background:#fff}
 .zc-value__h{margin:0 0 8px;font:800 16.5px/1.25 var(--zn-font);color:var(--zc-navy,#16244A)}
 .zc-value ul{display:grid;gap:8px;margin:0;padding:0;list-style:none}
@@ -686,6 +696,10 @@
   "settings": [
     { "type": "text", "id": "bar_text", "label": "Barra superior", "default": "Black Friday · Kit Cervical por 69,90 € · termina en" },
     { "type": "text", "id": "deadline_iso", "label": "Fecha límite real (ISO)", "default": "2026-12-16T23:59:00+01:00" },
+    { "type": "textarea", "id": "bar_msgs", "label": "Barra superior · mensajes (uno por línea, van rotando)", "default": "Pack Navidad: 2 por 69,90 €\nEnvío gratis en 2–4 días\nPagas al recibirlo, en efectivo\n30 días para probarlo en casa" },
+    { "type": "checkbox", "id": "show_video", "label": "Mostrar el vídeo", "default": false },
+    { "type": "checkbox", "id": "show_why", "label": "Mostrar «Por qué la nuca acaba cargada»", "default": false },
+    { "type": "checkbox", "id": "show_test", "label": "Mostrar la prueba de los kg", "default": false },
     { "type": "text", "id": "bar_tag", "label": "Barra superior · etiqueta (Navidad = colores de Navidad)", "default": "Navidad" },
     { "type": "text", "id": "bar_label", "label": "Barra superior · texto antes del reloj", "default": "Quedan" },
     { "type": "text", "id": "bar_after", "label": "Barra superior · texto cuando pasa la fecha", "default": "Envío gratis en el Pack Navidad · pagas al recibirlo" },

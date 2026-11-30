@@ -1,35 +1,35 @@
 {%- doc -%}
-  Barra superior de campaña con cuenta atrás real en una sola línea.
-  Al llegar la fecha, zn.js oculta el reloj (clase is-over) y se muestra el texto de después.
-  @param {string} text - Texto de la oferta
-  @param {string} deadline - Fecha límite real en ISO
-  @param {string} [tag] - Etiqueta de la campaña (ej. «Navidad»)
-  @param {string} [label] - Texto antes del reloj (ej. «Quedan»)
-  @param {string} [after] - Texto cuando ya ha pasado la fecha
+  Barra superior fina: un mensaje cada vez, rota sola cada 4 s y con flechas.
+  @param {string} msgs - Mensajes, uno por línea
 {%- enddoc -%}
-{%- liquid
-  assign msg = text | remove: 'Black Friday · ' | remove: 'Black Friday: ' | remove: ' · termina en' | remove: ' termina en' | strip
-  assign t = tag
-  if t == blank and text contains 'Black Friday'
-    assign t = 'Black Friday'
-  endif
--%}
-<div class="zn-bar{% if t == 'Navidad' %} zn-bar--xmas{% endif %}" role="region" aria-label="Oferta">
-  <p class="zn-bar__txt">{%- if t != blank -%}<span class="zn-bar__tag">{{ t }}</span>{%- endif -%}<span class="zn-bar__msg">{{ msg }}</span>{%- if after != blank -%}<span class="zn-bar__after">{{ after }}</span>{%- endif -%}</p>
-  <div class="zn-bar__time">
-    <span class="zn-bar__lbl">{{ label | default: 'Termina en' }}</span>
-    <div class="zn-clock" data-deadline="{{ deadline }}" aria-label="Tiempo que queda">
-      <span><b data-u="d">--</b><i>d</i></span><span><b data-u="h">--</b><i>h</i></span><span><b data-u="m">--</b><i>min</i></span><span><b data-u="s">--</b><i>s</i></span>
-    </div>
-  </div>
+{%- assign lines = msgs | newline_to_br | split: '<br />' -%}
+<div class="zn-ann" role="region" aria-label="Avisos">
+  <button type="button" class="zn-ann__arr" data-ann="-1" aria-label="Aviso anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12 5-5 5 5 5"/></svg></button>
+  <ul class="zn-ann__list" data-ann-list aria-live="off">
+    {%- assign n = 0 -%}
+    {%- for l in lines -%}{%- assign t = l | strip -%}{%- if t != blank -%}{%- assign n = n | plus: 1 -%}
+      <li class="zn-ann__it{% if n == 1 %} is-on{% endif %}">{{ t }}</li>
+    {%- endif -%}{%- endfor -%}
+  </ul>
+  <button type="button" class="zn-ann__arr" data-ann="1" aria-label="Aviso siguiente"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 5 5 5-5 5"/></svg></button>
 </div>
+<script>
+(function(){
+  var b=document.currentScript.previousElementSibling,l=b.querySelector('[data-ann-list]'),it=[].slice.call(l.children),i=0,iv;
+  if(it.length<2){b.querySelectorAll('[data-ann]').forEach(function(a){a.hidden=true});return;}
+  var go=function(d){it[i].classList.remove('is-on');i=(i+d+it.length)%it.length;it[i].classList.add('is-on');};
+  var start=function(){clearInterval(iv);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)iv=setInterval(function(){go(1)},4000);};
+  b.querySelectorAll('[data-ann]').forEach(function(a){a.addEventListener('click',function(){go(+a.dataset.ann);start();});});
+  start();
+})();
+</script>
 <style>
-.zn-bar__after{display:none}
-.zn-bar.is-over .zn-bar__msg{display:none}
-.zn-bar.is-over .zn-bar__after{display:inline}
-.zn-bar--xmas{background:#123A2C}
-.zn-bar--xmas .zn-bar__tag{color:#fff;background:#B3202A;padding:5px 9px;border-radius:6px;font-size:12.5px;letter-spacing:.12em}
-.zn-bar--xmas .zn-bar__lbl{color:#C9DCD3}
-.zn-bar--xmas .zn-clock span{background:#0B2A1F;border-color:#2C5A48}
-.zn-bar--xmas .zn-clock i{color:#A9C4B8}
+.zn-ann{display:flex;align-items:center;height:38px;background:var(--zc-navy,#16244A);color:#fff}
+.zn-ann__list{position:relative;flex:1;height:38px;margin:0;padding:0;list-style:none;overflow:hidden}
+.zn-ann .zn-ann__it{position:absolute;inset:0;display:flex;opacity:0;transform:translateY(6px);transition:opacity .3s ease,transform .3s ease;align-items:center;justify-content:center;padding:0 4px;font:700 14.5px/1.2 var(--zn-font);color:#fff;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zn-ann .zn-ann__it.is-on{opacity:1;transform:none}
+.zn-ann__it b{color:#fff}
+@media (prefers-reduced-motion:reduce){.zn-ann .zn-ann__it{transition:none}}
+.zn-ann__arr{flex:none;width:36px;height:38px;display:grid;place-items:center;border:0;background:none;color:#fff;cursor:pointer;opacity:.75}
+.zn-ann__arr svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 </style>
