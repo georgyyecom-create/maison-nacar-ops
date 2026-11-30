@@ -1,21 +1,35 @@
 {%- doc -%}
-  Barra superior de oferta con cuenta atrás real en una sola línea.
-  @param {string} text - Texto de la oferta (se le quita «Black Friday ·» y «· termina en»)
+  Barra superior de campaña con cuenta atrás real en una sola línea.
+  Al llegar la fecha, zn.js oculta el reloj (clase is-over) y se muestra el texto de después.
+  @param {string} text - Texto de la oferta
   @param {string} deadline - Fecha límite real en ISO
+  @param {string} [tag] - Etiqueta de la campaña (ej. «Navidad»)
+  @param {string} [label] - Texto antes del reloj (ej. «Quedan»)
+  @param {string} [after] - Texto cuando ya ha pasado la fecha
 {%- enddoc -%}
 {%- liquid
   assign msg = text | remove: 'Black Friday · ' | remove: 'Black Friday: ' | remove: ' · termina en' | remove: ' termina en' | strip
-  assign is_bf = false
-  if text contains 'Black Friday'
-    assign is_bf = true
+  assign t = tag
+  if t == blank and text contains 'Black Friday'
+    assign t = 'Black Friday'
   endif
 -%}
-<div class="zn-bar" role="region" aria-label="Oferta">
-  <p class="zn-bar__txt">{%- if is_bf -%}<span class="zn-bar__tag">Black Friday</span>{%- endif -%}<span class="zn-bar__msg">{{ msg }}</span></p>
+<div class="zn-bar{% if t == 'Navidad' %} zn-bar--xmas{% endif %}" role="region" aria-label="Oferta">
+  <p class="zn-bar__txt">{%- if t != blank -%}<span class="zn-bar__tag">{{ t }}</span>{%- endif -%}<span class="zn-bar__msg">{{ msg }}</span>{%- if after != blank -%}<span class="zn-bar__after">{{ after }}</span>{%- endif -%}</p>
   <div class="zn-bar__time">
-    <span class="zn-bar__lbl">Termina en</span>
+    <span class="zn-bar__lbl">{{ label | default: 'Termina en' }}</span>
     <div class="zn-clock" data-deadline="{{ deadline }}" aria-label="Tiempo que queda">
       <span><b data-u="d">--</b><i>d</i></span><span><b data-u="h">--</b><i>h</i></span><span><b data-u="m">--</b><i>min</i></span><span><b data-u="s">--</b><i>s</i></span>
     </div>
   </div>
 </div>
+<style>
+.zn-bar__after{display:none}
+.zn-bar.is-over .zn-bar__msg{display:none}
+.zn-bar.is-over .zn-bar__after{display:inline}
+.zn-bar--xmas{background:#123A2C}
+.zn-bar--xmas .zn-bar__tag{color:#fff;background:#B3202A;padding:5px 9px;border-radius:6px;font-size:12.5px;letter-spacing:.12em}
+.zn-bar--xmas .zn-bar__lbl{color:#C9DCD3}
+.zn-bar--xmas .zn-clock span{background:#0B2A1F;border-color:#2C5A48}
+.zn-bar--xmas .zn-clock i{color:#A9C4B8}
+</style>

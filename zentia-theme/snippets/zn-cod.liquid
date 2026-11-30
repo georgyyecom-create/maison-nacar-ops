@@ -16,7 +16,6 @@
 <button type="button" class="zn-cod-btn" data-cod-open aria-haspopup="dialog">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
   <span class="zn-cod-btn__t">{{ s.cod_cta | default: 'Pedir y pagar al recibirlo' }}<small>Sin adelantar nada · en efectivo</small></span>
-  <b data-cod-price>{% render 'zn-money', cents: p2 %}</b>
 </button>
 {%- else -%}
 <div class="zn-cod" id="pedido" data-cod hidden data-endpoint="{{ s.cod_endpoint | escape }}" data-wa="{{ s.wa_number }}" data-p2="{% render 'zn-money', cents: p2 %}" data-p1="{% render 'zn-money', cents: one_total %}" data-v2="{{ p2 | divided_by: 100.0 }}" data-v1="{{ one_total | divided_by: 100.0 }}">
@@ -38,7 +37,7 @@
 
         <fieldset class="zn-cod__packs">
           <legend>Tu pedido</legend>
-          <label class="zn-cod__pk"><input type="radio" name="pack" value="2" checked><span><b>Kit Cervical · 2 masajeadores</b><small>+ almohadilla de gel de regalo · envío gratis</small></span><em>{% render 'zn-money', cents: p2 %}</em></label>
+          <label class="zn-cod__pk"><input type="radio" name="pack" value="2" checked><span><b>{{ s.unit2 | default: 'Pack Navidad' }} · 2 masajeadores</b><small>+ almohadilla de gel de regalo · envío gratis</small></span><em>{% render 'zn-money', cents: p2 %}</em></label>
           <label class="zn-cod__pk"><input type="radio" name="pack" value="1"><span><b>1 masajeador</b><small>{% render 'zn-money', cents: v1.price %} + {% render 'zn-money', cents: ship1 %} de envío</small></span><em>{% render 'zn-money', cents: one_total %}</em></label>
         </fieldset>
 
@@ -98,7 +97,7 @@
     if(!f.checkValidity()){var bad=f.querySelector(':invalid');showErr(bad&&bad.name==='cp'?'Revisa el código postal (solo península y Baleares).':bad&&bad.name==='privacidad'?'Marca la casilla de privacidad para continuar.':'Revisa los datos marcados: falta alguno o no es correcto.');if(bad)bad.focus({preventScroll:true});return;}
     if(f.web.value)return;
     var two=pack()===2,total=two?box.dataset.p2:box.dataset.p1;
-    var d={pedido:two?'Kit Cervical: 2 masajeadores + almohadilla de gel (regalo), envío gratis':'1 masajeador + envío',total:total,
+    var d={pedido:two?'Pack Navidad: 2 masajeadores + almohadilla de gel (regalo), envío gratis':'1 masajeador + envío',total:total,
       nombre:f.nombre.value.trim(),telefono:f.telefono.value.trim(),direccion:f.direccion.value.trim(),cp:f.cp.value.trim(),
       poblacion:f.poblacion.value.trim(),provincia:f.provincia.value,email:f.email.value.trim(),notas:f.notas.value.trim(),
       origen:location.search.slice(0,300)};

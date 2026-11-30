@@ -2,6 +2,17 @@
   assign S = section.settings
   assign p2 = S.pack2_cents | default: 6990
   assign v1 = product.selected_or_first_available_variant
+  assign per2 = p2 | divided_by: 2
+  assign cmp2 = 0
+  if S.show_compare and v1.compare_at_price > v1.price
+    assign cmp2 = v1.compare_at_price | times: 2
+  endif
+  assign now_s = 'now' | date: '%s' | plus: 0
+  assign end_s = S.deadline_iso | date: '%s' | plus: 0
+  assign before_end = true
+  if end_s > 0 and now_s > end_s
+    assign before_end = false
+  endif
   assign review_blocks = section.blocks | where: 'type', 'review'
   assign rv_n = 0
   assign rv_sum = 0
@@ -22,7 +33,7 @@
   endif
 -%}
 
-{% render 'zn-bar', text: S.bar_text, deadline: S.deadline_iso %}
+{% render 'zn-bar', text: S.bar_text, deadline: S.deadline_iso, tag: S.bar_tag, label: S.bar_label, after: S.bar_after %}
 
 <header class="zn-head">
   <div class="zn-in zn-head__row">
@@ -67,12 +78,14 @@
         {%- endif -%}{%- endfor -%}
       </ul>
       <div class="zc-price">
-        {%- assign kper = p2 | divided_by: 2 -%}{%- assign koff = v1.price | minus: kper | times: 100.0 | divided_by: v1.price | round -%}
-        <span class="zc-price__b">{% render 'zn-money', cents: kper %}<small>/ud</small></span>
-        <s class="zc-price__s">{% render 'zn-money', cents: v1.price %}</s>
-        <span class="zc-price__pill">−{{ koff }} % en el kit</span>
-        <p class="zc-price__note">Precio por masajeador en el Kit Cervical: 2 unidades, regalos y envío gratis.</p>
+        <span class="zc-price__b">{% render 'zn-money', cents: p2 %}</span>
+        {%- if cmp2 > p2 -%}<s class="zc-price__s">{% render 'zn-money', cents: cmp2 %}</s>{%- endif -%}
+        {%- if S.price_pill != blank -%}<span class="zc-price__pill">{{ S.price_pill }}</span>{%- endif -%}
+        <p class="zc-price__note"><b>2 masajeadores</b> con regalos y envío gratis: {% render 'zn-money', cents: per2 %} cada uno. Uno suelto: {% render 'zn-money', cents: v1.price %}.</p>
       </div>
+      {%- if S.xmas_line != blank and before_end -%}
+        <p class="zc-xmas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7c-1.5-3.5-6-3.5-5 0M12 7c1.5-3.5 6-3.5 5 0"/></svg><span>{{ S.xmas_line }}</span></p>
+      {%- endif -%}
 
       <div class="zn-offer zc-offer" id="oferta">
         {%- form 'product', product, id: 'zn-form', class: 'zn-form' -%}
@@ -81,7 +94,7 @@
           {% render 'zn-cod', product: product, s: S, part: 'btn' %}
           <p class="zc-or">o, si prefieres pagar ya</p>
           <button type="submit" class="zn-btn zn-btn--buy zc-card-btn" data-buy>
-            <span class="zc-cb"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/></svg><span class="zc-cb__t">{{ S.cta }}<small>Pago seguro y al instante</small></span><b data-buy-price>{% render 'zn-money', cents: p2 %}</b></span>
+            <span class="zc-cb"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/></svg><span class="zc-cb__t">{{ S.cta }}<small>Pago seguro y al instante</small></span></span>
           </button>
         {%- endform -%}
         <div class="zn-pay"><div class="zn-pay__icons">{%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag: class: 'zn-pay__i' }}{%- endfor -%}</div></div>
@@ -90,6 +103,17 @@
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><span><b>Pagas al recibirlo</b> en efectivo</span></li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg><span><b>30 días</b> de prueba</span></li>
         </ul>
+        {%- assign vitems = S.value_items | newline_to_br | split: '<br />' -%}
+        {%- if S.value_title != blank and S.value_items != blank -%}
+        <div class="zc-value">
+          <p class="zc-value__h">{{ S.value_title }}</p>
+          <ul>
+            {%- for it in vitems -%}{%- assign parts = it | strip | split: '|' -%}{%- if parts[0] != blank -%}
+              <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="m6 10.4 2.6 2.6L14 7.6"/></svg><span><b>{{ parts[0] | strip }}</b>{%- if parts[1] != blank %} {{ parts[1] | strip }}{%- endif -%}</span></li>
+            {%- endif -%}{%- endfor -%}
+          </ul>
+        </div>
+        {%- endif -%}
         {%- if S.wa_number != blank -%}<a class="zn-wa-line" href="https://wa.me/{{ S.wa_number }}?text={{ S.wa_text | url_encode }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span>¿Dudas? <b>Escríbenos por WhatsApp</b></span></a>{%- endif -%}
       </div>
 
@@ -114,6 +138,22 @@
       </div>
     </div>
   </section>
+
+  {%- if S.video != blank or request.design_mode -%}
+  <section class="zc-sec zc-vid" id="video">
+    <div class="zn-in zc-narrow">
+      {%- if S.video_title != blank -%}<h2 class="zc-h2">{{ S.video_title }}</h2>{%- endif -%}
+      {%- if S.video_text != blank -%}<p class="zc-p">{{ S.video_text }}</p>{%- endif -%}
+      <div class="zc-vid__box">
+        {%- if S.video != blank -%}
+          {{ S.video | video_tag: autoplay: true, loop: true, muted: true, controls: true, playsinline: true, preload: 'metadata', image_size: '900x' }}
+        {%- else -%}
+          {% render 'zn-img', label: 'Vídeo 9:16 · el masajeador real en uso (15–30 s). Súbelo en «Vídeo de la ficha»', ratio: '9/16' %}
+        {%- endif -%}
+      </div>
+    </div>
+  </section>
+  {%- endif -%}
 
   <section class="zc-photo zn-in">
     <div class="zc-photo__img">{% render 'zn-img', img: S.img_after, label: 'Foto tras los desplegables', ratio: '4/5' %}</div>
@@ -354,6 +394,17 @@
 .zc-bul li b{color:var(--zc-navy)}
 .zc-bul svg,.zc-chips svg{flex:none;width:22px;height:22px;margin-top:1px}
 .zc-bul svg circle,.zc-chips svg circle{fill:var(--zc-navy)}.zc-bul svg path,.zc-chips svg path{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.zc-xmas{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:10px 12px;border-radius:12px;background:#EAF3EE;color:#123A2C;font-size:15.5px;line-height:1.35}
+.zc-xmas svg{flex:none;width:24px;height:24px;fill:none;stroke:#B3202A;stroke-width:1.7;stroke-linejoin:round}
+.zc-value{margin-top:14px;padding:14px;border:1px solid #E3E7F0;border-radius:14px;background:#fff}
+.zc-value__h{margin:0 0 8px;font:800 16.5px/1.25 var(--zn-font);color:var(--zc-navy,#16244A)}
+.zc-value ul{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.zc-value li{display:flex;gap:9px;align-items:flex-start;font-size:15px;line-height:1.4;color:#2B3040}
+.zc-value li svg{flex:none;width:18px;height:18px;margin-top:2px}
+.zc-value li svg circle{fill:#E8F4EC}.zc-value li svg path{fill:none;stroke:#1E7A4D;stroke-width:1.8}
+.zc-value li b{color:#16181D}
+.zc-vid__box{max-width:380px;margin:16px auto 0;border-radius:20px;overflow:hidden;background:#0B0B0D}
+.zc-vid__box video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
 .zc-price{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:6px 0 14px;border-bottom:1px solid #E3E7F0;margin-bottom:12px}
 .zc-price__b{font:800 34px/1 var(--zn-font);color:var(--zc-navy)}
 .zc-price__pill{background:var(--zc-navy);color:#fff;font:800 13px/1 var(--zn-font);letter-spacing:.06em;text-transform:uppercase;padding:8px 11px;border-radius:999px}
@@ -634,7 +685,20 @@
   "class": "zn-root",
   "settings": [
     { "type": "text", "id": "bar_text", "label": "Barra superior", "default": "Black Friday · Kit Cervical por 69,90 € · termina en" },
-    { "type": "text", "id": "deadline_iso", "label": "Fecha límite real (ISO)", "default": "2026-11-30T23:59:00+01:00" },
+    { "type": "text", "id": "deadline_iso", "label": "Fecha límite real (ISO)", "default": "2026-12-16T23:59:00+01:00" },
+    { "type": "text", "id": "bar_tag", "label": "Barra superior · etiqueta (Navidad = colores de Navidad)", "default": "Navidad" },
+    { "type": "text", "id": "bar_label", "label": "Barra superior · texto antes del reloj", "default": "Quedan" },
+    { "type": "text", "id": "bar_after", "label": "Barra superior · texto cuando pasa la fecha", "default": "Envío gratis en el Pack Navidad · pagas al recibirlo" },
+    { "type": "text", "id": "xmas_line", "label": "Línea de Navidad bajo el precio (se oculta al pasar la fecha)", "default": "Llega antes de Nochebuena si lo pides antes del 16 de diciembre" },
+    { "type": "checkbox", "id": "show_compare", "label": "Mostrar precio tachado", "info": "Usa el «Precio de comparación» del producto. Solo si es el precio más bajo que has cobrado en los 30 días anteriores (regla Ómnibus).", "default": false },
+    { "type": "checkbox", "id": "show_stock", "label": "Mostrar unidades que quedan (stock real)", "info": "Lee el inventario de Shopify. Solo aparece cuando quedan las unidades indicadas abajo o menos.", "default": true },
+    { "type": "number", "id": "stock_max", "label": "Mostrar el stock cuando queden esta cantidad o menos", "default": 30 },
+    { "type": "text", "id": "stock_text", "label": "Texto del stock", "default": "Stock para Navidad:" },
+    { "type": "text", "id": "value_title", "label": "Por qué cuesta lo que cuesta · título", "default": "Qué pagas con tu masajeador" },
+    { "type": "textarea", "id": "value_items", "label": "Por qué cuesta lo que cuesta · líneas (Negrita|resto)", "default": "6 cabezales y calor|que cubren toda la nuca.\nSin cables|batería recargable por USB.\nDesde España|llega en 2–4 días y lo pagas al recibirlo.\n30 días de prueba|si no te convence, te devolvemos el dinero." },
+    { "type": "video", "id": "video", "label": "Vídeo de la ficha (9:16)" },
+    { "type": "text", "id": "video_title", "label": "Vídeo · título", "default": "Míralo funcionar" },
+    { "type": "text", "id": "video_text", "label": "Vídeo · texto" },
     { "type": "text", "id": "tagline", "label": "Lema bajo la marca", "default": "Descanso y bienestar" },
     { "type": "text", "id": "sub_text", "label": "Franja bajo la cabecera", "default": "Pago contra reembolso" },
     { "type": "checkbox", "id": "show_reviews", "label": "Mostrar reseñas y estrellas (solo reales)", "default": false },

@@ -1,5 +1,7 @@
 {%- doc -%}
-  Packs del masajeador (estilo Serenium): precio por unidad grande, total abajo y en el botón.
+  Packs del masajeador: precio total grande y precio por unidad debajo.
+  Tachado solo con el interruptor s.show_compare y un «Precio de comparación» real en la variante (Ómnibus).
+  Stock real (variante) solo con s.show_stock y si quedan s.stock_max o menos.
   Kit (2 uds + regalos + envío gratis) primero y marcado; 1 unidad con envío.
   El precio del kit lo aplica un descuento automático de Shopify; el regalo lo añade zn.js (data-gift).
   @param {object} product - Producto
@@ -19,6 +21,11 @@
   if gift and gift.price > 0
     assign gift_id = gift.variants.first.id
   endif
+  assign cmp1 = 0
+  if s.show_compare and v1.compare_at_price > v1.price
+    assign cmp1 = v1.compare_at_price
+  endif
+  assign cmp2 = cmp1 | times: 2
   assign img = product.featured_image
   assign img2 = s.img_pack2 | default: product.featured_image
   assign img1 = s.img_pack1 | default: product.featured_image
@@ -40,7 +47,7 @@
       <span class="zn-pack__radio" aria-hidden="true"></span>
       <span class="zn-pk__img">{%- if img2 -%}{{ img2 | image_url: width: 200 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}{%- if s.img_pack2 == blank -%}<i>×2</i>{%- endif -%}</span>
       <span class="zn-pk__name"><b>{{ s.unit2 }}</b>{%- if ngifts > 0 -%}<em class="zn-pk__gifts">+{{ ngifts }} regalos gratis</em>{%- endif -%}<small>{{ s.unit2_sub }}</small></span>
-      <span class="zn-pk__price"><b>{% render 'zn-money', cents: per2 %}<small>c/u</small></b><s title="Precio de uno suelto">{% render 'zn-money', cents: v1.price %}</s></span>
+      <span class="zn-pk__price"><b>{% render 'zn-money', cents: p2 %}</b>{%- if cmp2 > p2 -%}<s>{% render 'zn-money', cents: cmp2 %}</s>{%- endif -%}<small class="zn-pk__per">{% render 'zn-money', cents: per2 %} cada uno</small></span>
     </span>
     <span class="zn-pk__list">
       <span class="zn-pk__li"><span class="zn-pk__ic">{%- if img -%}{{ img | image_url: width: 80 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span><span>2 masajeadores con calor</span><em>×2</em></span>
@@ -48,7 +55,7 @@
       {%- if s.guide_name != blank -%}<span class="zn-pk__li"><span class="zn-pk__ic zn-pk__ic--doc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><span>{{ s.guide_name }}</span><em class="is-gift">Gratis</em></span>{%- endif -%}
       <span class="zn-pk__li"><span class="zn-pk__ic zn-pk__ic--doc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><span>Envío en 2–4 días</span><em class="is-gift">Gratis</em></span>
     </span>
-    <span class="zn-pk__save">Total {% render 'zn-money', cents: p2 %} por los 2 · regalos y envío incluidos</span>
+    <span class="zn-pk__save">Ahorras {% render 'zn-money', cents: save2 %} frente a 2 sueltos · regalos y envío incluidos</span>
   </label>
   <label class="zn-pack zn-pk zn-pk--one" data-qty="1" data-price="{% render 'zn-money', cents: v1.price %}">
     <input type="radio" name="pack" value="1">
@@ -56,11 +63,18 @@
       <span class="zn-pack__radio" aria-hidden="true"></span>
       <span class="zn-pk__img">{%- if img1 -%}{{ img1 | image_url: width: 200 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span>
       <span class="zn-pk__name"><b>{{ s.unit1 }}</b><small>+ {% render 'zn-money', cents: ship1 %} de envío · sin regalos</small></span>
-      <span class="zn-pk__price"><b>{% render 'zn-money', cents: v1.price %}</b></span>
+      <span class="zn-pk__price"><b>{% render 'zn-money', cents: v1.price %}</b>{%- if cmp1 > 0 -%}<s>{% render 'zn-money', cents: cmp1 %}</s>{%- endif -%}</span>
     </span>
   </label>
 </div>
 <p class="zn-pk__nudge"><b>Por solo {% render 'zn-money', cents: extra %} más</b> que uno suelto con su envío, te llevas otro masajeador para regalar{% if gift_id != '' %}, la almohadilla de gel{% endif %}{% if s.guide_name != blank %}, la guía{% endif %} y el envío gratis.</p>
+{%- liquid
+  assign stock = v1.inventory_quantity | default: 0
+  assign smax = s.stock_max | default: 30
+-%}
+{%- if s.show_stock and v1.inventory_management != blank and stock > 0 and stock <= smax -%}
+  <p class="zn-pk__stock"><i aria-hidden="true"></i><span><b>{{ s.stock_text | default: 'Stock para Navidad:' }}</b> quedan {{ stock }} unidades</span></p>
+{%- endif -%}
 {%- if s.frame_text != blank -%}<p class="zn-pk__frame">{{ s.frame_text }}</p>{%- endif -%}
 <style>
 .zn-packs--m{display:grid;gap:16px;margin-top:10px}
@@ -80,6 +94,10 @@
 .zn-pk__price b{display:block;font:800 22px/1 var(--zn-font);color:var(--zn-navy);white-space:nowrap}
 .zn-pk__price b small{font-size:13px;font-weight:700;margin-left:2px;color:#5B6170}
 .zn-pk__price s{display:block;font-size:14px;color:#8A90A0;margin-top:4px}
+.zn-pk__per{display:block;margin-top:4px;font:700 13.5px/1.2 var(--zn-font);color:#4A5066;white-space:nowrap}
+.zn-pk__stock{display:flex;align-items:center;gap:9px;margin:12px 0 0;padding:9px 12px;border-radius:10px;background:#FDECEC;color:#7A1A1F;font-size:15px;line-height:1.3}
+.zn-pk__stock i{flex:none;width:9px;height:9px;border-radius:50%;background:#D22B33;box-shadow:0 0 0 4px rgba(210,43,51,.18)}
+.zn-pk__stock b{color:#7A1A1F}
 .zn-pk__list{display:grid;gap:8px;margin-top:12px;padding-top:12px;border-top:1px dashed #D7DCE6}
 .zn-pk__li{display:flex;align-items:center;gap:10px;font-size:15.5px;line-height:1.35;color:#16181D}
 .zn-pk__li>span:nth-child(2){flex:1;min-width:0}
@@ -103,6 +121,7 @@
 .zn-pk__img{width:52px;height:52px}
 .zn-pk__price{grid-column:3;text-align:left;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px}
 .zn-pk__price s{margin-top:0}
+.zn-pk__per{flex-basis:100%;margin-top:0}
 .zn-pk__name b{font-size:17px}
 .zn-pk--one .zn-pk__price b{font-size:18px}
 .zn-pk__li{font-size:15px;gap:8px}
