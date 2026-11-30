@@ -110,6 +110,7 @@ Black Friday 27-nov · Cyber Monday 30-nov · último pedido para Navidad 14-dic
 | Conversión de la ficha | `cro` | `cro-ficha` (reglas propias de la tienda), `popups`, `ecommerce-checkout-optimization` (solo el checkout), `ab-testing` |
 | Oferta y precio | `offers` | `pricing`, `marketing-psychology:price-framing`, `marketing-psychology:dark-pattern-check` (legalidad de urgencia, stock y tachados) |
 | Textos | `copywriting` (escribir) | `copy-editing` (pulir), `marketing-psychology:persuasion-audit` |
+| Montaje de vídeo | `hyperframes` (instalada el 30-nov, oficial de HeyGen; CLI `npx hyperframes`, v0.10.2) | `hyperframes-cli`, `hyperframes-registry` (bloques de subtítulos, títulos y transiciones), `media-use` (música, efectos de sonido de Openverse con licencia CC, voces), `reverse-any-video` (rehacer el montaje de un anuncio de la competencia), `ad-creative` (guía de vídeo vertical) |
 | Anuncios | `ads` / `ads-meta` | `ad-creative`, `ads-math`, `ads-budget`, `video`, `diagnostico-anuncios`; `creativos` (reglas propias de creativos de la tienda activa) |
 | Competencia | `competencia` | `reverse-engineer-marketing`, `apify-ultimate-scraper` |
 | Buscar producto | `dropshipping-product-research` | — |
