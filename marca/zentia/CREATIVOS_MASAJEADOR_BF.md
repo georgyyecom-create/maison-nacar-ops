@@ -126,3 +126,40 @@ Descripción: «2 por 69,90 € · Hasta el 30»
 - Hechos (en `marca/zentia/ads/masajeador/`, 4:5 y 9:16): **post-it regalo**, **6 vs 2**, **pizarra**, **3D «Así trabaja en tu nuca»** (sustituye a «miedos», decisión del dueño; «miedos» queda guardado de reserva). Carta del fundador: descartada.
 - 3D: vista de perfil, el masajeador puesto bien, 6 cabezales en la nuca con brillo de calor; sin antes/después, sin rojo ni dolor (el dueño pidió un antes/después «para que Meta no se entere»: rechazado, riesgo para la cuenta).
 - Textos del 3D: «Así se coloca: las puntas sobre los hombros y los 6 cabezales en la nuca. Calor suave y masaje 15 minutos, en el sofá. 2 por 69,90 € con envío gratis, pagas al recibirlo.» · Títulos: «Así trabaja en tu nuca» / «6 cabezales, calor suave» · Descripción: «Pagas al recibirlo».
+
+---
+
+## Navidad (2-dic): vídeo A + 2 estáticos 9:16
+**De dónde sale cada uno (sin inventar):**
+- **Vídeo A «POV madre»** (`video-v1/ZN_video_A_pov-madre.mp4`).
+- **ZN_postit_navidad:** el post-it fue el anuncio con el **clic más barato** de la campaña BF (1,32 €, 15 de 30 clics).
+- **ZN_oferta_navidad:** formato «oferta delante», el que más gasto acumula en el informe de Motion 2026. El precio va en el anuncio (Confect: +10 % de conversión, −16 % de CTR: filtra curiosos). «Paga al recibirlo» en el titular, como Rogue. Usa la misma foto de cierre que el vídeo.
+
+### ZN_postit_navidad_9x16 (Gemini: adjuntar `hoja-masajeador.png`)
+```
+Photorealistic close-up phone photo, vertical 9:16. A wooden kitchen table in a Spanish home on a winter evening, warm light, a small Christmas tree with warm lights softly out of focus in the background. On the table: two identical white neck massagers lying next to an open navy-blue gift box with a white ribbon. The neck massagers must match the attached product reference sheet EXACTLY: white U-shaped shell, dark grey inside, 6 round metal heads in two rows of 3, the lower arm pointing down. Same shape and size in both; do not change the number of heads.
+A bright yellow square sticky note is stuck on the lid of the box, written by hand with a black marker in casual handwriting, perfectly legible, in Spanish, exactly these 4 lines:
+"Mamá: uno para ti
+y otro para mí.
+2 por 69,90 €
+Se paga al cartero"
+Next to it, a smaller pink sticky note in the same handwriting: "Llega antes de Nochebuena".
+Keep the top 14% and the bottom 20% of the image free of any text (only table and background there). No other text, no logos, no price tags, no stars. Natural phone-photo look, slight grain, not a studio render.
+```
+- Texto 1: «Este año, el regalo de tu madre se paga al cartero. 2 masajeadores de cuello con calor: uno para ella y otro para ti, por 69,90 € con envío gratis desde España. Llega antes de Nochebuena si lo pides antes del 16.»
+- Texto 2: «¿Qué le regalas a quien dice que no quiere nada? 15 minutos de calor en la nuca cada noche. 2 por 69,90 €, pagas al recibirlo.»
+- Títulos: «2 por 69,90 € · Pagas al recibir» / «El regalo para tu madre»
+- Descripción: «Envío gratis desde España»
+
+### ZN_oferta_navidad_9x16 (Gemini: adjuntar la foto de cierre de las dos con los masajeadores + `hoja-masajeador.png`)
+```
+Edit the FIRST attached image. Keep EVERYTHING in the photo exactly the same: the same two women, faces, smiles, clothes, the two neck massagers in their hands, the sofa, the Christmas tree, the mugs and the lighting. Do not change or add anything in the photo. The neck massagers must match the SECOND attached product reference sheet (6 metal heads in two rows of 3).
+Only add text, as a clean bold sans-serif in white with a soft dark shadow, perfectly spelled, in Spanish, centred:
+- Upper part (on the wall above their heads, below the top 14%): "Pack Navidad" (medium), then very large: "2 por 69,90 €", then medium: "Uno para tu madre, otro para ti".
+- Lower part (over the coffee table, above the bottom 20%): a navy rounded box with white text: "Pagas al recibirlo · Envío gratis", and below it, smaller: "Llega antes de Nochebuena".
+Keep the top 14% and the bottom 20% of the image free of text. Vertical 9:16. No other text, no logos, no stars, no reviews.
+```
+- Texto 1: «Pack Navidad: 2 masajeadores de cuello con calor por 69,90 €. Uno para tu madre y otro para ti. Envío gratis desde España, pagas al cartero cuando lo tienes en la mano. Pide antes del 16 y llega antes de Nochebuena.»
+- Texto 2: «Sin tarjeta y sin adelantar nada: lo pagas cuando llega. 2 por 69,90 €, envío gratis.»
+- Títulos: «2 por 69,90 € · Paga al recibirlo» / «Pack Navidad para tu madre»
+- Descripción: «Llega antes de Nochebuena»
