@@ -1,6 +1,6 @@
 import subprocess, os, json
 from PIL import ImageFont
-W=os.path.dirname(os.path.abspath(__file__)); S=f"{W}/src"; O=f"{W}/out2"; T=f"{W}/txt2"; V=f"{W}/voz"
+W=os.path.dirname(os.path.abspath(__file__)); S=f"{W}/src"; O=f"{W}/out3"; T=f"{W}/txt3"; V=f"{W}/voz2"
 os.makedirs(O,exist_ok=True); os.makedirs(T,exist_ok=True)
 F="/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 def run(c): subprocess.run(c,check=True)
@@ -36,7 +36,7 @@ P={
  "b2":("clip2.mp4",0.0,"v2b","Así carga tu cuello\ncuando miras el móvil:\nhasta 27 kg",7.0),
  "a3":("clip3.mp4",0.1,"v3","Este año, no le regales\notra bata",3.8),
  "c3":("clip3.mp4",0.1,"v3c","El regalo que tu madre\nSÍ va a usar",3.8),
- "a4":("clip4.mp4",0.0,"v4","6 cabezales + calor\n15 min en el sofá",3.9),
+ "a4":("clip4.mp4",0.0,"v4","6 cabezales + calor\n15 min en el sofá",3.92),
  "a5":("clip5.mp4",0.1,"v5","Pack Navidad:\n1 para ella + 1 para ti",3.8),
 }
 D={}
