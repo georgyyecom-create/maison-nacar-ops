@@ -144,15 +144,16 @@
     </div>
   </section>
 
-  {%- if S.show_video and S.video != blank -%}
+  {%- if S.video != blank or request.design_mode -%}
   <section class="zc-sec zc-vid" id="video">
     <div class="zn-in zc-narrow">
       {%- if S.video_title != blank -%}<h2 class="zc-h2">{{ S.video_title }}</h2>{%- endif -%}
       {%- if S.video_text != blank -%}<p class="zc-p">{{ S.video_text }}</p>{%- endif -%}
       <div class="zc-vid__box">
         {%- if S.video != blank -%}
-          {{ S.video | video_tag: autoplay: true, loop: true, muted: true, controls: true, playsinline: true, preload: 'metadata', image_size: '900x' }}
-{%- endif -%}
+          {{ S.video | video_tag: autoplay: true, loop: true, muted: true, controls: false, playsinline: true, preload: 'auto', image_size: '720x' }}
+        {%- else -%}<div class="zc-vid__ph">Elige el vídeo en «Vídeo · archivo»</div>
+        {%- endif -%}
       </div>
     </div>
   </section>
@@ -402,7 +403,7 @@
 .zc-xmas__t{display:flex;align-items:center;gap:10px;margin:0;font:800 17px/1.3 var(--zn-font)}
 .zc-xmas__t svg{flex:none;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
 .zc-xmas__clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
-.zc-xmas__clock span{display:flex;flex-direction:column;align-items:center;padding:7px 0 6px;border-radius:10px;background:#fff}
+.zc-xmas__clock span{display:flex;flex-direction:column;align-items:center;padding:2px 0}
 .zc-xmas__clock b{font:800 24px/1 var(--zn-font);font-variant-numeric:tabular-nums;color:var(--zc-navy,#16244A)}
 .zc-xmas__clock i{margin-top:3px;font:600 12px/1 var(--zn-font);font-style:normal;color:#5B6170}
 .zc-xmas.is-over .zc-xmas__clock{display:none}
@@ -413,7 +414,8 @@
 .zc-value li svg{flex:none;width:18px;height:18px;margin-top:2px}
 .zc-value li svg circle{fill:#E8F4EC}.zc-value li svg path{fill:none;stroke:#1E7A4D;stroke-width:1.8}
 .zc-value li b{color:#16181D}
-.zc-vid__box{max-width:380px;margin:16px auto 0;border-radius:20px;overflow:hidden;background:#0B0B0D}
+.zc-vid__ph{display:grid;place-items:center;aspect-ratio:9/16;color:#fff;font:600 14px/1.3 var(--zn-font);padding:20px;text-align:center}
+.zc-vid__box{max-width:320px;margin:16px auto 0;border-radius:20px;overflow:hidden;background:#0B0B0D}
 .zc-vid__box video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
 .zc-price{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:6px 0 14px;border-bottom:1px solid #E3E7F0;margin-bottom:12px}
 .zc-price__b{font:800 34px/1 var(--zn-font);color:var(--zc-navy)}
@@ -697,7 +699,7 @@
     { "type": "text", "id": "bar_text", "label": "Barra superior", "default": "Black Friday · Kit Cervical por 69,90 € · termina en" },
     { "type": "text", "id": "deadline_iso", "label": "Fecha límite real (ISO)", "default": "2026-12-16T23:59:00+01:00" },
     { "type": "textarea", "id": "bar_msgs", "label": "Barra superior · mensajes (uno por línea, van rotando)", "default": "Pack Navidad: 2 por 69,90 €\nEnvío gratis en 2–4 días\nPagas al recibirlo, en efectivo\n30 días para probarlo en casa" },
-    { "type": "checkbox", "id": "show_video", "label": "Mostrar el vídeo", "default": false },
+    { "type": "checkbox", "id": "show_video", "label": "(ya no se usa: el vídeo sale solo si eliges uno)", "default": false },
     { "type": "checkbox", "id": "show_why", "label": "Mostrar «Por qué la nuca acaba cargada»", "default": false },
     { "type": "checkbox", "id": "show_test", "label": "Mostrar la prueba de los kg", "default": false },
     { "type": "text", "id": "bar_tag", "label": "Barra superior · etiqueta (Navidad = colores de Navidad)", "default": "Navidad" },
@@ -711,8 +713,8 @@
     { "type": "text", "id": "value_title", "label": "Por qué cuesta lo que cuesta · título", "default": "Qué pagas con tu masajeador" },
     { "type": "textarea", "id": "value_items", "label": "Por qué cuesta lo que cuesta · líneas (Negrita|resto)", "default": "6 cabezales y calor|que cubren toda la nuca.\nSin cables|batería recargable por USB.\nDesde España|llega en 2–4 días y lo pagas al recibirlo.\n30 días de prueba|si no te convence, te devolvemos el dinero." },
     { "type": "video", "id": "video", "label": "Vídeo de la ficha (9:16)" },
-    { "type": "text", "id": "video_title", "label": "Vídeo · título", "default": "Míralo funcionar" },
-    { "type": "text", "id": "video_text", "label": "Vídeo · texto" },
+    { "type": "text", "id": "video_title", "label": "Vídeo · título", "default": "Así se pone y se usa" },
+    { "type": "text", "id": "video_text", "label": "Vídeo · texto", "default": "Se apoya en la nuca, lo enciendes con un botón y te relajas." },
     { "type": "text", "id": "tagline", "label": "Lema bajo la marca", "default": "Descanso y bienestar" },
     { "type": "text", "id": "sub_text", "label": "Franja bajo la cabecera", "default": "Pago contra reembolso" },
     { "type": "checkbox", "id": "show_reviews", "label": "Mostrar reseñas y estrellas (solo reales)", "default": false },
