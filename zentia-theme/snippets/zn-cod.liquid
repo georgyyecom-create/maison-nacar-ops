@@ -71,6 +71,7 @@
 
 <script>
 (function(){
+  try{var fq=(location.search.match(/[?&]fbclid=([^&#]+)/)||[])[1];if(fq&&!sessionStorage.getItem('zn_fbc'))sessionStorage.setItem('zn_fbc','fb.1.'+Date.now()+'.'+fq);}catch(x){}
   var box=document.querySelector('[data-cod]');if(!box)return;
   var f=box.querySelector('form'),ok=box.querySelector('[data-cod-ok]'),err=box.querySelector('[data-cod-err]'),send=f.querySelector('[data-cod-send]'),prod=document.getElementById('zn-form');
   var znPub=function(ev,data){var n=0,go=function(){if(window.Shopify&&Shopify.analytics&&Shopify.analytics.publish){Shopify.analytics.publish(ev,data);}else if(n++<30){setTimeout(go,300);}};go();};
@@ -100,9 +101,12 @@
     var d={pedido:two?'Pack Navidad: 2 masajeadores + almohadilla de gel (regalo), envío gratis':'1 masajeador + envío',total:total,
       nombre:f.nombre.value.trim(),telefono:f.telefono.value.trim(),direccion:f.direccion.value.trim(),cp:f.cp.value.trim(),
       poblacion:f.poblacion.value.trim(),provincia:f.provincia.value,email:f.email.value.trim(),notas:f.notas.value.trim(),
-      origen:location.search.slice(0,300)};
+      origen:location.search.slice(0,1000)};
+    var ck=function(n){var m=document.cookie.match('(?:^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[1]):'';};
+    var id='cod-'+Date.now()+'-'+Math.random().toString(36).slice(2,7),fbclid=(location.search.match(/[?&]fbclid=([^&#]+)/)||[])[1];
+    var fbc=ck('_fbc');try{if(!fbc)fbc=sessionStorage.getItem('zn_fbc')||'';}catch(x){}if(!fbc&&fbclid)fbc='fb.1.'+Date.now()+'.'+fbclid;
+    d.event_id=id;d.pack=two?2:1;d.valor=+(two?box.dataset.v2:box.dataset.v1);d.fbc=fbc;d.fbp=ck('_fbp');d.ua=navigator.userAgent.slice(0,400);d.url=location.href.slice(0,1000);
     var done=function(){
-      var id='cod-'+Date.now();
       znPub('zn_pedido_cod',{value:+(two?box.dataset.v2:box.dataset.v1),currency:'EUR',quantity:two?2:1,event_id:id});
       box.querySelector('[data-cod-ok-sum]').innerHTML='<b>'+d.pedido.split(':')[0]+'</b> · '+total+' a pagar al recibirlo.';
       f.hidden=true;ok.hidden=false;box.querySelector('.zn-cod__sheet').scrollTop=0;
