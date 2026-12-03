@@ -37,7 +37,7 @@
 | Qué | Valor |
 |---|---|
 | Tienda Shopify | `11d01y-zk` · zentiadescanso.com |
-| Tema publicado | Zentia v4.2 (210676384084) |
+| Tema publicado | Zentia v4.3 (210713542996) |
 | Masajeador | producto 16017979572564 · variante 58590728520020 · `/products/masajeador-cuello-calor` |
 | Almohadilla gel | producto 16018378522964 · variante 58592150585684 |
 | Descuentos Pack Navidad | 2372932763988 (14,95 €/ud, mín. 2) · 2372963172692 (almohadilla gratis) |
@@ -54,10 +54,9 @@
 - **Compras en Meta**: solo las manda Shopify al completar un pedido. Make ya no manda nada.
 - **Fecha clave:** pedidos para Nochebuena hasta el 16-dic 23:59. Reyes 6-ene.
 - **Pendiente del dueño:**
-  - **publicar «Zentia v4.3 (formulario sin casilla)» (210713542996)**: sin casilla de privacidad (una clienta abandonó por ella) y error junto al campo;
   - quitar el «-50 %» del titular de N2 (es un 30 % real) y responder a Raimundo;
   - portada nueva con su medalla en Gemini;
-  - creativos de recambio y posts de `marca/zentia/SOCIAL_NAVIDAD.md`;
+  - pasarme los creativos de recambio nuevos para revisarlos; posts de `marca/zentia/SOCIAL_NAVIDAD.md`;
   - decidir si Clarity pasa a «Optimizado»;
   - pedir revisión de la cuenta de IG (enlaces restringidos hasta el 19-dic);
   - cancelar en Dropi el pedido de prueba #1003 si sigue abierto.
