@@ -23,6 +23,7 @@
 - Apagar un anuncio si CTR < 0,8 % o si gasta mucho sin pedidos al día 3 (vigilar N2). Vigilar frecuencia > 3.
 - FB Reels: quitar si < 20 % de los clics llegan a la web.
 - Contar pedidos en la **hoja**, no en Meta (cookies y duplicados).
+- Propuesta (Marc Llopis, `research_notes/marc_llopis_tiktok.md`), pendiente del sí del dueño: juzgar por el coste por pedido del **conjunto**, no apagar un anuncio solo por no tener pedidos atribuidos; los recambios, en un **conjunto nuevo**, sin meterlos en el que funcione; frecuencia > 2,5 como aviso.
 
 ## Reglas de montaje que funcionan
 - Imagen única; Advantage+ creative apagado; sin Audience Network, sin Reels de IG (toques sin querer: 0–4 % llegaban a la web).
