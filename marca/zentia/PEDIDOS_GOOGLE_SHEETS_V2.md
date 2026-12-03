@@ -22,6 +22,13 @@ const CABECERA = ['Fecha', 'Pedido', 'Total', 'Nombre', 'Teléfono', 'Dirección
   'WhatsApp', 'Make', 'ID evento', 'fbc', 'fbp', 'Navegador', 'URL'];
 const VAR_MASAJEADOR = 'gid://shopify/ProductVariant/58590728520020';
 const VAR_ALMOHADILLA = 'gid://shopify/ProductVariant/58592150585684';
+const PROVINCIAS = { 'Álava': 'VI', 'Albacete': 'AB', 'Alicante': 'A', 'Almería': 'AL', 'Asturias': 'O', 'Ávila': 'AV', 'Badajoz': 'BA',
+  'Baleares': 'PM', 'Barcelona': 'B', 'Burgos': 'BU', 'Cáceres': 'CC', 'Cádiz': 'CA', 'Cantabria': 'S', 'Castellón': 'CS',
+  'Ciudad Real': 'CR', 'Córdoba': 'CO', 'A Coruña': 'C', 'Cuenca': 'CU', 'Girona': 'GI', 'Granada': 'GR', 'Guadalajara': 'GU',
+  'Gipuzkoa': 'SS', 'Huelva': 'H', 'Huesca': 'HU', 'Jaén': 'J', 'León': 'LE', 'Lleida': 'L', 'Lugo': 'LU', 'Madrid': 'M',
+  'Málaga': 'MA', 'Murcia': 'MU', 'Navarra': 'NA', 'Ourense': 'OR', 'Palencia': 'P', 'Pontevedra': 'PO', 'La Rioja': 'LO',
+  'Salamanca': 'SA', 'Segovia': 'SG', 'Sevilla': 'SE', 'Soria': 'SO', 'Tarragona': 'T', 'Teruel': 'TE', 'Toledo': 'TO',
+  'Valencia': 'V', 'Valladolid': 'VA', 'Bizkaia': 'BI', 'Zamora': 'ZA', 'Zaragoza': 'Z' };
 
 function doPost(e) {
   const lock = LockService.getScriptLock();
@@ -112,7 +119,7 @@ function paraMake(d) {
     lineItems: lineas,
     shippingAddress: {
       firstName: nombre, lastName: apellidos || '-', address1: d.direccion, zip: String(d.cp || ''),
-      city: d.poblacion, province: d.provincia, countryCode: 'ES', phone: tel ? '+' + tel : null
+      city: d.poblacion, provinceCode: PROVINCIAS[d.provincia] || null, countryCode: 'ES', phone: tel ? '+' + tel : null
     },
     shippingLine: { title: pack === 2 ? 'Envío gratis' : 'Envío', priceWithCurrency: { amount: pack === 2 ? '0.00' : '4.95', currencyCode: 'EUR' } }
   };
