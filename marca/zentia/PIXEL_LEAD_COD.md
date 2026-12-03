@@ -2,7 +2,7 @@
 
 El formulario propio (snippet `zn-cod`, temas v3.6/v3.7) lanza dos eventos:
 - `zn_cod_abierto` al abrir el formulario (una vez por visita) → Meta **InitiateCheckout**.
-- `zn_pedido_cod` al enviar el pedido → Meta **Purchase** con el valor (69,90 € o 54,85 €).
+- `zn_pedido_cod` al enviar el pedido → Meta **Lead** con el valor (69,90 € o 54,85 €). (3-dic: antes era Purchase; ahora la Compra la manda Shopify al completar el pedido confirmado, para no contarla dos veces.)
 
 Solo píxel del navegador (sin API de Conversiones, decisión del dueño). Los pedidos contra reembolso no pasan por el checkout de Shopify, así que no se duplican con el Purchase de la app de Meta (ese sigue saliendo en los pagos con tarjeta).
 
@@ -30,7 +30,7 @@ analytics.subscribe('zn_cod_abierto', (event) => {
 
 analytics.subscribe('zn_pedido_cod', (event) => {
   const d = event.customData || {};
-  fbq('track', 'Purchase', {
+  fbq('track', 'Lead', {
     value: Number(d.value) || 0, currency: 'EUR', num_items: d.quantity || 1,
     content_name: 'Pedido contra reembolso'
   }, { eventID: d.event_id || event.id });
