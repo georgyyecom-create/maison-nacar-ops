@@ -54,6 +54,8 @@
 - **Compras en Meta**: solo las manda Shopify al completar un pedido. Make ya no manda nada.
 - **Fecha clave:** pedidos para Nochebuena hasta el 16-dic 23:59. Reyes 6-ene.
 - **Pendiente del dueño:**
+  - **publicar «Zentia v4.3 (formulario sin casilla)» (210713542996)**: sin casilla de privacidad (una clienta abandonó por ella) y error junto al campo;
+  - quitar el «-50 %» del titular de N2 (es un 30 % real) y responder a Raimundo;
   - portada nueva con su medalla en Gemini;
   - creativos de recambio y posts de `marca/zentia/SOCIAL_NAVIDAD.md`;
   - decidir si Clarity pasa a «Optimizado»;

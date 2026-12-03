@@ -23,6 +23,7 @@
 - Sin tachados salvo precio real previo (Ómnibus); el interruptor `show_compare` está apagado.
 
 ## Tema
+- **v4.3 (210713542996)** = v4.2 + `zn-cod` sin casilla de privacidad (aviso informativo bajo el botón; base legal: ejecutar el contrato) y error junto al campo que falla. Falta que el dueño la publique.
 - Publicado: **«Zentia v4.2 (pedidos a Make y Meta)»** (210676384084), comprobado el 3-dic.
 - Sección `zn-cervical` (CSS `.zc-`, azul #2F5BEA, marino #16244A), snippets `zn-packs-m`, `zn-cod`, `zn-bar` (barra fina en carrusel, `bar_msgs`), `zn-cart`.
 - Interruptores: `show_reviews` (reseñas y estrellas), `show_compare`, `show_stock` (solo si stock ≤ 30), `show_why`, `show_test`; vídeo «Así se pone y se usa» sale solo si se elige archivo.
