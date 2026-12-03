@@ -1,0 +1,32 @@
+# Meta Ads · Zentia (3-dic-2026)
+
+## Cuentas
+- Portfolio «Maison Nácar» (4435821363365536). Cuenta publicitaria **963612299940558** (EUR, Madrid). Píxel **1097392456530786**.
+- Página de Facebook 1385865237950664 e IG 17841414544553605 (zentia_descanso; compartir enlaces restringido hasta el 19-dic: no poner enlaces en los textos de IG).
+- No usar: cuenta Zentia Strips (38382984761301065, USD), @zentiastrips, catálogo pknpca-cw.
+- Shopify → Eventos de clientes: Facebook & Instagram (servidor + web, «Optimizado»: dejarlo así; «Siempre activo» ignora las cookies) y Microsoft Clarity («Siempre activo»: se aconsejó pasarlo a Optimizado, decide el dueño).
+- Escrituras en Meta (crear, activar, cambiar): solo con el sí del dueño.
+
+## Campaña activa: Navidad
+- «Nueva campaña de Ventas» (120252860259030623), conjunto «Campaña Navidad» (120252860259050623): 30 €/día desde el 3-dic 07:00, compra con píxel, 40–65 sugerencia A+A, España sin Canarias/Ceuta/Melilla, solo móvil; FB feed, Stories y Reels + IG feed, Stories y Explorar.
+- Anuncios (CTA «Pedir ahora», UTM `utm_campaign=zn-navidad`, Advantage+ creative apagado): N1 vídeo POV madre (120252860466380623), N2 post-it (120252860466680623), N3 6 vs 2 (120252860466910623).
+- Día 1 (3-dic): ~23 € gastados, 38 clics, CTR ~5 %, CPC ~0,51 €, **1 pedido** (María, de N3). N2 se lleva la mayor parte del gasto.
+
+## Reglas de decisión (acordadas)
+- Días 1–3 no tocar. Revisar el 5-dic por la noche.
+- Escalar +20 % cada 48 h si hay ≥3 pedidos y el coste por pedido de la hoja es < 15 € (margen para rechazos COD).
+- Parar a los 50 € sin pedidos nuevos en la hoja.
+- Apagar un anuncio si CTR < 0,8 % o si gasta mucho sin pedidos al día 3 (vigilar N2). Vigilar frecuencia > 3.
+- FB Reels: quitar si < 20 % de los clics llegan a la web.
+- Contar pedidos en la **hoja**, no en Meta (cookies y duplicados).
+
+## Reglas de montaje que funcionan
+- Imagen única; Advantage+ creative apagado; sin Audience Network, sin Reels de IG (toques sin querer: 0–4 % llegaban a la web).
+- Si la imagen cambia por ubicación, la API deja el anuncio sin imagen y da error #1815589: usar creatividad de UNA imagen con `object_story_spec.link_data` (9:16; Meta recorta al centro en feed).
+- Las ubicaciones antiguas `frequently_in` las reinyecta la API.
+- Excluir Canarias: no hay clave de región fiable por API; el formulario ya rechaza sus CP.
+
+## Historial resumido
+- Joyas Maison Nácar (nov): ~270 € sin ventas. Cojín Zentia: ~122 € sin ventas. Masajeador BF (27–28-nov): 48 €, 0 pedidos (CPM de Black Friday 27–58 €). Navidad: primera venta el 3-dic.
+- Lecciones: los anuncios sí consiguen clics (CTR 2–5 %); el problema era la página y la confianza. Los mayores de 55 se llevan mucho gasto.
+- Detalle: `memoria/ARCHIVO_HISTORICO.md`, `reports/Clics vacíos Meta público 40.md`, `reports/Creativos en vídeo y Andrómeda.md`.
