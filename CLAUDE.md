@@ -56,11 +56,10 @@
 - **Pendiente del dueño:**
   - portada nueva con su medalla en Gemini;
   - creativos de recambio y posts de `marca/zentia/SOCIAL_NAVIDAD.md`;
-  - token de Clarity en Network secrets (`www.clarity.ms`, Bearer);
   - decidir si Clarity pasa a «Optimizado»;
   - pedir revisión de la cuenta de IG (enlaces restringidos hasta el 19-dic);
   - cancelar en Dropi el pedido de prueba #1003 si sigue abierto.
-- **Pendiente mío:** revisar la campaña el 5-dic.
+- **Pendiente mío:** revisar la campaña el 5-dic (con Clarity); buscar los errores de JavaScript de la ficha (26 % de sesiones de Meta).
 
 ## Mantenimiento de la memoria
 - Al terminar cada tarea: **reescribir «Estado actual»** (máx. ~20 líneas). Lo superado se borra de aquí o va al archivo temático. Nunca añadir bitácora con fecha en este archivo.

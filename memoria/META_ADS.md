@@ -12,6 +12,10 @@
 - Anuncios (CTA «Pedir ahora», UTM `utm_campaign=zn-navidad`, Advantage+ creative apagado): N1 vídeo POV madre (120252860466380623), N2 post-it (120252860466680623), N3 6 vs 2 (120252860466910623).
 - Día 1 (3-dic): ~23 € gastados, 38 clics, CTR ~5 %, CPC ~0,51 €, **1 pedido** (María, de N3). N2 se lleva la mayor parte del gasto.
 
+## Clarity (API conectada el 3-dic)
+- Token en Network secrets (`www.clarity.ms`, Bearer). `GET https://www.clarity.ms/export-data/api/v1/project-live-insights?numOfDays=1|2|3` (+ `dimension1..3`: Source, Device, Browser, OS, Country, Campaign, URL…). **Máx. 10 llamadas al día y solo los últimos 1–3 días**: guardar cada resultado.
+- Día 1 (3-dic): 38 sesiones de Meta en móvil (≈ los 38 clics: los clics llegan), scroll medio ~20 %, ~30 s activos, 1 página por sesión, 0 clics de rabia o muertos. **26 % de las sesiones de Meta con errores de JavaScript** (sin identificar).
+
 ## Reglas de decisión (acordadas)
 - Días 1–3 no tocar. Revisar el 5-dic por la noche.
 - Escalar +20 % cada 48 h si hay ≥3 pedidos y el coste por pedido de la hoja es < 15 € (margen para rechazos COD).
