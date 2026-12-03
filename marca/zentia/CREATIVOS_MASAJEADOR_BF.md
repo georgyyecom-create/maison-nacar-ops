@@ -163,3 +163,48 @@ Keep the top 14% and the bottom 20% of the image free of text. Vertical 9:16. No
 - Texto 2: «Sin tarjeta y sin adelantar nada: lo pagas cuando llega. 2 por 69,90 €, envío gratis.»
 - Títulos: «2 por 69,90 € · Paga al recibirlo» / «Pack Navidad para tu madre»
 - Descripción: «Llega antes de Nochebuena»
+
+## Recambio Navidad (3-dic): 3 estáticos 9:16
+Base: N2 post-it (CTR 5 %, clic 0,52 €) y N3 6 vs 2 (1.ª venta). Mismo formato, otro destinatario o fondo. Adjuntar siempre `hoja-masajeador.png`.
+
+### ZN_postit_papa_9x16
+```
+Photorealistic close-up phone photo, vertical 9:16. A wooden kitchen table in a Spanish home on a winter evening, warm light, a small Christmas tree with warm lights softly out of focus in the background, a cup of coffee and a newspaper on the table. On the table: two identical white neck massagers lying next to an open navy-blue gift box with a white ribbon. The neck massagers must match the attached product reference sheet EXACTLY: white U-shaped shell, dark grey inside, 6 round metal heads in two rows of 3, the lower arm pointing down. Same shape and size in both; do not change the number of heads.
+A bright yellow square sticky note is stuck on the lid of the box, written by hand with a black marker in casual handwriting, perfectly legible, in Spanish, exactly these 4 lines:
+"Papá: uno para ti
+y otro para mamá.
+2 por 69,90 €
+Se paga al cartero"
+Next to it, a smaller pink sticky note in the same handwriting: "Llega antes de Nochebuena".
+Keep the top 14% and the bottom 20% of the image free of any text (only table and background there). No other text, no logos, no price tags, no stars. Natural phone-photo look, slight grain, not a studio render.
+```
+- Texto 1: «Este año, el regalo de tu padre se paga al cartero. 2 masajeadores de cuello con calor: uno para él y otro para tu madre, por 69,90 € con envío gratis. Llega antes de Nochebuena si lo pides antes del 16.»
+- Texto 2: «Tu padre dice que no quiere nada. Tú sabes que la nuca le pide calor cada noche. 2 por 69,90 €, pagas al recibirlo.»
+- Títulos: «2 por 69,90 € · Pagas al recibir» / «El regalo para tu padre»
+- Descripción: «Envío gratis desde España»
+
+### ZN_postit_pareja_9x16
+```
+Photorealistic close-up phone photo, vertical 9:16. A sofa armrest and a small side table in a cosy Spanish living room on a winter evening, warm lamp light, Christmas lights softly out of focus in the background, two mugs of hot chocolate on the side table. On the side table: two identical white neck massagers lying next to an open navy-blue gift box with a white ribbon. The neck massagers must match the attached product reference sheet EXACTLY: white U-shaped shell, dark grey inside, 6 round metal heads in two rows of 3, the lower arm pointing down. Same shape and size in both; do not change the number of heads.
+A bright yellow square sticky note is stuck on the lid of the box, written by hand with a black marker in casual handwriting, perfectly legible, in Spanish, exactly these 4 lines:
+"Cariño: uno para ti
+y otro para mí.
+2 por 69,90 €
+Se paga al cartero"
+Next to it, a smaller pink sticky note in the same handwriting: "15 minutos al llegar a casa".
+Keep the top 14% and the bottom 20% of the image free of any text. No other text, no logos, no price tags, no stars. Natural phone-photo look, slight grain, not a studio render.
+```
+- Texto 1: «Un regalo que también es para ti: 2 masajeadores de cuello con calor, uno para cada uno. 15 minutos en el sofá al llegar a casa. 69,90 € los dos, envío gratis y pagas al cartero.»
+- Texto 2: «¿Quién se queda con el masajeador esta noche? Con dos, nadie discute. 2 por 69,90 €, pagas al recibirlo.»
+- Títulos: «Uno para cada uno · 69,90 €» / «2 por 69,90 € · Pagas al recibir»
+- Descripción: «Llega antes de Nochebuena»
+
+### ZN_6vs2_navidad_9x16
+```
+Vertical 9:16 split comparison ad on a soft Christmas background (blurred warm Christmas lights, very subtle). Two stacked cards in the middle area. UPPER card, light grey, small grey title in Spanish: "El de siempre". Photo of a generic slim U-shaped neck band massager with only 2 round flat pads at the inner tips (the common pulse model), no brand. Next to it, 3 short lines with grey dots: "2 almohadillas" · "Solo impulsos" · "Toca 2 puntos". LOWER card, white, navy bold title: "Zentia". Photo of OUR massager, matching the attached product reference sheet EXACTLY: white U-shaped shell, dark grey inside, 6 round metal heads in two rows of 3 clearly visible, the lower arm pointing down. Next to it, 3 short lines with navy check marks: "6 cabezales en dos filas" · "Calor suave" · "Nuca y base del cuello". Below the cards, a navy rounded band with white bold text: "Pack Navidad · 2 por 69,90 €" and below it, smaller: "Pagas al recibirlo · Llega antes de Nochebuena".
+Keep the top 14% and the bottom 20% of the image free of any text. Large, high-contrast Spanish text, perfectly spelled, no other words, no logos, no stars.
+```
+- Texto 1: «Cuenta los cabezales antes de regalar. 6 en este, en dos filas que cubren nuca y base del cuello, con calor suave. Pack Navidad: 2 por 69,90 €, pagas al recibirlo.»
+- Texto 2: «¿Has visto el masajeador fino de 2 almohadillas? Este es otra cosa. 2 por 69,90 € con envío gratis. Pide antes del 16 y llega antes de Nochebuena.»
+- Títulos: «6 cabezales, no 2» / «Pack Navidad · 69,90 €»
+- Descripción: «Pagas al recibirlo»
