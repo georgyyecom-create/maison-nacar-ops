@@ -60,10 +60,10 @@
           <label>Notas para el repartidor <i>(opcional)</i><textarea name="notas" rows="2" maxlength="300" placeholder="Horario, portal, timbre…"></textarea></label>
           <input type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true" class="zn-cod__hp">
           <p class="zn-cod__ship">Enviamos a la península y Baleares. No enviamos a Canarias, Ceuta ni Melilla.</p>
-          <label class="zn-cod__chk"><input type="checkbox" name="privacidad" required><span>He leído la <a href="{{ shop.privacy_policy.url | default: '/policies/privacy-policy' }}" target="_blank" rel="noopener">política de privacidad</a>. Usaremos tus datos solo para este pedido.</span></label>
         </div>
 
         <button type="submit" class="zn-cod__send" data-cod-send>Confirmar pedido · <span data-cod-total-t>{% render 'zn-money', cents: p2 %}</span></button>
+        <p class="zn-cod__legal">Al confirmar aceptas la <a href="{{ shop.privacy_policy.url | default: '/policies/privacy-policy' }}" target="_blank" rel="noopener">política de privacidad</a>. Usamos tus datos solo para gestionar este pedido.</p>
         <p class="zn-cod__small">No pagas nada ahora. Pagas en efectivo al repartidor. 30 días de prueba.</p>
     </form>
   </div>
@@ -92,10 +92,11 @@
     var pb=document.querySelector('[data-cod-price]');if(pb)pb.textContent=e.target.value==='1'?box.dataset.p1:box.dataset.p2;
   });
   f.addEventListener('change',sync);sync();
-  var showErr=function(t){err.textContent=t;err.hidden=false;err.scrollIntoView({block:'center',behavior:'smooth'});};
+  var showErr=function(t,el){var at=el&&el.closest('label');if(at)at.after(err);else send.before(err);err.textContent=t;err.hidden=false;(at||err).scrollIntoView({block:'center',behavior:'smooth'});};
+  f.addEventListener('input',function(e){if(e.target.classList)e.target.classList.remove('is-bad');});
   f.addEventListener('submit',function(e){
     e.preventDefault();err.hidden=true;
-    if(!f.checkValidity()){var bad=f.querySelector(':invalid');showErr(bad&&bad.name==='cp'?'Revisa el código postal (solo península y Baleares).':bad&&bad.name==='privacidad'?'Marca la casilla de privacidad para continuar.':'Revisa los datos marcados: falta alguno o no es correcto.');if(bad)bad.focus({preventScroll:true});return;}
+    if(!f.checkValidity()){f.querySelectorAll(':invalid').forEach(function(x){if(x.classList)x.classList.add('is-bad');});var bad=f.querySelector('input:invalid,select:invalid,textarea:invalid');showErr(bad&&bad.name==='cp'?'Revisa el código postal (solo península y Baleares).':'Falta este dato o no es correcto.',bad);if(bad)bad.focus({preventScroll:true});return;}
     if(f.web.value)return;
     var two=pack()===2,total=two?box.dataset.p2:box.dataset.p1;
     var d={pedido:two?'Pack Navidad: 2 masajeadores + almohadilla de gel (regalo), envío gratis':'1 masajeador + envío',total:total,
@@ -169,6 +170,9 @@ html.zn-cod-on{overflow:hidden}
 .zn-cod__send.is-busy{opacity:.6;pointer-events:none}
 .zn-cod__hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .zn-cod [hidden]{display:none!important}
+.zn-cod__f .is-bad{border-color:#C62828!important;background:#FFF6F6!important}
+.zn-cod__legal{margin:10px 0 0;text-align:center;font-size:12.5px;line-height:1.4;color:#6B7182}
+.zn-cod__legal a{color:inherit}
 .zn-cod__small{margin:10px 0 0;text-align:center;font-size:13.5px;color:#5B6170}
 .zn-cod__ok{text-align:center;padding:10px 4px}
 .zn-cod__okic{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#E8F4EC;margin-bottom:10px}
