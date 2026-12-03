@@ -50,11 +50,10 @@
 ## Estado actual (se REESCRIBE, no se añade debajo) · 3-dic-2026
 - **Producto activo:** masajeador de cuello con calor. Pack Navidad 69,90 € (2 + almohadilla + guía + envío gratis) o 1 por 49,90 € + 4,95 €. Pago contra reembolso (formulario propio) o tarjeta.
 - **Campaña de Navidad** activa desde el 3-dic, 30 €/día, anuncios N1, N2 y N3. Día 1: ~23 €, 38 clics, 1 pedido (María, #1004, de N3). Próxima revisión: **5-dic por la noche** (reglas en `memoria/META_ADS.md`).
-- **Flujo de pedidos** funcionando: formulario → hoja → Make (borrador en Shopify) → WhatsApp → «Marcar como pendiente» → Dropi Contrareembolso (`memoria/PEDIDOS_COD.md`).
+- **Flujo de pedidos** funcionando: formulario → hoja → Make (borrador en Shopify) → WhatsApp → «Marcar como pendiente» → Dropi Contrareembolso (`memoria/PEDIDOS_COD.md`). Apps Script v2 pegado (confirmado 3-dic).
 - **Compras en Meta**: solo las manda Shopify al completar un pedido. Make ya no manda nada.
 - **Fecha clave:** pedidos para Nochebuena hasta el 16-dic 23:59. Reyes 6-ene.
 - **Pendiente del dueño:**
-  - pegar el Apps Script v2 si no lo ha hecho (sin confirmar);
   - portada nueva con su medalla en Gemini;
   - creativos de recambio y posts de `marca/zentia/SOCIAL_NAVIDAD.md`;
   - token de Clarity en Network secrets (`www.clarity.ms`, Bearer);
