@@ -16,11 +16,13 @@
 - Token en Network secrets (`www.clarity.ms`, Bearer). `GET https://www.clarity.ms/export-data/api/v1/project-live-insights?numOfDays=1|2|3` (+ `dimension1..3`: Source, Device, Browser, OS, Country, Campaign, URL…). **Máx. 10 llamadas al día y solo los últimos 1–3 días**: guardar cada resultado.
 - Día 1 (3-dic): 38 sesiones de Meta en móvil (≈ los 38 clics: los clics llegan), scroll medio ~20 %, ~30 s activos, 1 página por sesión, 0 clics de rabia o muertos. **26 % de las sesiones de Meta con errores de JavaScript** (sin identificar).
 
+- 4-dic: **N2 pausado** con el sí del dueño (38,82 €, 53 clics, 0 pedidos; superó 2 × el coste por pedido de equilibrio y llevaba un «-50 %» que no es real).
+
 ## Reglas de decisión (acordadas)
 - Días 1–3 no tocar. Revisar el 5-dic por la noche.
 - Escalar +20 % cada 48 h si hay ≥3 pedidos y el coste por pedido de la hoja es < 15 € (margen para rechazos COD).
 - Parar a los 50 € sin pedidos nuevos en la hoja.
-- Apagar un anuncio si CTR < 0,8 % o si gasta mucho sin pedidos al día 3 (vigilar N2). Vigilar frecuencia > 3.
+- Apagar un anuncio si gasta 2 × el coste por pedido de equilibrio (~40 €) sin pedidos, o si CTR < 0,8 % o si gasta mucho sin pedidos al día 3 (vigilar N2). Vigilar frecuencia > 3.
 - FB Reels: quitar si < 20 % de los clics llegan a la web.
 - Contar pedidos en la **hoja**, no en Meta (cookies y duplicados).
 - Propuesta (Marc Llopis, `research_notes/marc_llopis_tiktok.md`), pendiente del sí del dueño: juzgar por el coste por pedido del **conjunto**, no apagar un anuncio solo por no tener pedidos atribuidos; los recambios, en un **conjunto nuevo**, sin meterlos en el que funcione; frecuencia > 2,5 como aviso.

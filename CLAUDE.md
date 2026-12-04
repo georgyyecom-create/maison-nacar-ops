@@ -50,12 +50,12 @@
 
 ## Estado actual (se REESCRIBE, no se añade debajo) · 3-dic-2026
 - **Producto activo:** masajeador de cuello con calor. Pack Navidad 69,90 € (2 + almohadilla + guía + envío gratis) o 1 por 49,90 € + 4,95 €. Pago contra reembolso (formulario propio) o tarjeta.
-- **Campaña de Navidad** activa desde el 3-dic, 30 €/día, anuncios N1, N2 y N3. Día 1 (cerrado): 30,19 €, 56 clics, CTR 4,2 %, CPC 0,54 €, 1 pedido real (#1004, de N3; Meta cuenta 2). N2 se llevó el 86 % del gasto sin pedidos; N1 casi no se entregó (2 €). Próxima revisión: **5-dic por la noche** (reglas en `memoria/META_ADS.md`).
+- **Campaña de Navidad** activa desde el 3-dic, 30 €/día, anuncios N1, N2 y N3. Día 1 (cerrado): 30,19 €, 56 clics, CTR 4,2 %, CPC 0,54 €, 1 pedido real (#1004, de N3; Meta cuenta 2). N2 se llevó el 86 % del gasto sin pedidos; N1 casi no se entregó (2 €). **4-dic: N2 pausado** (38,82 € sin pedidos, más de 2 veces el coste por pedido de equilibrio, y con el «-50 %» engañoso). Siguen N1 y N3. Próxima revisión: **5-dic por la noche** (reglas en `memoria/META_ADS.md`).
 - **Flujo de pedidos** funcionando: formulario → hoja → Make (borrador en Shopify) → WhatsApp → «Marcar como pendiente» → Dropi Contrareembolso (`memoria/PEDIDOS_COD.md`). Apps Script v2 pegado (confirmado 3-dic).
 - **Compras en Meta**: solo las manda Shopify al completar un pedido. Make ya no manda nada.
 - **Fecha clave:** pedidos para Nochebuena hasta el 16-dic 23:59. Reyes 6-ene.
 - **Pendiente del dueño:**
-  - quitar el «-50 %» del titular de N2 (es un 30 % real) y responder a Raimundo;
+  - responder a Raimundo (el «-50 %» se fue con N2 pausado; no reutilizar ese titular);
   - portada nueva con su medalla en Gemini;
   - pasarme los creativos de recambio nuevos para revisarlos; posts de `marca/zentia/SOCIAL_NAVIDAD.md`;
   - decidir si Clarity pasa a «Optimizado»;
