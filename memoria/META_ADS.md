@@ -21,7 +21,7 @@
 ## Reglas de decisión (acordadas)
 - Días 1–3 no tocar. Revisar el 5-dic por la noche.
 - Escalar +20 % cada 48 h si hay ≥3 pedidos y el coste por pedido de la hoja es < 15 € (margen para rechazos COD).
-- Parar a los 50 € sin pedidos nuevos en la hoja.
+- Corte de la campaña (4-dic): a 45,53 € gastados había 1 pedido (#1004). Desde el 4-dic, N1+N3 tienen 40 € (2 × equilibrio) para sacar el 2.º pedido; si no llega, se para la campaña.
 - Apagar un anuncio si gasta 2 × el coste por pedido de equilibrio (~40 €) sin pedidos, o si CTR < 0,8 % o si gasta mucho sin pedidos al día 3 (vigilar N2). Vigilar frecuencia > 3.
 - FB Reels: quitar si < 20 % de los clics llegan a la web.
 - Contar pedidos en la **hoja**, no en Meta (cookies y duplicados).
