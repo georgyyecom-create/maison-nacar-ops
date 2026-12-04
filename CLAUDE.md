@@ -46,6 +46,7 @@
 | Hoja de pedidos | 15G99CVDEhp1FQGrbHd1dPsACR-JIcZnDxgjeC57zW8U (pestaña «Pedidos») |
 | Make | escenario 8959891 · webhook 4228023 |
 | Dropi | proveedor y logística (MRW), vía Dropify |
+| Panel de ventas | https://claude.ai/artifact/U47dwJUvwYkrzkYpqwWyDL (artefacto db1610b2-6bc4-4513-b802-e511d5be34d3: Meta + hoja + Shopify en vivo) |
 
 ## Estado actual (se REESCRIBE, no se añade debajo) · 3-dic-2026
 - **Producto activo:** masajeador de cuello con calor. Pack Navidad 69,90 € (2 + almohadilla + guía + envío gratis) o 1 por 49,90 € + 4,95 €. Pago contra reembolso (formulario propio) o tarjeta.
