@@ -15,6 +15,7 @@
 ## Clarity (API conectada el 3-dic)
 - Token en Network secrets (`www.clarity.ms`, Bearer). `GET https://www.clarity.ms/export-data/api/v1/project-live-insights?numOfDays=1|2|3` (+ `dimension1..3`: Source, Device, Browser, OS, Country, Campaign, URL…). **Máx. 10 llamadas al día y solo los últimos 1–3 días**: guardar cada resultado.
 - Día 1 (3-dic): 38 sesiones de Meta en móvil (≈ los 38 clics: los clics llegan), scroll medio ~20 %, ~30 s activos, 1 página por sesión, 0 clics de rabia o muertos. **26 % de las sesiones de Meta con errores de JavaScript** (sin identificar).
+- Últimas 24 h (consulta 4-dic): 25 sesiones de Meta, scroll medio **11 %** en móvil, 0 clics de rabia, muertos o con error. Por anuncio: N3 7 ses., scroll ~23 %, ~26 s activos, sin errores · N2 17 ses., scroll ~8 %, ~10 s activos, 5 con error · N1 2 ses., scroll ~18 %, ~40 s, 2 con error. Errores JS en el 21 % de las sesiones, pero nadie hace clic en ellos: no bloquean. Lo que falla es la primera pantalla.
 
 - 4-dic: **N2 pausado** con el sí del dueño (38,82 €, 53 clics, 0 pedidos; superó 2 × el coste por pedido de equilibrio y llevaba un «-50 %» que no es real).
 
