@@ -10,7 +10,7 @@
 ## Campaña activa: Navidad
 - «Nueva campaña de Ventas» (120252860259030623), conjunto «Campaña Navidad» (120252860259050623): 30 €/día desde el 3-dic 07:00, compra con píxel, 40–65 sugerencia A+A, España sin Canarias/Ceuta/Melilla, solo móvil; FB feed, Stories y Reels + IG feed, Stories y Explorar.
 - Anuncios (CTA «Pedir ahora», UTM `utm_campaign=zn-navidad`, Advantage+ creative apagado): N1 vídeo POV madre (120252860466380623), N2 post-it (120252860466680623), N3 6 vs 2 (120252860466910623).
-- Día 1 (3-dic): ~23 € gastados, 38 clics, CTR ~5 %, CPC ~0,51 €, **1 pedido** (María, de N3). N2 se lleva la mayor parte del gasto.
+- Día 1 cerrado (3-dic): 30,19 €, 2.001 impresiones, 56 clics (CTR 4,2 %, CPC 0,54 €, CPM 15 €), frecuencia 1,2. N1 2,00 € / 2 clics; N2 26,01 € / 46 clics / 0 pedidos; N3 2,18 € / 8 clics / 1 pedido (#1004). Meta cuenta 2 compras (duplicado del CAPI de Make). Hoja: 1 pedido real; Clarity: 38 visitas de Meta.
 
 ## Clarity (API conectada el 3-dic)
 - Token en Network secrets (`www.clarity.ms`, Bearer). `GET https://www.clarity.ms/export-data/api/v1/project-live-insights?numOfDays=1|2|3` (+ `dimension1..3`: Source, Device, Browser, OS, Country, Campaign, URL…). **Máx. 10 llamadas al día y solo los últimos 1–3 días**: guardar cada resultado.
