@@ -19,6 +19,8 @@
 
 - 4-dic: **N2 pausado** con el sí del dueño (38,82 €, 53 clics, 0 pedidos; superó 2 × el coste por pedido de equilibrio y llevaba un «-50 %» que no es real).
 
+- 4-dic: 26,28 € (N2 14 € antes de pausar, N3 11,65 €, N1 0,63 €), 0 pedidos. 5-dic (parcial): 9,92 €, 0 pedidos. Total campaña ~66,5 €, 1 pedido. N3 CTR 4,6 → 3,0 → 2,2 %, CPC 0,31 → 1,07 €. N1 casi no se entrega. Del margen de 40 € de N1+N3 desde el 4-dic quedan ~17,8 €.
+
 ## Reglas de decisión (acordadas)
 - Días 1–3 no tocar. Revisar el 5-dic por la noche.
 - Escalar +20 % cada 48 h si hay ≥3 pedidos y el coste por pedido de la hoja es < 15 € (margen para rechazos COD).
