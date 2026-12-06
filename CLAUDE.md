@@ -48,20 +48,17 @@
 | Dropi | proveedor y logística (MRW), vía Dropify |
 | Panel de ventas | https://claude.ai/artifact/U47dwJUvwYkrzkYpqwWyDL (artefacto db1610b2-6bc4-4513-b802-e511d5be34d3: Meta + hoja + Shopify en vivo) |
 
-## Estado actual (se REESCRIBE, no se añade debajo) · 3-dic-2026
-- **Producto activo:** masajeador de cuello con calor. Pack Navidad 69,90 € (2 + almohadilla + guía + envío gratis) o 1 por 49,90 € + 4,95 €. Pago contra reembolso (formulario propio) o tarjeta.
-- **Campaña de Navidad** activa desde el 3-dic, 30 €/día, anuncios N1, N2 y N3. Día 1 (cerrado): 30,19 €, 56 clics, CTR 4,2 %, CPC 0,54 €, 1 pedido real (#1004, de N3; Meta cuenta 2). N2 se llevó el 86 % del gasto sin pedidos; N1 casi no se entregó (2 €). **4-dic: N2 pausado** (38,82 € sin pedidos, más de 2 veces el coste por pedido de equilibrio, y con el «-50 %» engañoso). Siguen N1 y N3. Próxima revisión: **5-dic por la noche** (reglas en `memoria/META_ADS.md`).
-- **Flujo de pedidos** funcionando: formulario → hoja → Make (borrador en Shopify) → WhatsApp → «Marcar como pendiente» → Dropi Contrareembolso (`memoria/PEDIDOS_COD.md`). Apps Script v2 pegado (confirmado 3-dic).
-- **Compras en Meta**: solo las manda Shopify al completar un pedido. Make ya no manda nada.
-- **Fecha clave:** pedidos para Nochebuena hasta el 16-dic 23:59. Reyes 6-ene.
+## Estado actual (se REESCRIBE, no se añade debajo) · 6-dic-2026
+- **Anuncios APAGADOS** (6-dic, decisión del dueño): campaña Navidad pausada. Balance: ~92,6 €, 1 pedido (#1004, de N3). Clics baratos (CTR 2–4 %), pero la ficha no convierte: scroll medio 11–16 % en Clarity. Detalle en `memoria/META_ADS.md`.
+- **Producto:** masajeador de cuello con calor. Pack Navidad 69,90 € o 1 por 49,90 € + 4,95 €. Contra reembolso (formulario propio) o tarjeta. Flujo de pedidos funcionando (`memoria/PEDIDOS_COD.md`).
+- **Tema:** publicado v4.3. Copia v4.4 (210845204820) creada para la primera pantalla del móvil (precio y botón sin bajar), **sin cambios aún**.
+- **Fechas:** pedidos para Nochebuena hasta el 16-dic 23:59. Reyes 6-ene.
 - **Pendiente del dueño:**
-  - responder a Raimundo (el «-50 %» se fue con N2 pausado; no reutilizar ese titular);
-  - portada nueva con su medalla en Gemini;
-  - pasarme los creativos de recambio nuevos para revisarlos; posts de `marca/zentia/SOCIAL_NAVIDAD.md`;
-  - decidir si Clarity pasa a «Optimizado»;
-  - pedir revisión de la cuenta de IG (enlaces restringidos hasta el 19-dic);
-  - cancelar en Dropi el pedido de prueba #1003 si sigue abierto.
-- **Pendiente mío:** revisar la campaña el 5-dic (con Clarity); buscar los errores de JavaScript de la ficha (26 % de sesiones de Meta).
+  - quitar «-50 %» de la barra superior (editor del tema; el ahorro real es del 30 %);
+  - «4,9 · +1500 opiniones verificadas» falso en la primera pantalla (avisado; las reseñas son suyas);
+  - comprobar en Dropi que #1004 ha salido (Shopify lo da sin enviar) y cancelar #1003 si sigue;
+  - responder a Raimundo; pedir revisión de la cuenta de IG.
+- **Pendiente mío:** solo si el dueño lo pide: terminar la v4.4 o un plan nuevo de creativos.
 
 ## Mantenimiento de la memoria
 - Al terminar cada tarea: **reescribir «Estado actual»** (máx. ~20 líneas). Lo superado se borra de aquí o va al archivo temático. Nunca añadir bitácora con fecha en este archivo.
