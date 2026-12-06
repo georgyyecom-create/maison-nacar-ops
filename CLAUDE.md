@@ -58,6 +58,7 @@
   - «4,9 · +1500 opiniones verificadas» falso en la primera pantalla (avisado; las reseñas son suyas);
   - comprobar en Dropi que #1004 ha salido (Shopify lo da sin enviar) y cancelar #1003 si sigue;
   - responder a Raimundo; pedir revisión de la cuenta de IG.
+- **Informe 6-dic** `reports/Por qué fallan mis tiendas online.md`: las cuentas no salen (hace falta convertir 5,5–7,8 %; lo normal es 1–1,4 %); una tienda permanente exige alta de autónomo e IVA (~1.070 €/año). Plan: esta semana 0 €; test de Navidad opcional con tope de 100 €; en enero, decidir.
 - **Pendiente mío:** solo si el dueño lo pide: terminar la v4.4 o un plan nuevo de creativos.
 
 ## Mantenimiento de la memoria
