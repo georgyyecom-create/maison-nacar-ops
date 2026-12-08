@@ -22,3 +22,18 @@ Reglas:
 - La ficha recibe sobre todo a gente de nivel 4. Arriba del todo tienen que verse la prueba de que es honesto (qué hace y qué no), el pago al recibirlo, los 30 días y el pack.
 - El retargeting, con 100 €, tendrá una audiencia diminuta: un estático y no más.
 - Schwartz es un marco de práctica, no una ley probada. Decide el test: coste por pedido por gancho y, mientras no haya pedidos, el % que ve los 3 primeros segundos.
+
+## Formatos elegidos para el test de Reyes (lista de «30 formatos por embudo», 8-dic)
+1. **Arriba del embudo:** vídeo de plastilina V1 (ya hecho).
+2. **Aviso (nivel 4):** «No lo compres si…», con contraindicaciones reales (marcapasos, parte delantera del cuello) y «si buscas algo que haga milagros». Filtra y da confianza.
+3. **Mito o realidad (nivel 4):** «¿Da calambre? Empiezas en el nivel 1 de 15». «¿Hay que sujetarlo? No». «¿Cables? No».
+4. **Nosotros contra ellos (nivel 2–3):** fisio, cremas y almohada de masaje frente al masajeador. Sin nombrar marcas.
+5. **Chat de WhatsApp de regalo (hijos):** conversación ficticia madre e hija sobre el pack. Nunca presentada como clienta real.
+6. **Carrito con el pack (nivel 5):** captura real del carrito, 2 × 69,90 € y «Pagas al recibirlo».
+
+Descartados por falsos o arriesgados:
+- testimonio y Trustpilot: no tenemos;
+- poco stock: no está verificado;
+- descuento y tachado: no hay precio anterior real;
+- antes y después, y del día 1 al 30: son claims de salud;
+- recibo, hilo de Reddit y noticia de última hora: simulan algo real que no existe.
