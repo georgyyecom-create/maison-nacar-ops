@@ -61,6 +61,7 @@
   - responder a Raimundo; pedir revisión de la cuenta de IG.
 - **Informe 6-dic** `reports/Por qué fallan mis tiendas online.md`: las cuentas no salen (hace falta convertir 5,5–7,8 %; lo normal es 1–1,4 %); una tienda permanente exige alta de autónomo e IVA (~1.070 €/año). Plan: esta semana 0 €; test de Navidad opcional con tope de 100 €; en enero, decidir.
 - **Análisis final campaña** `reports/Análisis final campaña Navidad.md`: 93,44 €, 118 clics, 1 pedido; falla la primera pantalla y el margen (hace falta convertir 3–4 %, real 0,85 %). Meta solo veía el 15 % de las visitas (cookies).
+- **Orgánico hasta Reyes** (`reports/Vídeos de órganos que hablan.md`): órganos que hablan, elenco coral con el cuello de protagonista, 3 vídeos/semana en TikTok y Reels; corte el 6-ene si ninguno pasa de 5.000 visualizaciones y del 2,7 % de compartidos.
 - **Pendiente mío:** solo si el dueño lo pide: terminar la v4.4 o un plan nuevo de creativos.
 
 ## Mantenimiento de la memoria
