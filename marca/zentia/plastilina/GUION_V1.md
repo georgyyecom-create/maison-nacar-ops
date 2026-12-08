@@ -1,0 +1,20 @@
+# Guion vídeo plastilina V1 · «Lo que nadie te cuenta del móvil» (~50 s, 9:16)
+
+Voz: narradora castellana, cercana y tranquila. Subtítulos palabra a palabra con la palabra clave resaltada. Rótulo fijo y pequeño al final: «Animación creada con IA».
+Reglas: nada de «alivia», «dolor», «cura» ni médicos. El producto, solo con fotos reales de la ficha.
+
+| # | Plano | Imagen | Voz |
+|---|---|---|---|
+| 1 | Sofá, móvil, se frota la nuca | ✅ clip01 (Kling) | «Lo que nadie te cuenta de pasarte el día con el móvil.» |
+| 2 | Nuca abierta, músculos tensándose | ✅ clip02 (Kling) | «Cuando bajas la cabeza, los músculos de la nuca tiran para sujetarla. Y cuanto más la bajas, más tiran.» |
+| 3 | Coche, gira el cuerpo entero | ✅ clip03 (Veo Lite) | «Por la tarde, para mirar atrás con el coche, giras el cuerpo entero.» |
+| 4 | Cocina, reloj en las 19:00, mano en la nuca | Nuevo · fija con zoom | «Y a las siete, la nuca pesa como una mochila.» |
+| 5 | Mira un calendario lleno de tachones y suspira | Nuevo · animado | «Un masaje está genial… pero no puedes ir cada día.» |
+| 6 | Masajeador real, 6 cabezales | Foto real de la ficha · zoom | «Por eso existe esto: seis cabezales que amasan la nuca, y calor suave.» |
+| 7 | Cómo se usa (cargar, ponérselo, elegir modo) | Foto real de la ficha · zoom | «Te lo pones sin cables, eliges modo e intensidad, y sesiones de quince minutos.» |
+| 8 | Ella relajada en el sofá, ojos cerrados, luz de la tele | Nuevo · animado (sin producto a la vista) | «En el sofá, mientras ves la tele.» |
+| 9 | Le da una caja de regalo a su hija | Nuevo · animado | «Y viene en pack de dos: uno para ti y otro para regalar.» |
+| 10 | Todo lo que llega a casa + precio | Foto real de la ficha + rótulos | «Dos masajeadores por 69,90 €, con envío gratis. Pagas al recibirlo y tienes treinta días para probarlo.» |
+| 11 | Cierre con fecha | Rótulo | «Pídelo antes del [FECHA DROPI] y llega antes de Reyes.» |
+
+Ganchos alternativos (cambian los planos 1–3): «Lo que cuesta un masaje, una vez», «Uno para ti y otro para regalar», «¿Y si se rompe o aprieta demasiado?», «Cargados + momento de relax» (tono del afiliado de Amazon).
