@@ -8,9 +8,9 @@ segs=[
  ("img","esc4_0.png",None,3.2,None,"Y a las siete, la nuca pesa como una mochila."),
  ("vid","c_esc5_0.mp4",0,3.5,1.0,"Un masaje está genial… pero no puedes ir cada día."),
  ("img","p6_0.png",None,3.8,None,"Por eso existe esto: seis cabezales, calor constante y cuatro modos de masaje por impulsos."),
- ("img","p7b_0.png",None,3.6,None,"Sin cables. Quince niveles: empiezas en el uno y subes a tu ritmo."),
+ ("img","p7c_0.png",None,3.6,None,"Sin cables. Quince niveles: empiezas en el uno y subes a tu ritmo."),
  ("vid","c_esc8_0.mp4",0,3.0,1.0,"En el sofá, mientras ves la tele."),
- ("vid","c_esc9_0.mp4",0,2.2,1.5,"Y viene en pack de dos: uno para ti y otro para regalar."),
+ ("vid","c_esc9b_0.mp4",0,3.6,1.0,"Y viene en pack de dos: uno para ti y otro para regalar."),
  ("img","esc9_0.png",None,5.5,None,"2 masajeadores por 69,90 €. Envío gratis. Pagas al recibirlo. 30 días para probarlo."),
  ("end",None,None,3.0,None,"Pídelo antes del [FECHA] y llega antes de Reyes"),
 ]
@@ -52,5 +52,5 @@ for i,(t,src,ss,dur,slow,txt) in enumerate(segs):
     r=subprocess.run(cmd,capture_output=True,text=True)
     if r.returncode: print(i,r.stderr[-600:])
 open("seg/list.txt","w").write("".join(f"file '{os.path.abspath(o)}'\n" for o in out))
-subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i","seg/list.txt","-c","copy","borrador_v2.mp4"])
-print(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0","borrador_v2.mp4"],capture_output=True,text=True).stdout)
+subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i","seg/list.txt","-c","copy","borrador_v3.mp4"])
+print(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0","borrador_v3.mp4"],capture_output=True,text=True).stdout)
