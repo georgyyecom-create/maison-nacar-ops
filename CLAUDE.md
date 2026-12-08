@@ -21,6 +21,7 @@
 - **Las reseñas de la ficha las gestiona él: no tocarlas** (sí avisar si son falsas).
 
 ## Reglas fijas
+- **Toda decisión de negocio pasa primero por la skill `experto-ecom`.**
 - **Antes de cada tarea, mirar qué skills sirven y ejecutarlas de verdad (herramienta Skill).** Decir cuáles se usaron. Tabla en `memoria/SKILLS.md`.
 - **Nada falso**: sin reseñas ni cifras inventadas, sin tachados que no sean un precio real cobrado (regla Ómnibus: precio más bajo de los 30 días anteriores), sin contadores ni stock falsos. La urgencia, solo real (fechas de envío). Si el dueño pide algo falso, se rechaza y se da la versión honesta.
 - **Sin claims de salud** («alivia el dolor», «cura», médicos).

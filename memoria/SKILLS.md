@@ -2,6 +2,7 @@
 
 | Función | Skill que manda | Complementos |
 |---|---|---|
+| **Decisiones de negocio (primero)** | `experto-ecom` (propia: orden de decisión, cuentas, Meta 2026, contra reembolso, legal; se actualiza cada mes) | `ads-math`, `offers`, `llm-council` |
 | Diseño de páginas | `ui-taste` (elegida por el dueño) | `ui-ux-pro-max` (paletas y fuentes), `emil-design-eng` (microinteracciones), `frontend-design` (apoyo) |
 | Código de tema Shopify | `shopify-liquid-themes` | `liquid-theme-standards`, `liquid-theme-a11y`, `shopify` (API Admin) |
 | Conversión de la ficha | `cro` | `cro-ficha` (propia), `popups`, `ecommerce-checkout-optimization`, `ab-testing` |
