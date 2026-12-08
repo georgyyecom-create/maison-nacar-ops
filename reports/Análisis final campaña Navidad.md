@@ -2,26 +2,26 @@
 
 *Skills usadas: `diagnostico-anuncios`, `cro-ficha` y `ads-math` (ejecutadas con la herramienta Skill).*
 *Fuentes: Meta Ads (lecturas diarias del 3 al 6-dic; el 6-dic, hasta la pausa), Shopify (pedidos y sesiones), Clarity (API, ventanas de 24–72 h) y la hoja de pedidos.*
-*Al redactar esto, Meta estaba desconectado. Faltan el desglose por ubicación, por edad y por visitas a la página de destino, y los céntimos que se gastaran el 6-dic después de la última lectura.*
+*Datos de Meta cerrados el 8-dic (con «maximum»): 93,44 € de gasto, 5.011 impresiones y 118 clics. En las tablas por día, el 6-dic está cortado en la última lectura.*
 
 ## 1. Veredicto en una frase
-Los anuncios conseguían clics baratos, pero la ficha y la oferta no convertían lo suficiente para cubrir el margen: **92,64 € por 1 pedido, cuando el coste por pedido que se puede pagar es de 19–27 €**. Hay pocos datos, pero bastan para decir que esto, tal como estaba, no salía a cuenta.
+Los anuncios conseguían clics baratos, pero la ficha y la oferta no convertían lo suficiente para cubrir el margen: **93,44 € por 1 pedido, cuando el coste por pedido que se puede pagar es de 19–27 €**. Hay pocos datos, pero bastan para decir que esto, tal como estaba, no salía a cuenta.
 
 ## 2. Números globales
 
 | Indicador | Valor |
 |---|---|
-| Gasto | **92,64 €** (4 días) |
-| Impresiones | 4.978 |
-| Clics en el enlace | 117 |
+| Gasto | **93,44 €** (4 días) |
+| Impresiones | 5.011 |
+| Clics en el enlace | 118 |
 | CTR de enlace | **2,35 %** (lo bueno empieza en ≥ 1,5 %) |
 | CPC medio | **0,79 €** (la media en España ronda los 0,46–0,71 €) |
 | CPM | 18,6 € (la media en España ronda los 10 €; en noviembre-diciembre sube a ~15 €) |
 | Pedidos reales (hoja y Shopify) | **1** (#1004, 54,85 €, contra reembolso) |
-| Conversión (pedidos / clics) | **0,85 %** |
-| Coste por pedido (CPA) | **92,64 €** |
+| Conversión (pedidos / clics) | **0,85 %** (1 de 118) |
+| Coste por pedido (CPA) | **93,44 €** |
 | Ingresos | 54,85 € con IVA (45,33 € sin IVA) |
-| Resultado después de anuncios | **unos −74 €** (19 € de margen del pedido − 92,64 €) |
+| Resultado después de anuncios | **unos −74 €** (19 € de margen del pedido − 93,44 €) |
 
 Meta contó 2 compras porque duplicó la de Make. Para estas cifras solo vale la hoja de pedidos.
 
@@ -31,7 +31,7 @@ Meta contó 2 compras porque duplicó la de Make. Para estas cifras solo vale la
 |---|---|---|---|---|---|---|---|
 | N2 «Post-it mamá» (con «-50 %») | 40,09 € | 2.505 | 54 | 2,2 % | 0,74 € | 0 | **la peor**: scroll ~8 %, ~10 s de atención |
 | N3 «6 vs 2 cabezales» | 28,28 € | 1.369 | 31 | 2,3 % | 0,91 € | **1** | **la mejor**: scroll 22–39 %, 23–137 s de atención |
-| N1 «Vídeo POV madre» | 24,27 € | 1.104 | 32 | 2,9 % | 0,76 € | 0 | regular: scroll ~14 %, ~14 s de atención |
+| N1 «Vídeo POV madre» | 25,07 € | 1.137 | 33 | 2,9 % | 0,76 € | 0 | regular: scroll ~14 %, ~14 s de atención |
 
 - **N2 se llevó el 43 % del gasto el primer día** y trajo curiosos. El «-50 %» atraía clics, pero de gente que no tenía intención de comprar.
 - **N3 era el anuncio honesto:** enseñaba el producto real y el precio claro. Trajo menos visitas, pero de gente que leía, y de ahí salió la venta.
@@ -114,6 +114,42 @@ Meta contó 2 compras porque duplicó la de Make. Para estas cifras solo vale la
 5. **Anuncios que enseñen el producto real y el precio,** como N3, no ganchos de curiosidad como N2.
 6. **Dar a cada anuncio su propio presupuesto (conjunto aparte)** si de verdad quieres probarlo. Si no, Meta se lo da todo a uno.
 
+## 11. Desglose de Meta (añadido el 8-dic)
+
+**Por ubicación:**
+
+| Ubicación | Gasto | Clics | CTR | CPC | Visitas a la página* | Compras (Meta) |
+|---|---|---|---|---|---|---|
+| **Facebook feed** | 30,29 € | 38 | **4,9 %** | **0,35 €** | 7 | **2** (es 1 real) |
+| Instagram feed | 28,41 € | 29 | 2,4 % | **0,95 €** | 3 | 0 |
+| Instagram Stories | 21,55 € | 28 | 2,6 % | 0,74 € | 4 | 0 |
+| Facebook Reels | 11,87 € | 20 | 3,3 % | 0,44 € | 4 | 0 |
+| Facebook Stories | 1,32 € | 3 | 6,8 % | 0,44 € | 0 | 0 |
+
+- **El Facebook feed fue lo mejor:** el clic más barato, el mejor CTR y la única venta.
+- **Instagram (feed y Stories) se llevó el 53 % del gasto** con el clic más caro y 0 ventas. Además, en Clarity las visitas desde **Instagram en Android casi no leían nada** (7 % de scroll).
+
+**Por edad y sexo:**
+
+| Edad | Gasto | Clics | CTR |
+|---|---|---|---|
+| 18–34 | 9,0 € | 15 | 2,3 % |
+| 35–44 | 10,9 € | 16 | 2,5 % (aquí está la venta: mujer de 35–44) |
+| 45–54 | **30,8 €** | 26 | 2,9 % |
+| 55–64 | **25,7 €** | 31 | 3,6 % (mujeres: **4,6 %**) |
+| 65+ | 17,0 € | 30 | **5,6–6,4 %** (el clic más barato) |
+
+- **El 60 % del gasto fue a mayores de 45.** Hicieron mucho clic pero no compraron. A partir de 65 años es justo el público que menos se fía de pagar en una tienda online que no conoce.
+- **La única compradora tenía entre 35 y 44 años**, una franja que solo se llevó el 12 % del gasto. Con 1 venta no da para sacar conclusiones, pero sería por donde empezar a probar.
+
+**El vídeo (N1):** de 1.137 impresiones, 334 personas vieron al menos el 25 % (29 %) y 76 lo vieron entero o 15 s (6,7 %). **El gancho funcionaba bien.** Luego las visitas leían poco la ficha.
+
+**\* El dato más importante del desglose: Meta solo «vio» 18 visitas a la página de los 118 clics (15 %).** Clarity, que no depende del banner de cookies, registra casi todas. **La gente sí llegaba**, pero el píxel de Meta solo se activa si el visitante acepta las cookies. Resultado: **Meta aprendía con 1 de cada 6–7 visitas y con casi ninguna compra.** Con tan poca información, el algoritmo no podía encontrar compradores, y por eso repartía el dinero por clics baratos (Instagram, mayores de 65). Es un problema de fondo para cualquier campaña futura con optimización a compra en una tienda que tenga banner de cookies.
+
+## 12. Dropi (captura del 8-dic)
+- En los últimos 30 días: **4 pedidos entrados, 1 confirmado (#1004), 0 entregados y 1 en tránsito.**
+- **#1004 sigue en tránsito** desde el 3-dic (54,85 € «en tránsito»). Si en 2–3 días no se ha entregado, hay que reclamarlo a Dropi o a MRW.
+- Saldo: 293,26 € con un **préstamo de 300 €**, así que para retirar hay 0 €.
+
 ## Pendiente
-- **Comprobar en Dropi el estado de #1004** y, si se ha entregado, apuntar cuánto has cobrado de verdad.
-- **Volver a conectar Meta Ads** (en claude.ai, Configuración → Conectores) para añadir el desglose por ubicación, edad y visitas a la página.
+- **#1004 en tránsito desde el 3-dic:** si no se entrega en 2–3 días, reclamar. Cuando se entregue, apuntar lo cobrado de verdad.
