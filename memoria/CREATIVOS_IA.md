@@ -2,7 +2,7 @@
 
 ## Herramientas del dueño
 - Imágenes: app **Gemini Pro** (gratis). Escribo los prompts con el texto incluido (Gemini rotula bien).
-- Vídeo: **Google Flow** (Veo, Omni Flash), tokens de **CapCut / Seedance**, ordenador potente para modelos locales.
+- Vídeo: **Google Flow** con plan Google AI **Plus**: 250 puntos (se restablecen el 6-ene; marca de agua desactivable). Veo 3.1 Lite = 10 pts por clip de 8 s → ~25 clips. (Veo, Omni Flash), tokens de **CapCut / Seedance**, ordenador potente para modelos locales.
 - Montaje: `npx hyperframes` (skill hyperframes) y `marca/zentia/ads/masajeador/video-v1/montaje.py` (ffmpeg, voz Kokoro `ef_dora`, música de HeyGen con `media-use`, loudnorm).
 
 ## Formato
