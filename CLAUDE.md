@@ -14,6 +14,7 @@
 - **Copiar lo que ya vende** (competidores, Biblioteca de Anuncios) antes que inventar.
 - **Sin apps de terceros** si se puede hacer a mano.
 - **Automatizar** todo lo posible; no le gusta aceptar permisos a cada paso.
+- **No graba vídeos ni tiene el producto en casa**: los creativos, con IA, vídeos del proveedor o creadores. Nunca proponerle grabar.
 - Prompts de imagen **de uno en uno**.
 - Instrucciones para otros chats o agentes: que se ejecuten **sin hacer preguntas**.
 - Antes de tareas grandes, buscar skills actualizadas (`find-skills`).
