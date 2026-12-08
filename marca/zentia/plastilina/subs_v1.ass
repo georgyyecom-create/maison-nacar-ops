@@ -4,139 +4,139 @@ PlayResX: 720
 PlayResY: 1280
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: D,DejaVu Sans,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,50,50,300,1
+Style: D,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,50,50,300,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.20,D,,0,0,0,,{\c&H00E1FF&}Lo{\c&HFFFFFF&} que nadie
-Dialogue: 0,0:00:00.20,0:00:00.31,D,,0,0,0,,Lo {\c&H00E1FF&}que{\c&HFFFFFF&} nadie
-Dialogue: 0,0:00:00.31,0:00:00.65,D,,0,0,0,,Lo que {\c&H00E1FF&}nadie{\c&HFFFFFF&}
-Dialogue: 0,0:00:00.58,0:00:00.70,D,,0,0,0,,{\c&H00E1FF&}te{\c&HFFFFFF&} cuenta de
-Dialogue: 0,0:00:00.70,0:00:01.04,D,,0,0,0,,te {\c&H00E1FF&}cuenta{\c&HFFFFFF&} de
-Dialogue: 0,0:00:01.04,0:00:01.23,D,,0,0,0,,te cuenta {\c&H00E1FF&}de{\c&HFFFFFF&}
-Dialogue: 0,0:00:01.16,0:00:01.53,D,,0,0,0,,{\c&H00E1FF&}pasarte{\c&HFFFFFF&} el día
-Dialogue: 0,0:00:01.53,0:00:01.64,D,,0,0,0,,pasarte {\c&H00E1FF&}el{\c&HFFFFFF&} día
-Dialogue: 0,0:00:01.64,0:00:01.88,D,,0,0,0,,pasarte el {\c&H00E1FF&}día{\c&HFFFFFF&}
-Dialogue: 0,0:00:01.81,0:00:02.00,D,,0,0,0,,{\c&H00E1FF&}con{\c&HFFFFFF&} el móvil.
-Dialogue: 0,0:00:02.00,0:00:02.11,D,,0,0,0,,con {\c&H00E1FF&}el{\c&HFFFFFF&} móvil.
-Dialogue: 0,0:00:02.11,0:00:02.58,D,,0,0,0,,con el {\c&H00E1FF&}móvil.{\c&HFFFFFF&}
-Dialogue: 0,0:00:02.81,0:00:03.14,D,,0,0,0,,{\c&H00E1FF&}Cuando{\c&HFFFFFF&} bajas la
-Dialogue: 0,0:00:03.14,0:00:03.38,D,,0,0,0,,Cuando {\c&H00E1FF&}bajas{\c&HFFFFFF&} la
-Dialogue: 0,0:00:03.38,0:00:03.56,D,,0,0,0,,Cuando bajas {\c&H00E1FF&}la{\c&HFFFFFF&}
-Dialogue: 0,0:00:03.47,0:00:04.07,D,,0,0,0,,{\c&H00E1FF&}cabeza,{\c&HFFFFFF&}
-Dialogue: 0,0:00:03.99,0:00:04.21,D,,0,0,0,,{\c&H00E1FF&}los{\c&HFFFFFF&} músculos de
-Dialogue: 0,0:00:04.21,0:00:04.61,D,,0,0,0,,los {\c&H00E1FF&}músculos{\c&HFFFFFF&} de
-Dialogue: 0,0:00:04.61,0:00:04.78,D,,0,0,0,,los músculos {\c&H00E1FF&}de{\c&HFFFFFF&}
-Dialogue: 0,0:00:04.69,0:00:04.78,D,,0,0,0,,{\c&H00E1FF&}la{\c&HFFFFFF&} nuca tiran
-Dialogue: 0,0:00:04.78,0:00:05.04,D,,0,0,0,,la {\c&H00E1FF&}nuca{\c&HFFFFFF&} tiran
-Dialogue: 0,0:00:05.04,0:00:05.39,D,,0,0,0,,la nuca {\c&H00E1FF&}tiran{\c&HFFFFFF&}
-Dialogue: 0,0:00:05.32,0:00:05.52,D,,0,0,0,,{\c&H00E1FF&}para{\c&HFFFFFF&} sujetarla.
-Dialogue: 0,0:00:05.52,0:00:06.33,D,,0,0,0,,para {\c&H00E1FF&}sujetarla.{\c&HFFFFFF&}
-Dialogue: 0,0:00:06.46,0:00:06.61,D,,0,0,0,,{\c&H00E1FF&}Y{\c&HFFFFFF&} cuanto más
-Dialogue: 0,0:00:06.61,0:00:06.90,D,,0,0,0,,Y {\c&H00E1FF&}cuanto{\c&HFFFFFF&} más
-Dialogue: 0,0:00:06.90,0:00:07.13,D,,0,0,0,,Y cuanto {\c&H00E1FF&}más{\c&HFFFFFF&}
-Dialogue: 0,0:00:07.06,0:00:07.16,D,,0,0,0,,{\c&H00E1FF&}la{\c&HFFFFFF&} bajas,
-Dialogue: 0,0:00:07.16,0:00:07.60,D,,0,0,0,,la {\c&H00E1FF&}bajas,{\c&HFFFFFF&}
-Dialogue: 0,0:00:07.50,0:00:07.74,D,,0,0,0,,{\c&H00E1FF&}más{\c&HFFFFFF&} tiran.
-Dialogue: 0,0:00:07.74,0:00:08.32,D,,0,0,0,,más {\c&H00E1FF&}tiran.{\c&HFFFFFF&}
-Dialogue: 0,0:00:08.55,0:00:08.76,D,,0,0,0,,{\c&H00E1FF&}Por{\c&HFFFFFF&} la tarde,
-Dialogue: 0,0:00:08.76,0:00:08.88,D,,0,0,0,,Por {\c&H00E1FF&}la{\c&HFFFFFF&} tarde,
-Dialogue: 0,0:00:08.88,0:00:09.39,D,,0,0,0,,Por la {\c&H00E1FF&}tarde,{\c&HFFFFFF&}
-Dialogue: 0,0:00:09.29,0:00:09.48,D,,0,0,0,,{\c&H00E1FF&}para{\c&HFFFFFF&} mirar atrás
-Dialogue: 0,0:00:09.48,0:00:09.75,D,,0,0,0,,para {\c&H00E1FF&}mirar{\c&HFFFFFF&} atrás
-Dialogue: 0,0:00:09.75,0:00:10.09,D,,0,0,0,,para mirar {\c&H00E1FF&}atrás{\c&HFFFFFF&}
-Dialogue: 0,0:00:10.01,0:00:10.16,D,,0,0,0,,{\c&H00E1FF&}con{\c&HFFFFFF&} el coche,
-Dialogue: 0,0:00:10.16,0:00:10.27,D,,0,0,0,,con {\c&H00E1FF&}el{\c&HFFFFFF&} coche,
-Dialogue: 0,0:00:10.27,0:00:10.67,D,,0,0,0,,con el {\c&H00E1FF&}coche,{\c&HFFFFFF&}
-Dialogue: 0,0:00:10.57,0:00:10.90,D,,0,0,0,,{\c&H00E1FF&}giras{\c&HFFFFFF&} el cuerpo
-Dialogue: 0,0:00:10.90,0:00:11.01,D,,0,0,0,,giras {\c&H00E1FF&}el{\c&HFFFFFF&} cuerpo
-Dialogue: 0,0:00:11.01,0:00:11.42,D,,0,0,0,,giras el {\c&H00E1FF&}cuerpo{\c&HFFFFFF&}
-Dialogue: 0,0:00:11.34,0:00:12.11,D,,0,0,0,,{\c&H00E1FF&}entero.{\c&HFFFFFF&}
-Dialogue: 0,0:00:12.34,0:00:12.51,D,,0,0,0,,{\c&H00E1FF&}Y{\c&HFFFFFF&} a las
-Dialogue: 0,0:00:12.51,0:00:12.58,D,,0,0,0,,Y {\c&H00E1FF&}a{\c&HFFFFFF&} las
-Dialogue: 0,0:00:12.58,0:00:12.83,D,,0,0,0,,Y a {\c&H00E1FF&}las{\c&HFFFFFF&}
-Dialogue: 0,0:00:12.73,0:00:13.28,D,,0,0,0,,{\c&H00E1FF&}siete,{\c&HFFFFFF&}
-Dialogue: 0,0:00:13.25,0:00:13.38,D,,0,0,0,,{\c&H00E1FF&}la{\c&HFFFFFF&} nuca pesa
-Dialogue: 0,0:00:13.38,0:00:13.65,D,,0,0,0,,la {\c&H00E1FF&}nuca{\c&HFFFFFF&} pesa
-Dialogue: 0,0:00:13.65,0:00:13.98,D,,0,0,0,,la nuca {\c&H00E1FF&}pesa{\c&HFFFFFF&}
-Dialogue: 0,0:00:13.91,0:00:14.12,D,,0,0,0,,{\c&H00E1FF&}como{\c&HFFFFFF&} una mochila.
-Dialogue: 0,0:00:14.12,0:00:14.28,D,,0,0,0,,como {\c&H00E1FF&}una{\c&HFFFFFF&} mochila.
-Dialogue: 0,0:00:14.28,0:00:15.15,D,,0,0,0,,como una {\c&H00E1FF&}mochila.{\c&HFFFFFF&}
-Dialogue: 0,0:00:15.38,0:00:15.54,D,,0,0,0,,{\c&H00E1FF&}Un{\c&HFFFFFF&} masaje está
-Dialogue: 0,0:00:15.54,0:00:15.91,D,,0,0,0,,Un {\c&H00E1FF&}masaje{\c&HFFFFFF&} está
-Dialogue: 0,0:00:15.91,0:00:16.21,D,,0,0,0,,Un masaje {\c&H00E1FF&}está{\c&HFFFFFF&}
-Dialogue: 0,0:00:16.15,0:00:16.71,D,,0,0,0,,{\c&H00E1FF&}genial...{\c&HFFFFFF&}
-Dialogue: 0,0:00:16.80,0:00:17.02,D,,0,0,0,,{\c&H00E1FF&}pero{\c&HFFFFFF&} no puedes
-Dialogue: 0,0:00:17.02,0:00:17.13,D,,0,0,0,,pero {\c&H00E1FF&}no{\c&HFFFFFF&} puedes
-Dialogue: 0,0:00:17.13,0:00:17.51,D,,0,0,0,,pero no {\c&H00E1FF&}puedes{\c&HFFFFFF&}
-Dialogue: 0,0:00:17.45,0:00:17.56,D,,0,0,0,,{\c&H00E1FF&}ir{\c&HFFFFFF&} cada día.
-Dialogue: 0,0:00:17.56,0:00:17.81,D,,0,0,0,,ir {\c&H00E1FF&}cada{\c&HFFFFFF&} día.
-Dialogue: 0,0:00:17.81,0:00:18.43,D,,0,0,0,,ir cada {\c&H00E1FF&}día.{\c&HFFFFFF&}
-Dialogue: 0,0:00:18.66,0:00:18.89,D,,0,0,0,,{\c&H00E1FF&}Por{\c&HFFFFFF&} eso existe
-Dialogue: 0,0:00:18.89,0:00:19.03,D,,0,0,0,,Por {\c&H00E1FF&}eso{\c&HFFFFFF&} existe
-Dialogue: 0,0:00:19.03,0:00:19.49,D,,0,0,0,,Por eso {\c&H00E1FF&}existe{\c&HFFFFFF&}
-Dialogue: 0,0:00:19.43,0:00:19.89,D,,0,0,0,,{\c&H00E1FF&}esto:{\c&HFFFFFF&}
-Dialogue: 0,0:00:19.95,0:00:20.22,D,,0,0,0,,{\c&H00E1FF&}6{\c&HFFFFFF&} cabezales,
-Dialogue: 0,0:00:20.22,0:00:20.92,D,,0,0,0,,6 {\c&H00E1FF&}cabezales,{\c&HFFFFFF&}
-Dialogue: 0,0:00:20.82,0:00:21.11,D,,0,0,0,,{\c&H00E1FF&}calor{\c&HFFFFFF&} constante y
-Dialogue: 0,0:00:21.11,0:00:21.73,D,,0,0,0,,calor {\c&H00E1FF&}constante{\c&HFFFFFF&} y
-Dialogue: 0,0:00:21.73,0:00:21.89,D,,0,0,0,,calor constante {\c&H00E1FF&}y{\c&HFFFFFF&}
-Dialogue: 0,0:00:21.84,0:00:22.12,D,,0,0,0,,{\c&H00E1FF&}4{\c&HFFFFFF&} modos de
-Dialogue: 0,0:00:22.12,0:00:22.42,D,,0,0,0,,4 {\c&H00E1FF&}modos{\c&HFFFFFF&} de
-Dialogue: 0,0:00:22.42,0:00:22.59,D,,0,0,0,,4 modos {\c&H00E1FF&}de{\c&HFFFFFF&}
-Dialogue: 0,0:00:22.52,0:00:22.87,D,,0,0,0,,{\c&H00E1FF&}masaje{\c&HFFFFFF&} por impulsos.
-Dialogue: 0,0:00:22.87,0:00:23.04,D,,0,0,0,,masaje {\c&H00E1FF&}por{\c&HFFFFFF&} impulsos.
-Dialogue: 0,0:00:23.04,0:00:23.80,D,,0,0,0,,masaje por {\c&H00E1FF&}impulsos.{\c&HFFFFFF&}
-Dialogue: 0,0:00:24.03,0:00:24.33,D,,0,0,0,,{\c&H00E1FF&}Sin{\c&HFFFFFF&} cables.
-Dialogue: 0,0:00:24.33,0:00:24.97,D,,0,0,0,,Sin {\c&H00E1FF&}cables.{\c&HFFFFFF&}
-Dialogue: 0,0:00:25.03,0:00:25.37,D,,0,0,0,,{\c&H00E1FF&}15{\c&HFFFFFF&} niveles:
-Dialogue: 0,0:00:25.37,0:00:25.90,D,,0,0,0,,15 {\c&H00E1FF&}niveles:{\c&HFFFFFF&}
-Dialogue: 0,0:00:25.82,0:00:26.26,D,,0,0,0,,{\c&H00E1FF&}empiezas{\c&HFFFFFF&} en el
-Dialogue: 0,0:00:26.26,0:00:26.38,D,,0,0,0,,empiezas {\c&H00E1FF&}en{\c&HFFFFFF&} el
-Dialogue: 0,0:00:26.38,0:00:26.55,D,,0,0,0,,empiezas en {\c&H00E1FF&}el{\c&HFFFFFF&}
-Dialogue: 0,0:00:26.52,0:00:26.71,D,,0,0,0,,{\c&H00E1FF&}1{\c&HFFFFFF&} y subes
-Dialogue: 0,0:00:26.71,0:00:26.80,D,,0,0,0,,1 {\c&H00E1FF&}y{\c&HFFFFFF&} subes
-Dialogue: 0,0:00:26.80,0:00:27.16,D,,0,0,0,,1 y {\c&H00E1FF&}subes{\c&HFFFFFF&}
-Dialogue: 0,0:00:27.08,0:00:27.15,D,,0,0,0,,{\c&H00E1FF&}a{\c&HFFFFFF&} tu ritmo.
-Dialogue: 0,0:00:27.15,0:00:27.30,D,,0,0,0,,a {\c&H00E1FF&}tu{\c&HFFFFFF&} ritmo.
-Dialogue: 0,0:00:27.30,0:00:27.87,D,,0,0,0,,a tu {\c&H00E1FF&}ritmo.{\c&HFFFFFF&}
-Dialogue: 0,0:00:28.09,0:00:28.30,D,,0,0,0,,{\c&H00E1FF&}En{\c&HFFFFFF&} el sofá,
-Dialogue: 0,0:00:28.30,0:00:28.38,D,,0,0,0,,En {\c&H00E1FF&}el{\c&HFFFFFF&} sofá,
-Dialogue: 0,0:00:28.38,0:00:28.92,D,,0,0,0,,En el {\c&H00E1FF&}sofá,{\c&HFFFFFF&}
-Dialogue: 0,0:00:28.86,0:00:29.22,D,,0,0,0,,{\c&H00E1FF&}mientras{\c&HFFFFFF&} ves la
-Dialogue: 0,0:00:29.22,0:00:29.36,D,,0,0,0,,mientras {\c&H00E1FF&}ves{\c&HFFFFFF&} la
-Dialogue: 0,0:00:29.36,0:00:29.55,D,,0,0,0,,mientras ves {\c&H00E1FF&}la{\c&HFFFFFF&}
-Dialogue: 0,0:00:29.47,0:00:30.11,D,,0,0,0,,{\c&H00E1FF&}tele.{\c&HFFFFFF&}
-Dialogue: 0,0:00:30.59,0:00:30.76,D,,0,0,0,,{\c&H00E1FF&}Y{\c&HFFFFFF&} viene en
-Dialogue: 0,0:00:30.76,0:00:30.96,D,,0,0,0,,Y {\c&H00E1FF&}viene{\c&HFFFFFF&} en
-Dialogue: 0,0:00:30.96,0:00:31.13,D,,0,0,0,,Y viene {\c&H00E1FF&}en{\c&HFFFFFF&}
-Dialogue: 0,0:00:31.07,0:00:31.29,D,,0,0,0,,{\c&H00E1FF&}pack{\c&HFFFFFF&} de dos:
-Dialogue: 0,0:00:31.29,0:00:31.40,D,,0,0,0,,pack {\c&H00E1FF&}de{\c&HFFFFFF&} dos:
-Dialogue: 0,0:00:31.40,0:00:31.80,D,,0,0,0,,pack de {\c&H00E1FF&}dos:{\c&HFFFFFF&}
-Dialogue: 0,0:00:31.74,0:00:31.94,D,,0,0,0,,{\c&H00E1FF&}uno{\c&HFFFFFF&} para ti
-Dialogue: 0,0:00:31.94,0:00:32.17,D,,0,0,0,,uno {\c&H00E1FF&}para{\c&HFFFFFF&} ti
-Dialogue: 0,0:00:32.17,0:00:32.45,D,,0,0,0,,uno para {\c&H00E1FF&}ti{\c&HFFFFFF&}
-Dialogue: 0,0:00:32.40,0:00:32.51,D,,0,0,0,,{\c&H00E1FF&}y{\c&HFFFFFF&} otro para
-Dialogue: 0,0:00:32.51,0:00:32.72,D,,0,0,0,,y {\c&H00E1FF&}otro{\c&HFFFFFF&} para
-Dialogue: 0,0:00:32.72,0:00:33.01,D,,0,0,0,,y otro {\c&H00E1FF&}para{\c&HFFFFFF&}
-Dialogue: 0,0:00:32.96,0:00:33.87,D,,0,0,0,,{\c&H00E1FF&}regalar.{\c&HFFFFFF&}
-Dialogue: 0,0:00:34.10,0:00:34.41,D,,0,0,0,,{\c&H00E1FF&}2{\c&HFFFFFF&} masajeadores por
-Dialogue: 0,0:00:34.41,0:00:35.11,D,,0,0,0,,2 {\c&H00E1FF&}masajeadores{\c&HFFFFFF&} por
-Dialogue: 0,0:00:35.11,0:00:35.34,D,,0,0,0,,2 masajeadores {\c&H00E1FF&}por{\c&HFFFFFF&}
-Dialogue: 0,0:00:35.26,0:00:36.73,D,,0,0,0,,{\c&H00E1FF&}69,90 €,{\c&HFFFFFF&}
-Dialogue: 0,0:00:36.64,0:00:36.84,D,,0,0,0,,{\c&H00E1FF&}con{\c&HFFFFFF&} envío gratis.
-Dialogue: 0,0:00:36.84,0:00:37.12,D,,0,0,0,,con {\c&H00E1FF&}envío{\c&HFFFFFF&} gratis.
-Dialogue: 0,0:00:37.12,0:00:37.74,D,,0,0,0,,con envío {\c&H00E1FF&}gratis.{\c&HFFFFFF&}
-Dialogue: 0,0:00:37.79,0:00:38.15,D,,0,0,0,,{\c&H00E1FF&}Pagas{\c&HFFFFFF&} al recibirlo,
-Dialogue: 0,0:00:38.15,0:00:38.28,D,,0,0,0,,Pagas {\c&H00E1FF&}al{\c&HFFFFFF&} recibirlo,
-Dialogue: 0,0:00:38.28,0:00:38.96,D,,0,0,0,,Pagas al {\c&H00E1FF&}recibirlo,{\c&HFFFFFF&}
-Dialogue: 0,0:00:38.86,0:00:38.95,D,,0,0,0,,{\c&H00E1FF&}y{\c&HFFFFFF&} tienes 30
-Dialogue: 0,0:00:38.95,0:00:39.23,D,,0,0,0,,y {\c&H00E1FF&}tienes{\c&HFFFFFF&} 30
-Dialogue: 0,0:00:39.23,0:00:39.64,D,,0,0,0,,y tienes {\c&H00E1FF&}30{\c&HFFFFFF&}
-Dialogue: 0,0:00:39.57,0:00:39.81,D,,0,0,0,,{\c&H00E1FF&}días{\c&HFFFFFF&} para probarlo.
-Dialogue: 0,0:00:39.81,0:00:40.01,D,,0,0,0,,días {\c&H00E1FF&}para{\c&HFFFFFF&} probarlo.
-Dialogue: 0,0:00:40.01,0:00:40.86,D,,0,0,0,,días para {\c&H00E1FF&}probarlo.{\c&HFFFFFF&}
-Dialogue: 0,0:00:41.09,0:00:41.46,D,,0,0,0,,{\c&H00E1FF&}Pídelo{\c&HFFFFFF&} ahora en
-Dialogue: 0,0:00:41.46,0:00:41.71,D,,0,0,0,,Pídelo {\c&H00E1FF&}ahora{\c&HFFFFFF&} en
-Dialogue: 0,0:00:41.71,0:00:41.87,D,,0,0,0,,Pídelo ahora {\c&H00E1FF&}en{\c&HFFFFFF&}
-Dialogue: 0,0:00:41.81,0:00:41.93,D,,0,0,0,,{\c&H00E1FF&}el{\c&HFFFFFF&} enlace.
-Dialogue: 0,0:00:41.93,0:00:42.74,D,,0,0,0,,el {\c&H00E1FF&}enlace.{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.00,0:00:00.20,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Lo{\c&HFFFFFF&} que nadie te cuenta
+Dialogue: 0,0:00:00.20,0:00:00.31,D,,0,0,0,,{\an5\pos(360,1000)\q2}Lo {\c&H00E1FF&}que{\c&HFFFFFF&} nadie te cuenta
+Dialogue: 0,0:00:00.31,0:00:00.58,D,,0,0,0,,{\an5\pos(360,1000)\q2}Lo que {\c&H00E1FF&}nadie{\c&HFFFFFF&} te cuenta
+Dialogue: 0,0:00:00.58,0:00:00.70,D,,0,0,0,,{\an5\pos(360,1000)\q2}Lo que nadie {\c&H00E1FF&}te{\c&HFFFFFF&} cuenta
+Dialogue: 0,0:00:00.70,0:00:01.04,D,,0,0,0,,{\an5\pos(360,1000)\q2}Lo que nadie te {\c&H00E1FF&}cuenta{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.04,0:00:01.16,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}de{\c&HFFFFFF&} pasarte el día
+Dialogue: 0,0:00:01.16,0:00:01.53,D,,0,0,0,,{\an5\pos(360,1000)\q2}de {\c&H00E1FF&}pasarte{\c&HFFFFFF&} el día
+Dialogue: 0,0:00:01.53,0:00:01.64,D,,0,0,0,,{\an5\pos(360,1000)\q2}de pasarte {\c&H00E1FF&}el{\c&HFFFFFF&} día
+Dialogue: 0,0:00:01.64,0:00:01.81,D,,0,0,0,,{\an5\pos(360,1000)\q2}de pasarte el {\c&H00E1FF&}día{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.81,0:00:02.00,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}con{\c&HFFFFFF&} el móvil.
+Dialogue: 0,0:00:02.00,0:00:02.11,D,,0,0,0,,{\an5\pos(360,1000)\q2}con {\c&H00E1FF&}el{\c&HFFFFFF&} móvil.
+Dialogue: 0,0:00:02.11,0:00:02.58,D,,0,0,0,,{\an5\pos(360,1000)\q2}con el {\c&H00E1FF&}móvil.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.81,0:00:03.14,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Cuando{\c&HFFFFFF&} bajas la cabeza,
+Dialogue: 0,0:00:03.14,0:00:03.38,D,,0,0,0,,{\an5\pos(360,1000)\q2}Cuando {\c&H00E1FF&}bajas{\c&HFFFFFF&} la cabeza,
+Dialogue: 0,0:00:03.38,0:00:03.47,D,,0,0,0,,{\an5\pos(360,1000)\q2}Cuando bajas {\c&H00E1FF&}la{\c&HFFFFFF&} cabeza,
+Dialogue: 0,0:00:03.47,0:00:03.99,D,,0,0,0,,{\an5\pos(360,1000)\q2}Cuando bajas la {\c&H00E1FF&}cabeza,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.99,0:00:04.21,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}los{\c&HFFFFFF&} músculos de la
+Dialogue: 0,0:00:04.21,0:00:04.61,D,,0,0,0,,{\an5\pos(360,1000)\q2}los {\c&H00E1FF&}músculos{\c&HFFFFFF&} de la
+Dialogue: 0,0:00:04.61,0:00:04.69,D,,0,0,0,,{\an5\pos(360,1000)\q2}los músculos {\c&H00E1FF&}de{\c&HFFFFFF&} la
+Dialogue: 0,0:00:04.69,0:00:04.78,D,,0,0,0,,{\an5\pos(360,1000)\q2}los músculos de {\c&H00E1FF&}la{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.78,0:00:05.04,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}nuca{\c&HFFFFFF&} tiran para sujetarla.
+Dialogue: 0,0:00:05.04,0:00:05.32,D,,0,0,0,,{\an5\pos(360,1000)\q2}nuca {\c&H00E1FF&}tiran{\c&HFFFFFF&} para sujetarla.
+Dialogue: 0,0:00:05.32,0:00:05.52,D,,0,0,0,,{\an5\pos(360,1000)\q2}nuca tiran {\c&H00E1FF&}para{\c&HFFFFFF&} sujetarla.
+Dialogue: 0,0:00:05.52,0:00:06.33,D,,0,0,0,,{\an5\pos(360,1000)\q2}nuca tiran para {\c&H00E1FF&}sujetarla.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.46,0:00:06.61,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Y{\c&HFFFFFF&} cuanto más la bajas,
+Dialogue: 0,0:00:06.61,0:00:06.90,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y {\c&H00E1FF&}cuanto{\c&HFFFFFF&} más la bajas,
+Dialogue: 0,0:00:06.90,0:00:07.06,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y cuanto {\c&H00E1FF&}más{\c&HFFFFFF&} la bajas,
+Dialogue: 0,0:00:07.06,0:00:07.16,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y cuanto más {\c&H00E1FF&}la{\c&HFFFFFF&} bajas,
+Dialogue: 0,0:00:07.16,0:00:07.50,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y cuanto más la {\c&H00E1FF&}bajas,{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.50,0:00:07.74,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}más{\c&HFFFFFF&} tiran.
+Dialogue: 0,0:00:07.74,0:00:08.32,D,,0,0,0,,{\an5\pos(360,1000)\q2}más {\c&H00E1FF&}tiran.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.55,0:00:08.76,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Por{\c&HFFFFFF&} la tarde,
+Dialogue: 0,0:00:08.76,0:00:08.88,D,,0,0,0,,{\an5\pos(360,1000)\q2}Por {\c&H00E1FF&}la{\c&HFFFFFF&} tarde,
+Dialogue: 0,0:00:08.88,0:00:09.29,D,,0,0,0,,{\an5\pos(360,1000)\q2}Por la {\c&H00E1FF&}tarde,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.29,0:00:09.48,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}para{\c&HFFFFFF&} mirar atrás
+Dialogue: 0,0:00:09.48,0:00:09.75,D,,0,0,0,,{\an5\pos(360,1000)\q2}para {\c&H00E1FF&}mirar{\c&HFFFFFF&} atrás
+Dialogue: 0,0:00:09.75,0:00:10.01,D,,0,0,0,,{\an5\pos(360,1000)\q2}para mirar {\c&H00E1FF&}atrás{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.01,0:00:10.16,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}con{\c&HFFFFFF&} el coche,
+Dialogue: 0,0:00:10.16,0:00:10.27,D,,0,0,0,,{\an5\pos(360,1000)\q2}con {\c&H00E1FF&}el{\c&HFFFFFF&} coche,
+Dialogue: 0,0:00:10.27,0:00:10.57,D,,0,0,0,,{\an5\pos(360,1000)\q2}con el {\c&H00E1FF&}coche,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.57,0:00:10.90,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}giras{\c&HFFFFFF&} el cuerpo entero.
+Dialogue: 0,0:00:10.90,0:00:11.01,D,,0,0,0,,{\an5\pos(360,1000)\q2}giras {\c&H00E1FF&}el{\c&HFFFFFF&} cuerpo entero.
+Dialogue: 0,0:00:11.01,0:00:11.34,D,,0,0,0,,{\an5\pos(360,1000)\q2}giras el {\c&H00E1FF&}cuerpo{\c&HFFFFFF&} entero.
+Dialogue: 0,0:00:11.34,0:00:12.11,D,,0,0,0,,{\an5\pos(360,1000)\q2}giras el cuerpo {\c&H00E1FF&}entero.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.34,0:00:12.51,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Y{\c&HFFFFFF&} a las siete,
+Dialogue: 0,0:00:12.51,0:00:12.58,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y {\c&H00E1FF&}a{\c&HFFFFFF&} las siete,
+Dialogue: 0,0:00:12.58,0:00:12.73,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y a {\c&H00E1FF&}las{\c&HFFFFFF&} siete,
+Dialogue: 0,0:00:12.73,0:00:13.25,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y a las {\c&H00E1FF&}siete,{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.25,0:00:13.38,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}la{\c&HFFFFFF&} nuca pesa como
+Dialogue: 0,0:00:13.38,0:00:13.65,D,,0,0,0,,{\an5\pos(360,1000)\q2}la {\c&H00E1FF&}nuca{\c&HFFFFFF&} pesa como
+Dialogue: 0,0:00:13.65,0:00:13.91,D,,0,0,0,,{\an5\pos(360,1000)\q2}la nuca {\c&H00E1FF&}pesa{\c&HFFFFFF&} como
+Dialogue: 0,0:00:13.91,0:00:14.12,D,,0,0,0,,{\an5\pos(360,1000)\q2}la nuca pesa {\c&H00E1FF&}como{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.12,0:00:14.28,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}una{\c&HFFFFFF&} mochila.
+Dialogue: 0,0:00:14.28,0:00:15.15,D,,0,0,0,,{\an5\pos(360,1000)\q2}una {\c&H00E1FF&}mochila.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.38,0:00:15.54,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Un{\c&HFFFFFF&} masaje está genial...
+Dialogue: 0,0:00:15.54,0:00:15.91,D,,0,0,0,,{\an5\pos(360,1000)\q2}Un {\c&H00E1FF&}masaje{\c&HFFFFFF&} está genial...
+Dialogue: 0,0:00:15.91,0:00:16.15,D,,0,0,0,,{\an5\pos(360,1000)\q2}Un masaje {\c&H00E1FF&}está{\c&HFFFFFF&} genial...
+Dialogue: 0,0:00:16.15,0:00:16.71,D,,0,0,0,,{\an5\pos(360,1000)\q2}Un masaje está {\c&H00E1FF&}genial...{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.80,0:00:17.02,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}pero{\c&HFFFFFF&} no puedes ir
+Dialogue: 0,0:00:17.02,0:00:17.13,D,,0,0,0,,{\an5\pos(360,1000)\q2}pero {\c&H00E1FF&}no{\c&HFFFFFF&} puedes ir
+Dialogue: 0,0:00:17.13,0:00:17.45,D,,0,0,0,,{\an5\pos(360,1000)\q2}pero no {\c&H00E1FF&}puedes{\c&HFFFFFF&} ir
+Dialogue: 0,0:00:17.45,0:00:17.56,D,,0,0,0,,{\an5\pos(360,1000)\q2}pero no puedes {\c&H00E1FF&}ir{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.56,0:00:17.81,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}cada{\c&HFFFFFF&} día.
+Dialogue: 0,0:00:17.81,0:00:18.43,D,,0,0,0,,{\an5\pos(360,1000)\q2}cada {\c&H00E1FF&}día.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.66,0:00:18.89,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Por{\c&HFFFFFF&} eso existe esto:
+Dialogue: 0,0:00:18.89,0:00:19.03,D,,0,0,0,,{\an5\pos(360,1000)\q2}Por {\c&H00E1FF&}eso{\c&HFFFFFF&} existe esto:
+Dialogue: 0,0:00:19.03,0:00:19.43,D,,0,0,0,,{\an5\pos(360,1000)\q2}Por eso {\c&H00E1FF&}existe{\c&HFFFFFF&} esto:
+Dialogue: 0,0:00:19.43,0:00:19.89,D,,0,0,0,,{\an5\pos(360,1000)\q2}Por eso existe {\c&H00E1FF&}esto:{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.95,0:00:20.22,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}6{\c&HFFFFFF&} cabezales,
+Dialogue: 0,0:00:20.22,0:00:20.82,D,,0,0,0,,{\an5\pos(360,1000)\q2}6 {\c&H00E1FF&}cabezales,{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.82,0:00:21.11,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}calor{\c&HFFFFFF&} constante y
+Dialogue: 0,0:00:21.11,0:00:21.73,D,,0,0,0,,{\an5\pos(360,1000)\q2}calor {\c&H00E1FF&}constante{\c&HFFFFFF&} y
+Dialogue: 0,0:00:21.73,0:00:21.84,D,,0,0,0,,{\an5\pos(360,1000)\q2}calor constante {\c&H00E1FF&}y{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.84,0:00:22.12,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}4{\c&HFFFFFF&} modos de masaje
+Dialogue: 0,0:00:22.12,0:00:22.42,D,,0,0,0,,{\an5\pos(360,1000)\q2}4 {\c&H00E1FF&}modos{\c&HFFFFFF&} de masaje
+Dialogue: 0,0:00:22.42,0:00:22.52,D,,0,0,0,,{\an5\pos(360,1000)\q2}4 modos {\c&H00E1FF&}de{\c&HFFFFFF&} masaje
+Dialogue: 0,0:00:22.52,0:00:22.87,D,,0,0,0,,{\an5\pos(360,1000)\q2}4 modos de {\c&H00E1FF&}masaje{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.87,0:00:23.04,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}por{\c&HFFFFFF&} impulsos.
+Dialogue: 0,0:00:23.04,0:00:23.80,D,,0,0,0,,{\an5\pos(360,1000)\q2}por {\c&H00E1FF&}impulsos.{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.03,0:00:24.33,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Sin{\c&HFFFFFF&} cables.
+Dialogue: 0,0:00:24.33,0:00:24.97,D,,0,0,0,,{\an5\pos(360,1000)\q2}Sin {\c&H00E1FF&}cables.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.03,0:00:25.37,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}15{\c&HFFFFFF&} niveles:
+Dialogue: 0,0:00:25.37,0:00:25.82,D,,0,0,0,,{\an5\pos(360,1000)\q2}15 {\c&H00E1FF&}niveles:{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.82,0:00:26.26,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}empiezas{\c&HFFFFFF&} en el 1
+Dialogue: 0,0:00:26.26,0:00:26.38,D,,0,0,0,,{\an5\pos(360,1000)\q2}empiezas {\c&H00E1FF&}en{\c&HFFFFFF&} el 1
+Dialogue: 0,0:00:26.38,0:00:26.52,D,,0,0,0,,{\an5\pos(360,1000)\q2}empiezas en {\c&H00E1FF&}el{\c&HFFFFFF&} 1
+Dialogue: 0,0:00:26.52,0:00:26.71,D,,0,0,0,,{\an5\pos(360,1000)\q2}empiezas en el {\c&H00E1FF&}1{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.71,0:00:26.80,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}y{\c&HFFFFFF&} subes a tu ritmo.
+Dialogue: 0,0:00:26.80,0:00:27.08,D,,0,0,0,,{\an5\pos(360,1000)\q2}y {\c&H00E1FF&}subes{\c&HFFFFFF&} a tu ritmo.
+Dialogue: 0,0:00:27.08,0:00:27.15,D,,0,0,0,,{\an5\pos(360,1000)\q2}y subes {\c&H00E1FF&}a{\c&HFFFFFF&} tu ritmo.
+Dialogue: 0,0:00:27.15,0:00:27.30,D,,0,0,0,,{\an5\pos(360,1000)\q2}y subes a {\c&H00E1FF&}tu{\c&HFFFFFF&} ritmo.
+Dialogue: 0,0:00:27.30,0:00:27.87,D,,0,0,0,,{\an5\pos(360,1000)\q2}y subes a tu {\c&H00E1FF&}ritmo.{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.09,0:00:28.30,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}En{\c&HFFFFFF&} el sofá,
+Dialogue: 0,0:00:28.30,0:00:28.38,D,,0,0,0,,{\an5\pos(360,1000)\q2}En {\c&H00E1FF&}el{\c&HFFFFFF&} sofá,
+Dialogue: 0,0:00:28.38,0:00:28.86,D,,0,0,0,,{\an5\pos(360,1000)\q2}En el {\c&H00E1FF&}sofá,{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.86,0:00:29.22,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}mientras{\c&HFFFFFF&} ves la tele.
+Dialogue: 0,0:00:29.22,0:00:29.36,D,,0,0,0,,{\an5\pos(360,1000)\q2}mientras {\c&H00E1FF&}ves{\c&HFFFFFF&} la tele.
+Dialogue: 0,0:00:29.36,0:00:29.47,D,,0,0,0,,{\an5\pos(360,1000)\q2}mientras ves {\c&H00E1FF&}la{\c&HFFFFFF&} tele.
+Dialogue: 0,0:00:29.47,0:00:30.11,D,,0,0,0,,{\an5\pos(360,1000)\q2}mientras ves la {\c&H00E1FF&}tele.{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.59,0:00:30.76,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Y{\c&HFFFFFF&} viene en pack de
+Dialogue: 0,0:00:30.76,0:00:30.96,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y {\c&H00E1FF&}viene{\c&HFFFFFF&} en pack de
+Dialogue: 0,0:00:30.96,0:00:31.07,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y viene {\c&H00E1FF&}en{\c&HFFFFFF&} pack de
+Dialogue: 0,0:00:31.07,0:00:31.29,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y viene en {\c&H00E1FF&}pack{\c&HFFFFFF&} de
+Dialogue: 0,0:00:31.29,0:00:31.40,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y viene en pack {\c&H00E1FF&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.40,0:00:31.74,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}dos:{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.74,0:00:31.94,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}uno{\c&HFFFFFF&} para ti y otro
+Dialogue: 0,0:00:31.94,0:00:32.17,D,,0,0,0,,{\an5\pos(360,1000)\q2}uno {\c&H00E1FF&}para{\c&HFFFFFF&} ti y otro
+Dialogue: 0,0:00:32.17,0:00:32.40,D,,0,0,0,,{\an5\pos(360,1000)\q2}uno para {\c&H00E1FF&}ti{\c&HFFFFFF&} y otro
+Dialogue: 0,0:00:32.40,0:00:32.51,D,,0,0,0,,{\an5\pos(360,1000)\q2}uno para ti {\c&H00E1FF&}y{\c&HFFFFFF&} otro
+Dialogue: 0,0:00:32.51,0:00:32.72,D,,0,0,0,,{\an5\pos(360,1000)\q2}uno para ti y {\c&H00E1FF&}otro{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.72,0:00:32.96,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}para{\c&HFFFFFF&} regalar.
+Dialogue: 0,0:00:32.96,0:00:33.87,D,,0,0,0,,{\an5\pos(360,1000)\q2}para {\c&H00E1FF&}regalar.{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.10,0:00:34.41,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}2{\c&HFFFFFF&} masajeadores por
+Dialogue: 0,0:00:34.41,0:00:35.11,D,,0,0,0,,{\an5\pos(360,1000)\q2}2 {\c&H00E1FF&}masajeadores{\c&HFFFFFF&} por
+Dialogue: 0,0:00:35.11,0:00:35.26,D,,0,0,0,,{\an5\pos(360,1000)\q2}2 masajeadores {\c&H00E1FF&}por{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.26,0:00:36.64,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}69,90 €,{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.64,0:00:36.84,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}con{\c&HFFFFFF&} envío gratis.
+Dialogue: 0,0:00:36.84,0:00:37.12,D,,0,0,0,,{\an5\pos(360,1000)\q2}con {\c&H00E1FF&}envío{\c&HFFFFFF&} gratis.
+Dialogue: 0,0:00:37.12,0:00:37.74,D,,0,0,0,,{\an5\pos(360,1000)\q2}con envío {\c&H00E1FF&}gratis.{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.79,0:00:38.15,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Pagas{\c&HFFFFFF&} al recibirlo,
+Dialogue: 0,0:00:38.15,0:00:38.28,D,,0,0,0,,{\an5\pos(360,1000)\q2}Pagas {\c&H00E1FF&}al{\c&HFFFFFF&} recibirlo,
+Dialogue: 0,0:00:38.28,0:00:38.86,D,,0,0,0,,{\an5\pos(360,1000)\q2}Pagas al {\c&H00E1FF&}recibirlo,{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.86,0:00:38.95,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}y{\c&HFFFFFF&} tienes 30 días
+Dialogue: 0,0:00:38.95,0:00:39.23,D,,0,0,0,,{\an5\pos(360,1000)\q2}y {\c&H00E1FF&}tienes{\c&HFFFFFF&} 30 días
+Dialogue: 0,0:00:39.23,0:00:39.57,D,,0,0,0,,{\an5\pos(360,1000)\q2}y tienes {\c&H00E1FF&}30{\c&HFFFFFF&} días
+Dialogue: 0,0:00:39.57,0:00:39.81,D,,0,0,0,,{\an5\pos(360,1000)\q2}y tienes 30 {\c&H00E1FF&}días{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.81,0:00:40.01,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}para{\c&HFFFFFF&} probarlo.
+Dialogue: 0,0:00:40.01,0:00:40.86,D,,0,0,0,,{\an5\pos(360,1000)\q2}para {\c&H00E1FF&}probarlo.{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.09,0:00:41.46,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Pídelo{\c&HFFFFFF&} ahora en el
+Dialogue: 0,0:00:41.46,0:00:41.71,D,,0,0,0,,{\an5\pos(360,1000)\q2}Pídelo {\c&H00E1FF&}ahora{\c&HFFFFFF&} en el
+Dialogue: 0,0:00:41.71,0:00:41.81,D,,0,0,0,,{\an5\pos(360,1000)\q2}Pídelo ahora {\c&H00E1FF&}en{\c&HFFFFFF&} el
+Dialogue: 0,0:00:41.81,0:00:41.93,D,,0,0,0,,{\an5\pos(360,1000)\q2}Pídelo ahora en {\c&H00E1FF&}el{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.93,0:00:42.74,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}enlace.{\c&HFFFFFF&}
