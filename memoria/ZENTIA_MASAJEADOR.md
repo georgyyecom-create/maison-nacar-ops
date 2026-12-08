@@ -8,7 +8,7 @@
 
 ## Producto
 - «Masajeador de Cuello con Calor Zentia»: producto 16017979572564, handle `masajeador-cuello-calor`, variante 58590728520020, SKU MASAJEADORCERVICAL6CABEZALES, coste Dropi 8,46 €. Plantilla `product.masajeador`.
-- Real: blanco por fuera, gris oscuro por dentro, forma de U, 6 cabezales en dos filas de 3 (la segunda rama va hacia abajo), 15×15×6 cm, 168 g. No está confirmado que los 6 cabezales den calor.
+- Real: blanco por fuera, gris oscuro por dentro, forma de U, 6 cabezales en dos filas de 3 (la segunda rama va hacia abajo), 15×15×6 cm, 168 g. Los 6 cabezales dan calor (descripción del proveedor, confirmado por el dueño 8-dic). Hoja de referencia: `marca/zentia/plastilina/producto_referencia_6vistas.jpg` (adjuntarla siempre).
 - Almohadilla de gel: producto 16018378522964, handle `almohadilla-gel-cuello`, variante 58592150585684, 12,90 € (se vende suelta: mantenerla a la venta). En la portada parece un antifaz negro: comprobar que coincide con la real.
 - Guía PDF «Cuello relajado en 10 minutos»: https://cdn.shopify.com/s/files/1/1092/0358/7412/files/zentia-guia-cuello-relajado.pdf (se entrega por WhatsApp y en el correo de confirmación).
 - Descripción con precauciones (marcapasos, embarazo, epilepsia; «no es producto sanitario»).
