@@ -10,8 +10,8 @@ Reglas: nada de «alivia», «dolor», «cura» ni médicos. El producto, solo c
 | 3 | Coche, gira el cuerpo entero | ✅ clip03 (Veo Lite) | «Por la tarde, para mirar atrás con el coche, giras el cuerpo entero.» |
 | 4 | Cocina, reloj en las 19:00, mano en la nuca | Nuevo · fija con zoom | «Y a las siete, la nuca pesa como una mochila.» |
 | 5 | Mira un calendario lleno de tachones y suspira | Nuevo · animado | «Un masaje está genial… pero no puedes ir cada día.» |
-| 6 | Masajeador real, 6 cabezales | Foto real de la ficha · zoom | «Por eso existe esto: seis cabezales con calor que amasan la nuca.» |
-| 7 | Cómo se usa (cargar, ponérselo, elegir modo) | Foto real de la ficha · zoom | «Te lo pones sin cables, eliges modo e intensidad, y sesiones de quince minutos.» |
+| 6 | Masajeador real, 6 cabezales | Foto real de la ficha · zoom | «Por eso existe esto: seis cabezales, calor constante y cuatro modos de masaje por impulsos.» |
+| 7 | Cómo se usa (cargar, ponérselo, elegir modo) | Foto real de la ficha · zoom | «Sin cables. Quince niveles: empiezas en el uno y subes a tu ritmo.» |
 | 8 | Ella relajada en el sofá, ojos cerrados, luz de la tele | Nuevo · animado (sin producto a la vista) | «En el sofá, mientras ves la tele.» |
 | 9 | Le da una caja de regalo a su hija | Nuevo · animado | «Y viene en pack de dos: uno para ti y otro para regalar.» |
 | 10 | Todo lo que llega a casa + precio | Foto real de la ficha + rótulos | «Dos masajeadores por 69,90 €, con envío gratis. Pagas al recibirlo y tienes treinta días para probarlo.» |

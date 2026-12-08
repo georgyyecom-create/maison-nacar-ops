@@ -8,7 +8,7 @@ description: Crear ángulos, textos de Meta y prompts de Gemini para anuncios es
 ## Briefing (Zentia, masajeador de cuello)
 - **Público:** España peninsular y Baleares, 35–65 años, y los hijos que regalan a sus padres. Mucho Android y Facebook.
 - **Tono:** cercano y claro, letra grande, palabras sencillas («cuello», «nuca», «calor suave»; evitar «cabezal» sin explicarlo).
-- **Producto real:** blanco por fuera, gris oscuro por dentro, forma de U, **6 cabezales en dos filas de 3**, la segunda rama va **hacia abajo**, en la base del cuello. 15×15×6 cm, 168 g. Los 6 cabezales dan calor (proveedor, confirmado 8-dic).
+- **Producto real:** blanco por fuera, gris oscuro por dentro, forma de U, **6 cabezales en dos filas de 3**, la segunda rama va **hacia abajo**, en la base del cuello. 15×15×6 cm, 168 g. Funciona por EMS (impulsos) + calor constante, 4 modos (simulan presión, toque y amasado), 15 niveles. No decir «amasa» a secas ni que los 6 cabezales den calor.
 - **Oferta (BF):** Kit 69,90 € (2 masajeadores + almohadilla de gel + envío gratis) o 1 a 49,90 € + 4,95 €. Pago al recibirlo. Hasta el 30-nov.
 
 ## Ángulos que funcionan (datos propios y de la competencia)
