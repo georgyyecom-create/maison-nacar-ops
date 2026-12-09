@@ -5,10 +5,10 @@ F="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FORM=[f for f in os.listdir("vid2")][0]
 vo=json.load(open("vo.json"))
 # (tipo, fuente, inicio)
-vis=[("rec",U+"4dadbac6-IMG_8847.mov",0.5),("rec",U+"4dadbac6-IMG_8847.mov",5.0),("vid",C+"clip_2_producto.mp4",0),
-     ("seq",[(C+"clip_3_manos.mp4",1.2,False),(C+"clip_2_producto.mp4",1.1,True)],0),("vid",C+"clip_4_sofa.mp4",0),("mix",None,0),("vid",C+"clip_5_regalo.mp4",0),("end",None,0)]
+vis=[("rec",U+"4dadbac6-IMG_8847.mov",0.5),("rec",U+"4dadbac6-IMG_8847.mov",5.0),("vid",C+"clip_1_cajon.mp4",0),("vid",C+"clip_2_producto.mp4",0),
+     ("vid",C+"clip_3_manos.mp4",0),("vid",C+"clip_4_sofa.mp4",0),("mix",None,0),("vid",C+"clip_5_regalo.mp4",0),("end",None,0)]
 cap={0:"«ESTAFA, no funcionan»",1:"«Cuidado con los calambrazos»"}
-maps={3:{"uno":"1","quince":"15"},5:{"treinta":"30"},6:{"Dos":"2"}}
+maps={3:{"seis":"6"},4:{"quince":"15","uno":"1"},5:{"Quince":"15"},6:{"treinta":"30"},7:{"Dos":"2"}}
 def words(i):
     al=vo[i]["al"];W=[];cur="";s=None
     for c,a,b in zip(al["characters"],al["character_start_times_seconds"],al["character_end_times_seconds"]):
@@ -21,7 +21,7 @@ def words(i):
     for w in W:
         k=w[0].strip(".,:;!?…")
         if k in maps.get(i,{}): w[0]=w[0].replace(k,maps[i][k])
-    if i==6:
+    if i==7:
         t=[w[0] for w in W]; j=t.index("sesenta"); W[j:j+5]=[["69,90 €:",W[j][1],W[j+4][2]]]
     return W
 SC="scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=30,setsar=1"
@@ -32,7 +32,6 @@ for i,(typ,src,st) in enumerate(vis):
     out=f"seg/s{i}.mp4";extra=""
     if i in cap:
         extra=f",drawbox=x=40:y=150:w=640:h=110:color=0xC0392B@0.92:t=fill,drawtext=fontfile={F}:text='{cap[i]}':fontcolor=white:fontsize=34:x=(w-text_w)/2:y=188"
-    if 2<=i<=6: extra+=f",drawtext=fontfile={F}:text='Imágenes creadas con IA':fontcolor=white@0.8:fontsize=20:x=24:y=24"
     if typ=="rec":
         run(["ffmpeg","-v","error","-y","-ss",str(st),"-i",src,"-t",str(dur),"-vf",SC+",tpad=stop_mode=clone:stop_duration=3"+extra,"-t",str(dur),"-an","-c:v","libx264","-pix_fmt","yuv420p",out])
     elif typ=="vid":
@@ -49,9 +48,9 @@ for i,(typ,src,st) in enumerate(vis):
              f"[0:v]trim=0:{a},setpts=PTS-STARTPTS,{SC}[a];[1:v]setpts=PTS/1.6,trim=0:{b},setpts=PTS-STARTPTS,scale=720:-2,crop=720:1280:0:180,fps=30,setsar=1[b];[a][b]concat=n=2:v=1[v];[v]null{extra}[o]",
              "-map","[o]","-t",str(dur),"-an","-c:v","libx264","-pix_fmt","yuv420p",out])
     else:
-        L=[("ZENTIA",330,64),("2 masajeadores · 69,90 €",470,46),("Pagas al recibirlo · 30 días",560,34),("Sale al día siguiente",620,34),("Imágenes creadas con IA",1180,22)]
-        dt=",".join(f"drawtext=fontfile={F}:text='{t}':fontcolor=white:fontsize={s}:x=(w-text_w)/2:y={y}" for t,y,s in L)
-        run(["ffmpeg","-v","error","-y","-f","lavfi","-i",f"color=c=0x16244A:s=720x1280:r=30:d={dur}","-vf",dt,"-c:v","libx264","-pix_fmt","yuv420p",out])
+        L=[("2 por 69,90 €",300,62,"white"),("Pagas al recibirlo · 30 días",385,34,"white"),("PÍDELO HOY · SALE MAÑANA",1012,40,"white")]
+        dt=",".join(f"drawtext=fontfile={F}:text='{t}':fontcolor={c}:fontsize={sz}:x=(w-text_w)/2:y={y}" for t,y,sz,c in L)
+        run(["ffmpeg","-v","error","-y","-loop","1","-i","endbg.png","-vf",SC+",eq=brightness=-0.12,drawbox=x=0:y=260:w=720:h=170:color=black@0.55:t=fill,drawbox=x=60:y=985:w=600:h=100:color=0xE02424@1:t=fill,"+dt,"-t",str(dur),"-c:v","libx264","-pix_fmt","yuv420p",out])
     parts.append(out)
     run(["ffmpeg","-v","error","-y","-i",f"vo{i}.mp3","-af",f"apad,atrim=0:{dur}","-ar","44100","-ac","2",f"seg/a{i}.wav"]);auds.append(f"seg/a{i}.wav")
     W=words(i);ch=[];cur=[]
@@ -59,7 +58,7 @@ for i,(typ,src,st) in enumerate(vis):
         cur.append(w)
         if sum(len(x[0])+1 for x in cur)>=17 or w[0][-1] in ".,:…": ch.append(cur);cur=[]
     if cur: ch.append(cur)
-    if i!=7:
+    if i!=8:
       for c in ch:
         for k,w in enumerate(c):
             a=t0+w[1]; b=t0+(c[k+1][1] if k+1<len(c) else w[2]+0.12)
@@ -72,5 +71,5 @@ open("subs.ass","w").write(hdr+"".join(f"Dialogue: 0,{ts(a)},{ts(b)},D,,0,0,0,,{
 open("l.txt","w").write("".join(f"file '{p}'\n" for p in parts))
 run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i","l.txt","-c","copy","v.mp4"])
 run(["ffmpeg","-v","error","-y"]+sum([["-i",a] for a in auds],[])+["-filter_complex","".join(f"[{k}:a]" for k in range(len(auds)))+f"concat=n={len(auds)}:v=0:a=1,loudnorm=I=-14[a]","-map","[a]","a.wav"])
-run(["ffmpeg","-v","error","-y","-i","v.mp4","-i","a.wav","-vf","ass=subs.ass","-c:v","libx264","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","ZN_comentarios_v1.mp4"])
+run(["ffmpeg","-v","error","-y","-i","v.mp4","-i","a.wav","-vf","ass=subs.ass","-c:v","libx264","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","ZN_comentarios_v2.mp4"])
 print("ok",t0)

@@ -1,19 +1,20 @@
 import json,base64,urllib.request
-V="gc61tTk93h3LBXPxew2V"
+V="BPoDAH7n4gFrnGY27Jkj"
 S=[
 "Me han escrito que esto es una estafa.",
-"Y otro, que da calambrazos.",
-"Vamos a ver qué es, y qué no es.",
-"Funciona con impulsos y calor. Y sí, se nota un hormigueo: por eso empiezas en el nivel uno de quince, y subes a tu ritmo.",
-"No cura nada. Es un rato de calor en el sofá, mientras ves la tele.",
-"Y para que no tengas que fiarte de mí: lo pagas cuando te llega, y tienes treinta días para probarlo.",
-"Dos por sesenta y nueve con noventa: uno para ti, y otro para regalar.",
-"Sale al día siguiente. Pídelo en el enlace.",
+"Y que da calambrazos.",
+"Normal: si compraste uno de esos que solo vibran, acabó en un cajón.",
+"Este no vibra: lleva impulsos de verdad, calor constante y seis cabezales.",
+"¿Calambrazos? El hormigueo se nota, sí. Por eso tiene quince niveles y empiezas en el uno.",
+"Quince minutos en el sofá, mientras ves la tele.",
+"¿Y si es una estafa? No pagas nada hasta tenerlo en la mano. Y si no te convence, tienes treinta días.",
+"Dos por sesenta y nueve con noventa: uno para ti y otro para regalar.",
+"Sale mañana mismo. Pídelo hoy.",
 ]
 out=[]
 for i,t in enumerate(S):
     prev=S[i-1] if i else None; nxt=S[i+1] if i+1<len(S) else None
-    body={"text":t,"model_id":"eleven_multilingual_v2","voice_settings":{"stability":0.5,"similarity_boost":0.75,"style":0.2}}
+    body={"text":t,"model_id":"eleven_multilingual_v2","voice_settings":{"stability":0.4,"similarity_boost":0.8,"style":0.35,"use_speaker_boost":True,"speed":1.15}}
     if prev: body["previous_text"]=prev
     if nxt: body["next_text"]=nxt
     req=urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{V}/with-timestamps?output_format=mp3_44100_128",data=json.dumps(body).encode(),headers={"Content-Type":"application/json"})
