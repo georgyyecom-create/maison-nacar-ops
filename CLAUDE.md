@@ -51,13 +51,14 @@
 | Panel de ventas | https://claude.ai/artifact/U47dwJUvwYkrzkYpqwWyDL (artefacto db1610b2-6bc4-4513-b802-e511d5be34d3: Meta + hoja + Shopify en vivo) |
 
 ## Estado actual (se REESCRIBE, no se añade debajo) · 9-dic-2026
-- **Anuncios APAGADOS** desde el 6-dic. Campaña Navidad: 93 €, 1 pedido (#1004). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
+- **Anuncios APAGADOS** desde el 6-dic. Campaña Navidad: 93 €, 1 pedido (#1004, **entregado y cobrado**: 0 rechazos de 1). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
 - **Oferta:** pack de 2 a 69,90 € (principal) o 1 por 49,90 € + 4,95 €. Contra reembolso o tarjeta. Sale al día siguiente (dato del dueño). Margen ~34 € el pack y ~30 € la unidad, antes de rechazos.
 - **Competencia:** Avelora vende el mismo masajeador a 39,90 € (desde el 8-dic). No se baja el precio: se vende el pack.
 - **Creativos listos para el test:**
   - vídeo de respuesta a comentarios v4 (`marca/zentia/video_comentarios/`, voz Juanjo de ElevenLabs);
   - vídeo de plastilina v2;
-  - estáticos «Fisio frente a sofá» y «No lo compres si…» (`marca/zentia/estaticos_reyes/`).
+  - plastilina con ganchos h2 (regalo), h3 (dato) y h4 (miedo);
+  - estáticos «Fisio frente a sofá», «No lo compres si…» y «¿No sabes qué regalarle a tus padres?» (`marca/zentia/estaticos_reyes/`).
   - En reserva: «Mito o realidad», chat de WhatsApp y nota de iPhone (estos dos son de tipo F, no convierten).
   - Clips de IA reutilizables en `marca/zentia/clips_ia/`.
   - El dueño quitó la etiqueta «creado con IA» y asume el riesgo (AI Act art. 50).
@@ -66,7 +67,7 @@
   - el formulario promete «almohadilla de gel de regalo»: confirmar que sigue;
   - la fecha real de «Llega antes de Nochebuena».
 - **Pendiente del dueño:** reseñas «Compra verificada» sin ventas (avisado), «-50 %» y «+1500 opiniones», responder comentarios.
-- **Plan:** test de 100 € como máximo, un conjunto y 4 anuncios, cortar con menos de 2 pedidos. Decisión final el 7-ene. Herramientas: skill `experto-ecom` y `memoria/PLAN_PERSONAL.md`. fal y ElevenLabs con saldo.
+- **Plan:** test de 100 € (33 €/día, 1 conjunto, 5 anuncios), reglas de corte y escalado en `memoria/META_ADS.md`; cortar con menos de 2 pedidos. Decisión final el 7-ene. Herramientas: skill `experto-ecom` y `memoria/PLAN_PERSONAL.md`. fal y ElevenLabs con saldo.
 
 ## Mantenimiento de la memoria
 - Al terminar cada tarea: **reescribir «Estado actual»** (máx. ~20 líneas). Lo superado se borra de aquí o va al archivo temático. Nunca añadir bitácora con fecha en este archivo.

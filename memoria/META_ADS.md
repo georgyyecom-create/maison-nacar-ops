@@ -43,3 +43,17 @@
 - Joyas Maison Nácar (nov): ~270 € sin ventas. Cojín Zentia: ~122 € sin ventas. Masajeador BF (27–28-nov): 48 €, 0 pedidos (CPM de Black Friday 27–58 €). Navidad: primera venta el 3-dic.
 - Lecciones: los anuncios sí consiguen clics (CTR 2–5 %); el problema era la página y la confianza. Los mayores de 55 se llevan mucho gasto.
 - Detalle: `memoria/ARCHIVO_HISTORICO.md`, `reports/Clics vacíos Meta público 40.md`, `reports/Creativos en vídeo y Andrómeda.md`.
+
+## Plan test Reyes (9-dic) · reglas de corte y escalado
+- 1 campaña Ventas, 1 conjunto (amplio, 35–65, España peninsular + Baleares, Advantage+ ubicaciones), **33 €/día**, **límite de gasto de campaña 100 €**. Optimiza a Compra.
+- 5 anuncios: comentarios v4 · plastilina gancho dato (h3) · plastilina gancho regalo (h2) · estático «¿No sabes qué regalarle a tus padres?» · estático «Fisio frente a sofá». Reserva: «No lo compres si…», plastilina h4.
+- Margen pack ~34 € = CPA de equilibrio. Con CPC 0,54–0,79 € hace falta convertir ~1,6–2,3 %.
+- Reglas automáticas de Meta (solo con métricas que no dependen de cookies):
+  - Anuncio: gastado > 17 € y CTR de enlace < 0,8 % (vida) → apagar.
+  - Anuncio: gastado > 25 € y CPC de enlace > 1,20 € (vida) → apagar.
+- Reglas a mano cada mañana (pedidos de la hoja y Shopify, no de Meta):
+  - Anuncio con ≥ 51 € (1,5× margen) y 0 pedidos → apagar.
+  - Campaña al llegar a 100 € con < 2 pedidos → apagar todo y revisar oferta/producto.
+  - Nada se toca las primeras 48 h salvo las reglas automáticas.
+- Escalar: ≥ 3 pedidos con CPA ≤ 25 € → +20 % de presupuesto cada 72 h. El anuncio ganador se itera (nuevos ganchos del mismo concepto) en el mismo conjunto.
+- Fuentes (blogs de agencia, orientativas): bind.media, roaz.app, kkeyqik.com, cropink.com, bir.ch.
