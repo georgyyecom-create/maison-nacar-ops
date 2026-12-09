@@ -69,4 +69,4 @@
 - Campaña 120252997286230623 «Zentia · Test Reyes · 5 creativos»: Ventas, CBO 50 €/día, límite de gasto 250 €, puja menor coste.
 - Conjunto 120252997288130623: España sin Canarias/Ceuta/Melilla, Advantage+ audiencia y ubicaciones, optimiza a Compra (píxel 1097392456530786), 7 días clic + 1 día visualización. DSA: Zentia.
 - Es BORRADOR: al publicarlo en el Administrador sale ACTIVO. El dueño sube los anuncios y publica.
-- Reglas automáticas (las crea el dueño: la conexión no puede): 10 € y CTR enlace < 1,2 % · 15 € y CPC enlace > 0,90 € · 34 € y 0 compras · 50 € y coste/compra > 34 € → desactivar anuncio. Escalar +20 % cada 3 días con ≥ 3 compras a < 25 €.
+- Reglas automáticas (las crea el dueño: la conexión no puede): 10 € y CTR enlace < 1,2 % · 15 € y CPC enlace > 0,90 € · 29 € y 0 compras · 45 € y coste/compra > 29 € → desactivar anuncio. Escalar +20 % cada 3 días con ≥ 3 compras a < 20 €. (Margen del pack 28,7 € con la almohadilla a 5,43 €.)

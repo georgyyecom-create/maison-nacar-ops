@@ -20,8 +20,8 @@ Objetivo: que el dueño se capitalice sin quemar dinero. Las decisiones salen de
 7. **Escalar** solo con 3 o más pedidos a CPA menor que el margen; subir un 20–30 % cada 3 días.
 
 ## 2. Números de la casa (actualizar con cada dato nuevo)
-- Coste en Dropi: 8,46 €/ud. Logística: 6,74 € por envío (MRW 5,74 € + 1 € del contra reembolso).
-- Margen antes de anuncios: ~30 € por la unidad a 54,85 € y ~34 € por el pack a 69,90 €, menos los rechazos.
+- Coste en Dropi: 8,46 €/ud. Almohadilla de gel de regalo: 5,43 € (Dropi, stock 531, 0,6 kg). Logística: 6,74 € por envío (MRW 5,74 € + 1 € del contra reembolso).
+- Margen antes de anuncios: ~30 € por la unidad a 54,85 € y **~28,7 € por el pack** a 69,90 € (con la almohadilla de regalo), menos los rechazos. Sin confirmar: si los 0,6 kg de la almohadilla suben la tarifa de MRW.
 - Campaña Navidad: CPC ~0,79 €, CTR 2–4 %, 1 pedido por 93 €. Scroll medio de la ficha 11–16 %, o sea, falla la primera pantalla.
 - Mercado: 136 anuncios de «masajeador cervical» en España el 6-dic. Amazon a 33–45 €. Avelora vende el mismo producto a 39,90 € (anuncios desde el 8-dic).
 - Público: 68 % de más de 45 años y 73 % mujeres (alcance UE de la competencia).

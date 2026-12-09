@@ -52,7 +52,7 @@
 
 ## Estado actual (se REESCRIBE, no se añade debajo) · 9-dic-2026
 - **Anuncios APAGADOS** desde el 6-dic. Campaña Navidad: 93 €, 1 pedido (#1004, **entregado y cobrado**: 0 rechazos de 1). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
-- **Oferta:** pack de 2 a 69,90 € (principal) o 1 por 49,90 € + 4,95 €. Contra reembolso o tarjeta. Sale al día siguiente (dato del dueño). Margen ~34 € el pack y ~30 € la unidad, antes de rechazos.
+- **Oferta:** pack de 2 a 69,90 € (principal) o 1 por 49,90 € + 4,95 €. Contra reembolso o tarjeta. Sale al día siguiente (dato del dueño). Margen ~28,7 € el pack (almohadilla de regalo 5,43 €) y ~30 € la unidad, antes de rechazos.
 - **Competencia:** Avelora vende el mismo masajeador a 39,90 € (desde el 8-dic). No se baja el precio: se vende el pack.
 - **Creativos listos para el test:**
   - vídeo de respuesta a comentarios v4 (`marca/zentia/video_comentarios/`, voz Juanjo de ElevenLabs);
