@@ -18,3 +18,9 @@ Reglas: nada de «alivia», «dolor», «cura» ni médicos. El producto, solo c
 | 11 | Cierre con fecha | Rótulo | «Pídelo antes del [FECHA DROPI] y llega antes de Reyes.» |
 
 Ganchos alternativos (cambian los planos 1–3): «Lo que cuesta un masaje, una vez», «Uno para ti y otro para regalar», «¿Y si se rompe o aprieta demasiado?», «Cargados + momento de relax» (tono del afiliado de Amazon).
+
+## Versiones con otro gancho (9-dic) · solo cambia el plano 1, el resto es el v2
+- `ZN_plastilina_gancho_h2.mp4` · Regalo: «¿Buscas regalo para alguien que se pasa el día con el móvil? Mira esto.»
+- `ZN_plastilina_gancho_h3.mp4` · Dato: «Tu cabeza pesa unos cinco kilos. Pero si miras el móvil así, tu nuca carga con más de veinte.» (Hansraj 2014: ~22 kg a 45°)
+- `ZN_plastilina_gancho_h4.mp4` · Miedo: «¿Y si aprieta demasiado, o da calambrazos? Te lo cuento en treinta segundos.»
+- Montaje: `python3 hbuild.py h2|h3|h4` (desde la carpeta de trabajo del scratchpad `clay`). Coste: 3 imágenes + 3 clips Veo Lite.
