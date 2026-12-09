@@ -7,96 +7,96 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: D,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,50,50,300,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.15,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Me{\c&HFFFFFF&} han escrito que
-Dialogue: 0,0:00:00.15,0:00:00.28,D,,0,0,0,,{\an5\pos(360,1000)\q2}Me {\c&H00E1FF&}han{\c&HFFFFFF&} escrito que
-Dialogue: 0,0:00:00.28,0:00:00.63,D,,0,0,0,,{\an5\pos(360,1000)\q2}Me han {\c&H00E1FF&}escrito{\c&HFFFFFF&} que
-Dialogue: 0,0:00:00.63,0:00:00.73,D,,0,0,0,,{\an5\pos(360,1000)\q2}Me han escrito {\c&H00E1FF&}que{\c&HFFFFFF&}
-Dialogue: 0,0:00:00.73,0:00:00.94,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}esto{\c&HFFFFFF&} es una estafa.
-Dialogue: 0,0:00:00.94,0:00:01.04,D,,0,0,0,,{\an5\pos(360,1000)\q2}esto {\c&H00E1FF&}es{\c&HFFFFFF&} una estafa.
-Dialogue: 0,0:00:01.04,0:00:01.18,D,,0,0,0,,{\an5\pos(360,1000)\q2}esto es {\c&H00E1FF&}una{\c&HFFFFFF&} estafa.
-Dialogue: 0,0:00:01.18,0:00:01.93,D,,0,0,0,,{\an5\pos(360,1000)\q2}esto es una {\c&H00E1FF&}estafa.{\c&HFFFFFF&}
-Dialogue: 0,0:00:02.21,0:00:02.41,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Y{\c&HFFFFFF&} que da calambrazos.
-Dialogue: 0,0:00:02.41,0:00:02.54,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y {\c&H00E1FF&}que{\c&HFFFFFF&} da calambrazos.
-Dialogue: 0,0:00:02.54,0:00:02.66,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y que {\c&H00E1FF&}da{\c&HFFFFFF&} calambrazos.
-Dialogue: 0,0:00:02.66,0:00:03.82,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y que da {\c&H00E1FF&}calambrazos.{\c&HFFFFFF&}
-Dialogue: 0,0:00:04.10,0:00:04.71,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Normal:{\c&HFFFFFF&}
-Dialogue: 0,0:00:04.80,0:00:04.95,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}si{\c&HFFFFFF&} compraste uno
-Dialogue: 0,0:00:04.95,0:00:05.46,D,,0,0,0,,{\an5\pos(360,1000)\q2}si {\c&H00E1FF&}compraste{\c&HFFFFFF&} uno
-Dialogue: 0,0:00:05.46,0:00:05.62,D,,0,0,0,,{\an5\pos(360,1000)\q2}si compraste {\c&H00E1FF&}uno{\c&HFFFFFF&}
-Dialogue: 0,0:00:05.62,0:00:05.72,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}de{\c&HFFFFFF&} esos que solo
-Dialogue: 0,0:00:05.72,0:00:06.00,D,,0,0,0,,{\an5\pos(360,1000)\q2}de {\c&H00E1FF&}esos{\c&HFFFFFF&} que solo
-Dialogue: 0,0:00:06.00,0:00:06.13,D,,0,0,0,,{\an5\pos(360,1000)\q2}de esos {\c&H00E1FF&}que{\c&HFFFFFF&} solo
-Dialogue: 0,0:00:06.13,0:00:06.34,D,,0,0,0,,{\an5\pos(360,1000)\q2}de esos que {\c&H00E1FF&}solo{\c&HFFFFFF&}
-Dialogue: 0,0:00:06.34,0:00:06.81,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}vibran,{\c&HFFFFFF&}
-Dialogue: 0,0:00:06.82,0:00:07.18,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}acabó{\c&HFFFFFF&} en un cajón.
-Dialogue: 0,0:00:07.18,0:00:07.30,D,,0,0,0,,{\an5\pos(360,1000)\q2}acabó {\c&H00E1FF&}en{\c&HFFFFFF&} un cajón.
-Dialogue: 0,0:00:07.30,0:00:07.41,D,,0,0,0,,{\an5\pos(360,1000)\q2}acabó en {\c&H00E1FF&}un{\c&HFFFFFF&} cajón.
-Dialogue: 0,0:00:07.41,0:00:08.31,D,,0,0,0,,{\an5\pos(360,1000)\q2}acabó en un {\c&H00E1FF&}cajón.{\c&HFFFFFF&}
-Dialogue: 0,0:00:08.59,0:00:09.10,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Este{\c&HFFFFFF&} no vibra:
-Dialogue: 0,0:00:09.10,0:00:09.24,D,,0,0,0,,{\an5\pos(360,1000)\q2}Este {\c&H00E1FF&}no{\c&HFFFFFF&} vibra:
-Dialogue: 0,0:00:09.24,0:00:09.82,D,,0,0,0,,{\an5\pos(360,1000)\q2}Este no {\c&H00E1FF&}vibra:{\c&HFFFFFF&}
-Dialogue: 0,0:00:09.86,0:00:10.09,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}lleva{\c&HFFFFFF&} impulsos de
-Dialogue: 0,0:00:10.09,0:00:10.54,D,,0,0,0,,{\an5\pos(360,1000)\q2}lleva {\c&H00E1FF&}impulsos{\c&HFFFFFF&} de
-Dialogue: 0,0:00:10.54,0:00:10.63,D,,0,0,0,,{\an5\pos(360,1000)\q2}lleva impulsos {\c&H00E1FF&}de{\c&HFFFFFF&}
-Dialogue: 0,0:00:10.63,0:00:11.02,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}verdad,{\c&HFFFFFF&}
-Dialogue: 0,0:00:11.02,0:00:11.28,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}calor{\c&HFFFFFF&} constante y
-Dialogue: 0,0:00:11.28,0:00:11.83,D,,0,0,0,,{\an5\pos(360,1000)\q2}calor {\c&H00E1FF&}constante{\c&HFFFFFF&} y
-Dialogue: 0,0:00:11.83,0:00:11.96,D,,0,0,0,,{\an5\pos(360,1000)\q2}calor constante {\c&H00E1FF&}y{\c&HFFFFFF&}
-Dialogue: 0,0:00:11.96,0:00:12.24,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}6{\c&HFFFFFF&} cabezales.
-Dialogue: 0,0:00:12.24,0:00:13.07,D,,0,0,0,,{\an5\pos(360,1000)\q2}6 {\c&H00E1FF&}cabezales.{\c&HFFFFFF&}
-Dialogue: 0,0:00:13.36,0:00:14.62,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}¿Calambrazos?{\c&HFFFFFF&} El
-Dialogue: 0,0:00:14.62,0:00:14.80,D,,0,0,0,,{\an5\pos(360,1000)\q2}¿Calambrazos? {\c&H00E1FF&}El{\c&HFFFFFF&}
-Dialogue: 0,0:00:14.80,0:00:15.25,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}hormigueo{\c&HFFFFFF&} se nota,
-Dialogue: 0,0:00:15.25,0:00:15.36,D,,0,0,0,,{\an5\pos(360,1000)\q2}hormigueo {\c&H00E1FF&}se{\c&HFFFFFF&} nota,
-Dialogue: 0,0:00:15.36,0:00:15.73,D,,0,0,0,,{\an5\pos(360,1000)\q2}hormigueo se {\c&H00E1FF&}nota,{\c&HFFFFFF&}
-Dialogue: 0,0:00:15.73,0:00:16.18,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}sí.{\c&HFFFFFF&}
-Dialogue: 0,0:00:16.22,0:00:16.44,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Por{\c&HFFFFFF&} eso tiene 15
-Dialogue: 0,0:00:16.44,0:00:16.60,D,,0,0,0,,{\an5\pos(360,1000)\q2}Por {\c&H00E1FF&}eso{\c&HFFFFFF&} tiene 15
-Dialogue: 0,0:00:16.60,0:00:16.83,D,,0,0,0,,{\an5\pos(360,1000)\q2}Por eso {\c&H00E1FF&}tiene{\c&HFFFFFF&} 15
-Dialogue: 0,0:00:16.83,0:00:17.12,D,,0,0,0,,{\an5\pos(360,1000)\q2}Por eso tiene {\c&H00E1FF&}15{\c&HFFFFFF&}
-Dialogue: 0,0:00:17.12,0:00:17.66,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}niveles{\c&HFFFFFF&} y empiezas
-Dialogue: 0,0:00:17.66,0:00:17.78,D,,0,0,0,,{\an5\pos(360,1000)\q2}niveles {\c&H00E1FF&}y{\c&HFFFFFF&} empiezas
-Dialogue: 0,0:00:17.78,0:00:18.27,D,,0,0,0,,{\an5\pos(360,1000)\q2}niveles y {\c&H00E1FF&}empiezas{\c&HFFFFFF&}
-Dialogue: 0,0:00:18.27,0:00:18.38,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}en{\c&HFFFFFF&} el 1.
-Dialogue: 0,0:00:18.38,0:00:18.52,D,,0,0,0,,{\an5\pos(360,1000)\q2}en {\c&H00E1FF&}el{\c&HFFFFFF&} 1.
-Dialogue: 0,0:00:18.52,0:00:19.19,D,,0,0,0,,{\an5\pos(360,1000)\q2}en el {\c&H00E1FF&}1.{\c&HFFFFFF&}
-Dialogue: 0,0:00:19.47,0:00:19.82,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}15{\c&HFFFFFF&} minutos en el
-Dialogue: 0,0:00:19.82,0:00:20.21,D,,0,0,0,,{\an5\pos(360,1000)\q2}15 {\c&H00E1FF&}minutos{\c&HFFFFFF&} en el
-Dialogue: 0,0:00:20.21,0:00:20.32,D,,0,0,0,,{\an5\pos(360,1000)\q2}15 minutos {\c&H00E1FF&}en{\c&HFFFFFF&} el
-Dialogue: 0,0:00:20.32,0:00:20.42,D,,0,0,0,,{\an5\pos(360,1000)\q2}15 minutos en {\c&H00E1FF&}el{\c&HFFFFFF&}
-Dialogue: 0,0:00:20.42,0:00:20.79,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}sofá,{\c&HFFFFFF&}
-Dialogue: 0,0:00:20.79,0:00:21.25,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}mientras{\c&HFFFFFF&} ves la tele.
-Dialogue: 0,0:00:21.25,0:00:21.47,D,,0,0,0,,{\an5\pos(360,1000)\q2}mientras {\c&H00E1FF&}ves{\c&HFFFFFF&} la tele.
-Dialogue: 0,0:00:21.47,0:00:21.57,D,,0,0,0,,{\an5\pos(360,1000)\q2}mientras ves {\c&H00E1FF&}la{\c&HFFFFFF&} tele.
-Dialogue: 0,0:00:21.57,0:00:22.24,D,,0,0,0,,{\an5\pos(360,1000)\q2}mientras ves la {\c&H00E1FF&}tele.{\c&HFFFFFF&}
-Dialogue: 0,0:00:22.52,0:00:22.86,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}¿Y{\c&HFFFFFF&} si es una estafa?
-Dialogue: 0,0:00:22.86,0:00:22.98,D,,0,0,0,,{\an5\pos(360,1000)\q2}¿Y {\c&H00E1FF&}si{\c&HFFFFFF&} es una estafa?
-Dialogue: 0,0:00:22.98,0:00:23.11,D,,0,0,0,,{\an5\pos(360,1000)\q2}¿Y si {\c&H00E1FF&}es{\c&HFFFFFF&} una estafa?
-Dialogue: 0,0:00:23.11,0:00:23.24,D,,0,0,0,,{\an5\pos(360,1000)\q2}¿Y si es {\c&H00E1FF&}una{\c&HFFFFFF&} estafa?
-Dialogue: 0,0:00:23.24,0:00:23.88,D,,0,0,0,,{\an5\pos(360,1000)\q2}¿Y si es una {\c&H00E1FF&}estafa?{\c&HFFFFFF&}
-Dialogue: 0,0:00:24.04,0:00:24.20,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}No{\c&HFFFFFF&} pagas nada hasta
-Dialogue: 0,0:00:24.20,0:00:24.56,D,,0,0,0,,{\an5\pos(360,1000)\q2}No {\c&H00E1FF&}pagas{\c&HFFFFFF&} nada hasta
-Dialogue: 0,0:00:24.56,0:00:24.77,D,,0,0,0,,{\an5\pos(360,1000)\q2}No pagas {\c&H00E1FF&}nada{\c&HFFFFFF&} hasta
-Dialogue: 0,0:00:24.77,0:00:24.99,D,,0,0,0,,{\an5\pos(360,1000)\q2}No pagas nada {\c&H00E1FF&}hasta{\c&HFFFFFF&}
-Dialogue: 0,0:00:24.99,0:00:25.35,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}tenerlo{\c&HFFFFFF&} en la mano.
-Dialogue: 0,0:00:25.35,0:00:25.46,D,,0,0,0,,{\an5\pos(360,1000)\q2}tenerlo {\c&H00E1FF&}en{\c&HFFFFFF&} la mano.
-Dialogue: 0,0:00:25.46,0:00:25.56,D,,0,0,0,,{\an5\pos(360,1000)\q2}tenerlo en {\c&H00E1FF&}la{\c&HFFFFFF&} mano.
-Dialogue: 0,0:00:25.56,0:00:26.08,D,,0,0,0,,{\an5\pos(360,1000)\q2}tenerlo en la {\c&H00E1FF&}mano.{\c&HFFFFFF&}
-Dialogue: 0,0:00:26.23,0:00:26.42,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}Y{\c&HFFFFFF&} si no te convence,
-Dialogue: 0,0:00:26.42,0:00:26.54,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y {\c&H00E1FF&}si{\c&HFFFFFF&} no te convence,
-Dialogue: 0,0:00:26.54,0:00:26.64,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y si {\c&H00E1FF&}no{\c&HFFFFFF&} te convence,
-Dialogue: 0,0:00:26.64,0:00:26.76,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y si no {\c&H00E1FF&}te{\c&HFFFFFF&} convence,
-Dialogue: 0,0:00:26.76,0:00:27.38,D,,0,0,0,,{\an5\pos(360,1000)\q2}Y si no te {\c&H00E1FF&}convence,{\c&HFFFFFF&}
-Dialogue: 0,0:00:27.38,0:00:27.74,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}tienes{\c&HFFFFFF&} 30 días.
-Dialogue: 0,0:00:27.74,0:00:28.13,D,,0,0,0,,{\an5\pos(360,1000)\q2}tienes {\c&H00E1FF&}30{\c&HFFFFFF&} días.
-Dialogue: 0,0:00:28.13,0:00:28.96,D,,0,0,0,,{\an5\pos(360,1000)\q2}tienes 30 {\c&H00E1FF&}días.{\c&HFFFFFF&}
-Dialogue: 0,0:00:29.24,0:00:29.53,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}2{\c&HFFFFFF&} por 69,90 €:
-Dialogue: 0,0:00:29.53,0:00:29.70,D,,0,0,0,,{\an5\pos(360,1000)\q2}2 {\c&H00E1FF&}por{\c&HFFFFFF&} 69,90 €:
-Dialogue: 0,0:00:29.70,0:00:31.10,D,,0,0,0,,{\an5\pos(360,1000)\q2}2 por {\c&H00E1FF&}69,90 €:{\c&HFFFFFF&}
-Dialogue: 0,0:00:31.11,0:00:31.34,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}uno{\c&HFFFFFF&} para ti y otro
-Dialogue: 0,0:00:31.34,0:00:31.52,D,,0,0,0,,{\an5\pos(360,1000)\q2}uno {\c&H00E1FF&}para{\c&HFFFFFF&} ti y otro
-Dialogue: 0,0:00:31.52,0:00:31.91,D,,0,0,0,,{\an5\pos(360,1000)\q2}uno para {\c&H00E1FF&}ti{\c&HFFFFFF&} y otro
-Dialogue: 0,0:00:31.91,0:00:32.06,D,,0,0,0,,{\an5\pos(360,1000)\q2}uno para ti {\c&H00E1FF&}y{\c&HFFFFFF&} otro
-Dialogue: 0,0:00:32.06,0:00:32.28,D,,0,0,0,,{\an5\pos(360,1000)\q2}uno para ti y {\c&H00E1FF&}otro{\c&HFFFFFF&}
-Dialogue: 0,0:00:32.28,0:00:32.48,D,,0,0,0,,{\an5\pos(360,1000)\q2}{\c&H00E1FF&}para{\c&HFFFFFF&} regalar.
-Dialogue: 0,0:00:32.48,0:00:33.54,D,,0,0,0,,{\an5\pos(360,1000)\q2}para {\c&H00E1FF&}regalar.{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.00,0:00:00.15,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}Me{\c&HFFFFFF&} han escrito que
+Dialogue: 0,0:00:00.15,0:00:00.28,D,,0,0,0,,{\an5\pos(360,860)\q2}Me {\c&H00E1FF&}han{\c&HFFFFFF&} escrito que
+Dialogue: 0,0:00:00.28,0:00:00.63,D,,0,0,0,,{\an5\pos(360,860)\q2}Me han {\c&H00E1FF&}escrito{\c&HFFFFFF&} que
+Dialogue: 0,0:00:00.63,0:00:00.73,D,,0,0,0,,{\an5\pos(360,860)\q2}Me han escrito {\c&H00E1FF&}que{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.73,0:00:00.94,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}esto{\c&HFFFFFF&} es una estafa.
+Dialogue: 0,0:00:00.94,0:00:01.04,D,,0,0,0,,{\an5\pos(360,860)\q2}esto {\c&H00E1FF&}es{\c&HFFFFFF&} una estafa.
+Dialogue: 0,0:00:01.04,0:00:01.18,D,,0,0,0,,{\an5\pos(360,860)\q2}esto es {\c&H00E1FF&}una{\c&HFFFFFF&} estafa.
+Dialogue: 0,0:00:01.18,0:00:01.93,D,,0,0,0,,{\an5\pos(360,860)\q2}esto es una {\c&H00E1FF&}estafa.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.21,0:00:02.41,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}Y{\c&HFFFFFF&} que da calambrazos.
+Dialogue: 0,0:00:02.41,0:00:02.54,D,,0,0,0,,{\an5\pos(360,860)\q2}Y {\c&H00E1FF&}que{\c&HFFFFFF&} da calambrazos.
+Dialogue: 0,0:00:02.54,0:00:02.66,D,,0,0,0,,{\an5\pos(360,860)\q2}Y que {\c&H00E1FF&}da{\c&HFFFFFF&} calambrazos.
+Dialogue: 0,0:00:02.66,0:00:03.82,D,,0,0,0,,{\an5\pos(360,860)\q2}Y que da {\c&H00E1FF&}calambrazos.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.10,0:00:04.71,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}Normal:{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.80,0:00:04.95,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}si{\c&HFFFFFF&} compraste uno
+Dialogue: 0,0:00:04.95,0:00:05.46,D,,0,0,0,,{\an5\pos(360,860)\q2}si {\c&H00E1FF&}compraste{\c&HFFFFFF&} uno
+Dialogue: 0,0:00:05.46,0:00:05.62,D,,0,0,0,,{\an5\pos(360,860)\q2}si compraste {\c&H00E1FF&}uno{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.62,0:00:05.72,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}de{\c&HFFFFFF&} esos que solo
+Dialogue: 0,0:00:05.72,0:00:06.00,D,,0,0,0,,{\an5\pos(360,860)\q2}de {\c&H00E1FF&}esos{\c&HFFFFFF&} que solo
+Dialogue: 0,0:00:06.00,0:00:06.13,D,,0,0,0,,{\an5\pos(360,860)\q2}de esos {\c&H00E1FF&}que{\c&HFFFFFF&} solo
+Dialogue: 0,0:00:06.13,0:00:06.34,D,,0,0,0,,{\an5\pos(360,860)\q2}de esos que {\c&H00E1FF&}solo{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.34,0:00:06.81,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}vibran,{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.82,0:00:07.18,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}acabó{\c&HFFFFFF&} en un cajón.
+Dialogue: 0,0:00:07.18,0:00:07.30,D,,0,0,0,,{\an5\pos(360,860)\q2}acabó {\c&H00E1FF&}en{\c&HFFFFFF&} un cajón.
+Dialogue: 0,0:00:07.30,0:00:07.41,D,,0,0,0,,{\an5\pos(360,860)\q2}acabó en {\c&H00E1FF&}un{\c&HFFFFFF&} cajón.
+Dialogue: 0,0:00:07.41,0:00:08.31,D,,0,0,0,,{\an5\pos(360,860)\q2}acabó en un {\c&H00E1FF&}cajón.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.59,0:00:09.10,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}Este{\c&HFFFFFF&} no vibra:
+Dialogue: 0,0:00:09.10,0:00:09.24,D,,0,0,0,,{\an5\pos(360,860)\q2}Este {\c&H00E1FF&}no{\c&HFFFFFF&} vibra:
+Dialogue: 0,0:00:09.24,0:00:09.82,D,,0,0,0,,{\an5\pos(360,860)\q2}Este no {\c&H00E1FF&}vibra:{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.86,0:00:10.09,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}lleva{\c&HFFFFFF&} impulsos de
+Dialogue: 0,0:00:10.09,0:00:10.54,D,,0,0,0,,{\an5\pos(360,860)\q2}lleva {\c&H00E1FF&}impulsos{\c&HFFFFFF&} de
+Dialogue: 0,0:00:10.54,0:00:10.63,D,,0,0,0,,{\an5\pos(360,860)\q2}lleva impulsos {\c&H00E1FF&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.63,0:00:11.02,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}verdad,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.02,0:00:11.28,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}calor{\c&HFFFFFF&} constante y
+Dialogue: 0,0:00:11.28,0:00:11.83,D,,0,0,0,,{\an5\pos(360,860)\q2}calor {\c&H00E1FF&}constante{\c&HFFFFFF&} y
+Dialogue: 0,0:00:11.83,0:00:11.96,D,,0,0,0,,{\an5\pos(360,860)\q2}calor constante {\c&H00E1FF&}y{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.96,0:00:12.24,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}6{\c&HFFFFFF&} cabezales.
+Dialogue: 0,0:00:12.24,0:00:13.07,D,,0,0,0,,{\an5\pos(360,860)\q2}6 {\c&H00E1FF&}cabezales.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.36,0:00:14.62,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}¿Calambrazos?{\c&HFFFFFF&} El
+Dialogue: 0,0:00:14.62,0:00:14.80,D,,0,0,0,,{\an5\pos(360,860)\q2}¿Calambrazos? {\c&H00E1FF&}El{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.80,0:00:15.25,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}hormigueo{\c&HFFFFFF&} se nota,
+Dialogue: 0,0:00:15.25,0:00:15.36,D,,0,0,0,,{\an5\pos(360,860)\q2}hormigueo {\c&H00E1FF&}se{\c&HFFFFFF&} nota,
+Dialogue: 0,0:00:15.36,0:00:15.73,D,,0,0,0,,{\an5\pos(360,860)\q2}hormigueo se {\c&H00E1FF&}nota,{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.73,0:00:16.18,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}sí.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.22,0:00:16.44,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}Por{\c&HFFFFFF&} eso tiene 15
+Dialogue: 0,0:00:16.44,0:00:16.60,D,,0,0,0,,{\an5\pos(360,860)\q2}Por {\c&H00E1FF&}eso{\c&HFFFFFF&} tiene 15
+Dialogue: 0,0:00:16.60,0:00:16.83,D,,0,0,0,,{\an5\pos(360,860)\q2}Por eso {\c&H00E1FF&}tiene{\c&HFFFFFF&} 15
+Dialogue: 0,0:00:16.83,0:00:17.12,D,,0,0,0,,{\an5\pos(360,860)\q2}Por eso tiene {\c&H00E1FF&}15{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.12,0:00:17.66,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}niveles{\c&HFFFFFF&} y empiezas
+Dialogue: 0,0:00:17.66,0:00:17.78,D,,0,0,0,,{\an5\pos(360,860)\q2}niveles {\c&H00E1FF&}y{\c&HFFFFFF&} empiezas
+Dialogue: 0,0:00:17.78,0:00:18.27,D,,0,0,0,,{\an5\pos(360,860)\q2}niveles y {\c&H00E1FF&}empiezas{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.27,0:00:18.38,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}en{\c&HFFFFFF&} el 1.
+Dialogue: 0,0:00:18.38,0:00:18.52,D,,0,0,0,,{\an5\pos(360,860)\q2}en {\c&H00E1FF&}el{\c&HFFFFFF&} 1.
+Dialogue: 0,0:00:18.52,0:00:19.19,D,,0,0,0,,{\an5\pos(360,860)\q2}en el {\c&H00E1FF&}1.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.47,0:00:19.82,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}15{\c&HFFFFFF&} minutos en el
+Dialogue: 0,0:00:19.82,0:00:20.21,D,,0,0,0,,{\an5\pos(360,860)\q2}15 {\c&H00E1FF&}minutos{\c&HFFFFFF&} en el
+Dialogue: 0,0:00:20.21,0:00:20.32,D,,0,0,0,,{\an5\pos(360,860)\q2}15 minutos {\c&H00E1FF&}en{\c&HFFFFFF&} el
+Dialogue: 0,0:00:20.32,0:00:20.42,D,,0,0,0,,{\an5\pos(360,860)\q2}15 minutos en {\c&H00E1FF&}el{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.42,0:00:20.79,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}sofá,{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.79,0:00:21.25,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}mientras{\c&HFFFFFF&} ves la tele.
+Dialogue: 0,0:00:21.25,0:00:21.47,D,,0,0,0,,{\an5\pos(360,860)\q2}mientras {\c&H00E1FF&}ves{\c&HFFFFFF&} la tele.
+Dialogue: 0,0:00:21.47,0:00:21.57,D,,0,0,0,,{\an5\pos(360,860)\q2}mientras ves {\c&H00E1FF&}la{\c&HFFFFFF&} tele.
+Dialogue: 0,0:00:21.57,0:00:22.24,D,,0,0,0,,{\an5\pos(360,860)\q2}mientras ves la {\c&H00E1FF&}tele.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.52,0:00:22.86,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}¿Y{\c&HFFFFFF&} si es una estafa?
+Dialogue: 0,0:00:22.86,0:00:22.98,D,,0,0,0,,{\an5\pos(360,860)\q2}¿Y {\c&H00E1FF&}si{\c&HFFFFFF&} es una estafa?
+Dialogue: 0,0:00:22.98,0:00:23.11,D,,0,0,0,,{\an5\pos(360,860)\q2}¿Y si {\c&H00E1FF&}es{\c&HFFFFFF&} una estafa?
+Dialogue: 0,0:00:23.11,0:00:23.24,D,,0,0,0,,{\an5\pos(360,860)\q2}¿Y si es {\c&H00E1FF&}una{\c&HFFFFFF&} estafa?
+Dialogue: 0,0:00:23.24,0:00:23.88,D,,0,0,0,,{\an5\pos(360,860)\q2}¿Y si es una {\c&H00E1FF&}estafa?{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.04,0:00:24.20,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}No{\c&HFFFFFF&} pagas nada hasta
+Dialogue: 0,0:00:24.20,0:00:24.56,D,,0,0,0,,{\an5\pos(360,860)\q2}No {\c&H00E1FF&}pagas{\c&HFFFFFF&} nada hasta
+Dialogue: 0,0:00:24.56,0:00:24.77,D,,0,0,0,,{\an5\pos(360,860)\q2}No pagas {\c&H00E1FF&}nada{\c&HFFFFFF&} hasta
+Dialogue: 0,0:00:24.77,0:00:24.99,D,,0,0,0,,{\an5\pos(360,860)\q2}No pagas nada {\c&H00E1FF&}hasta{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.99,0:00:25.35,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}tenerlo{\c&HFFFFFF&} en la mano.
+Dialogue: 0,0:00:25.35,0:00:25.46,D,,0,0,0,,{\an5\pos(360,860)\q2}tenerlo {\c&H00E1FF&}en{\c&HFFFFFF&} la mano.
+Dialogue: 0,0:00:25.46,0:00:25.56,D,,0,0,0,,{\an5\pos(360,860)\q2}tenerlo en {\c&H00E1FF&}la{\c&HFFFFFF&} mano.
+Dialogue: 0,0:00:25.56,0:00:26.08,D,,0,0,0,,{\an5\pos(360,860)\q2}tenerlo en la {\c&H00E1FF&}mano.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.23,0:00:26.42,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}Y{\c&HFFFFFF&} si no te convence,
+Dialogue: 0,0:00:26.42,0:00:26.54,D,,0,0,0,,{\an5\pos(360,860)\q2}Y {\c&H00E1FF&}si{\c&HFFFFFF&} no te convence,
+Dialogue: 0,0:00:26.54,0:00:26.64,D,,0,0,0,,{\an5\pos(360,860)\q2}Y si {\c&H00E1FF&}no{\c&HFFFFFF&} te convence,
+Dialogue: 0,0:00:26.64,0:00:26.76,D,,0,0,0,,{\an5\pos(360,860)\q2}Y si no {\c&H00E1FF&}te{\c&HFFFFFF&} convence,
+Dialogue: 0,0:00:26.76,0:00:27.38,D,,0,0,0,,{\an5\pos(360,860)\q2}Y si no te {\c&H00E1FF&}convence,{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.38,0:00:27.74,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}tienes{\c&HFFFFFF&} 30 días.
+Dialogue: 0,0:00:27.74,0:00:28.13,D,,0,0,0,,{\an5\pos(360,860)\q2}tienes {\c&H00E1FF&}30{\c&HFFFFFF&} días.
+Dialogue: 0,0:00:28.13,0:00:28.96,D,,0,0,0,,{\an5\pos(360,860)\q2}tienes 30 {\c&H00E1FF&}días.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.24,0:00:29.53,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}2{\c&HFFFFFF&} por 69,90 €:
+Dialogue: 0,0:00:29.53,0:00:29.70,D,,0,0,0,,{\an5\pos(360,860)\q2}2 {\c&H00E1FF&}por{\c&HFFFFFF&} 69,90 €:
+Dialogue: 0,0:00:29.70,0:00:31.10,D,,0,0,0,,{\an5\pos(360,860)\q2}2 por {\c&H00E1FF&}69,90 €:{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.11,0:00:31.34,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}uno{\c&HFFFFFF&} para ti y otro
+Dialogue: 0,0:00:31.34,0:00:31.52,D,,0,0,0,,{\an5\pos(360,860)\q2}uno {\c&H00E1FF&}para{\c&HFFFFFF&} ti y otro
+Dialogue: 0,0:00:31.52,0:00:31.91,D,,0,0,0,,{\an5\pos(360,860)\q2}uno para {\c&H00E1FF&}ti{\c&HFFFFFF&} y otro
+Dialogue: 0,0:00:31.91,0:00:32.06,D,,0,0,0,,{\an5\pos(360,860)\q2}uno para ti {\c&H00E1FF&}y{\c&HFFFFFF&} otro
+Dialogue: 0,0:00:32.06,0:00:32.28,D,,0,0,0,,{\an5\pos(360,860)\q2}uno para ti y {\c&H00E1FF&}otro{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.28,0:00:32.48,D,,0,0,0,,{\an5\pos(360,860)\q2}{\c&H00E1FF&}para{\c&HFFFFFF&} regalar.
+Dialogue: 0,0:00:32.48,0:00:33.54,D,,0,0,0,,{\an5\pos(360,860)\q2}para {\c&H00E1FF&}regalar.{\c&HFFFFFF&}
