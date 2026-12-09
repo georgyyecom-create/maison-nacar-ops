@@ -62,8 +62,7 @@
   - Clips de IA reutilizables en `marca/zentia/clips_ia/`.
   - El dueño quitó la etiqueta «creado con IA» y asume el riesgo (AI Act art. 50).
 - **Bloquea el lanzamiento:**
-  - **/cart sale con la marca Maison Nácar** y un botón «Pagar pedido» sin texto;
-  - la primera pantalla de la ficha (copia v4.4, 210845204820);
+  - **publicar la copia v4.4 (210845204820)** (lo hace el dueño): /cart ya es de Zentia con «Finalizar pedido» que funciona, y en el móvil la barra con precio y «Pedir» se ve desde la primera pantalla;
   - el formulario promete «almohadilla de gel de regalo»: confirmar que sigue;
   - la fecha real de «Llega antes de Nochebuena».
 - **Pendiente del dueño:** reseñas «Compra verificada» sin ventas (avisado), «-50 %» y «+1500 opiniones», responder comentarios.
