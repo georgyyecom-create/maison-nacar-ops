@@ -51,7 +51,7 @@
 | Panel de ventas | https://claude.ai/artifact/U47dwJUvwYkrzkYpqwWyDL (artefacto db1610b2-6bc4-4513-b802-e511d5be34d3: Meta + hoja + Shopify en vivo) |
 
 ## Estado actual (se REESCRIBE, no se añade debajo) · 9-dic-2026
-- **Anuncios APAGADOS** desde el 6-dic. Campaña Navidad: 93 €, 1 pedido (#1004, **entregado y cobrado**: 0 rechazos de 1). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
+- **Test Reyes v2 PUBLICADA el 9-dic** (5 anuncios en revisión de Meta). Antes: anuncios apagados desde el 6-dic. Campaña Navidad: 93 €, 1 pedido (#1004, **entregado y cobrado**: 0 rechazos de 1). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
 - **Oferta:** pack de 2 a 69,90 € (principal) o 1 por 49,90 € + 4,95 €. Contra reembolso o tarjeta. Sale al día siguiente (dato del dueño). Margen ~28,7 € el pack (almohadilla de regalo 5,43 €, confirmada para el lanzamiento; probar regalo más barato o sin regalo tras 5–10 pedidos) y ~30 € la unidad, antes de rechazos.
 - **Competencia:** Avelora vende el mismo masajeador a 39,90 € (desde el 8-dic). No se baja el precio: se vende el pack.
 - **Creativos listos para el test:**
@@ -67,7 +67,7 @@
   - pedido de prueba para comprobar que la Compra llega a Meta por Make;
   - la fecha real de «Llega antes de Nochebuena».
 - **Pendiente del dueño:** reseñas «Compra verificada» sin ventas (avisado), «-50 %» y «+1500 opiniones», responder comentarios.
-- **Plan:** campaña Test Reyes v2 en borrador (120252997825570623, rehecha de cero el 9-dic) con los 5 anuncios ya montados (R1–R5, sin errores): 50 €/día en el conjunto (ABO, para que funcionen las reglas), tope 250 €, 1 conjunto. Falta publicarla (sí del dueño). Reglas en `memoria/META_ADS.md`. Parar si llega a 125 € sin pedidos. Decisión final el 7-ene. Herramientas: skill `experto-ecom` y `memoria/PLAN_PERSONAL.md`. fal y ElevenLabs con saldo.
+- **Plan:** campaña Test Reyes v2 en borrador (120252997825570623, rehecha de cero el 9-dic) con los 5 anuncios ya montados (R1–R5, sin errores): 50 €/día en el conjunto (ABO, para que funcionen las reglas), tope 250 €, 1 conjunto. Publicada el 9-dic. Faltan las 4 reglas a mano. Reglas en `memoria/META_ADS.md`. Parar si llega a 125 € sin pedidos. Decisión final el 7-ene. Herramientas: skill `experto-ecom` y `memoria/PLAN_PERSONAL.md`. fal y ElevenLabs con saldo.
 
 ## Mantenimiento de la memoria
 - Al terminar cada tarea: **reescribir «Estado actual»** (máx. ~20 líneas). Lo superado se borra de aquí o va al archivo temático. Nunca añadir bitácora con fecha en este archivo.
