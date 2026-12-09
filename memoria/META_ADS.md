@@ -62,5 +62,5 @@
 - v4.4 ya publicada (MAIN). Cuenta activa con método de pago.
 - Ficha publicada: 18× «Compra verificada», «+1500», «-50 %» con tachado 139,98 € (compare-at 69,99 € nunca cobrado). Pendiente del dueño; bloquea el lanzamiento.
 - Píxel: desde el 1-dic no llega ningún InitiateCheckout ni Lead del navegador (ni el día del pedido real). Las Purchase llegan solo por servidor (Make). Hacer pedido de prueba y mirar el Administrador de eventos antes de lanzar.
-- Histórico: ~306 € gastados en la cuenta; CTR de enlace 2,4–5,8 % y CPC de enlace 0,74–0,91 € en los anuncios a ficha; 1 venta real (N3 «6 vs 2 cabezales», 1 unidad, 54,85 €, entregada).
+- Histórico: ~267 € gastados en la cuenta (cojín y masajeador); CTR de enlace 2,4–5,8 % y CPC de enlace 0,74–0,91 € en los anuncios a ficha; 1 venta real (N3 «6 vs 2 cabezales», 1 unidad, 54,85 €, entregada).
 - Descuentos Pack Navidad y almohadilla activos en Shopify. Los pedidos contra reembolso no pasan por Shopify: confirmar con Dropi que la almohadilla va en el pedido.
