@@ -71,5 +71,5 @@ open("subs.ass","w").write(hdr+"".join(f"Dialogue: 0,{ts(a)},{ts(b)},D,,0,0,0,,{
 open("l.txt","w").write("".join(f"file '{p}'\n" for p in parts))
 run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i","l.txt","-c","copy","v.mp4"])
 run(["ffmpeg","-v","error","-y"]+sum([["-i",a] for a in auds],[])+["-filter_complex","".join(f"[{k}:a]" for k in range(len(auds)))+f"concat=n={len(auds)}:v=0:a=1,loudnorm=I=-14[a]","-map","[a]","a.wav"])
-run(["ffmpeg","-v","error","-y","-i","v.mp4","-i","a.wav","-vf","ass=subs.ass","-c:v","libx264","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","ZN_comentarios_v2.mp4"])
+run(["ffmpeg","-v","error","-y","-i","v.mp4","-i","a.wav","-vf","ass=subs.ass","-c:v","libx264","-crf","20","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","ZN_comentarios_v3.mp4"])
 print("ok",t0)

@@ -1,5 +1,5 @@
 import json,base64,urllib.request
-V="BPoDAH7n4gFrnGY27Jkj"
+V="30jLfQdV8RTduXvosh02"
 S=[
 "Me han escrito que esto es una estafa.",
 "Y que da calambrazos.",
