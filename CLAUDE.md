@@ -50,20 +50,24 @@
 | Dropi | proveedor y logística (MRW), vía Dropify |
 | Panel de ventas | https://claude.ai/artifact/U47dwJUvwYkrzkYpqwWyDL (artefacto db1610b2-6bc4-4513-b802-e511d5be34d3: Meta + hoja + Shopify en vivo) |
 
-## Estado actual (se REESCRIBE, no se añade debajo) · 6-dic-2026
-- **Anuncios APAGADOS** (6-dic, decisión del dueño): campaña Navidad pausada. Balance: ~92,6 €, 1 pedido (#1004, de N3). Clics baratos (CTR 2–4 %), pero la ficha no convierte: scroll medio 11–16 % en Clarity. Detalle en `memoria/META_ADS.md`.
-- **Producto:** masajeador de cuello con calor. Pack Navidad 69,90 € o 1 por 49,90 € + 4,95 €. Contra reembolso (formulario propio) o tarjeta. Flujo de pedidos funcionando (`memoria/PEDIDOS_COD.md`).
-- **Tema:** publicado v4.3. Copia v4.4 (210845204820) creada para la primera pantalla del móvil (precio y botón sin bajar), **sin cambios aún**.
-- **Fechas:** pedidos para Nochebuena hasta el 16-dic 23:59. Reyes 6-ene.
-- **Pendiente del dueño:**
-  - quitar «-50 %» de la barra superior (editor del tema; el ahorro real es del 30 %);
-  - «4,9 · +1500 opiniones verificadas» falso en la primera pantalla (avisado; las reseñas son suyas);
-  - comprobar en Dropi que #1004 ha salido (Shopify lo da sin enviar) y cancelar #1003 si sigue;
-  - responder a Raimundo; pedir revisión de la cuenta de IG.
-- **Informe 6-dic** `reports/Por qué fallan mis tiendas online.md`: las cuentas no salen (hace falta convertir 5,5–7,8 %; lo normal es 1–1,4 %); una tienda permanente exige alta de autónomo e IVA (~1.070 €/año). Plan: esta semana 0 €; test de Navidad opcional con tope de 100 €; en enero, decidir.
-- **Análisis final campaña** `reports/Análisis final campaña Navidad.md`: 93,44 €, 118 clics, 1 pedido; falla la primera pantalla y el margen (hace falta convertir 3–4 %, real 0,85 %). Meta solo veía el 15 % de las visitas (cookies).
-- **Plan 8-dic (con datos):** test de Reyes desde ~15-dic, tope 100 €, cortar con <2 pedidos. Oferta principal: pack de 2 «uno para ti y otro para regalar» (`competencia/2026-12-08-diferenciacion-datos.md`). Formato: vídeo de plastilina como Podaris, legal (`competencia/2026-12-08-podaris-plastilina.md`, `reports/Vídeos de plastilina con IA.md`): con Gemini + Flow + CapCut, generación automática por API: fal.ai (25 $ prepago, sin recarga automática) con Nano Banana 2 + Kling 4.0 + voz ElevenLabs Starter (`reports/APIs de vídeo IA para plastilina.md`); prueba de 2 planos antes. Flow Plus (250 pts hasta 6-ene) de reserva. Falta del dueño: fecha límite de Reyes en Dropi.
-- **Pendiente mío:** solo si el dueño lo pide: terminar la v4.4 o un plan nuevo de creativos.
+## Estado actual (se REESCRIBE, no se añade debajo) · 9-dic-2026
+- **Anuncios APAGADOS** desde el 6-dic. Campaña Navidad: 93 €, 1 pedido (#1004). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
+- **Oferta:** pack de 2 a 69,90 € (principal) o 1 por 49,90 € + 4,95 €. Contra reembolso o tarjeta. Sale al día siguiente (dato del dueño). Margen ~34 € el pack y ~30 € la unidad, antes de rechazos.
+- **Competencia:** Avelora vende el mismo masajeador a 39,90 € (desde el 8-dic). No se baja el precio: se vende el pack.
+- **Creativos listos para el test:**
+  - vídeo de respuesta a comentarios v4 (`marca/zentia/video_comentarios/`, voz Juanjo de ElevenLabs);
+  - vídeo de plastilina v2;
+  - estáticos «Fisio frente a sofá» y «No lo compres si…» (`marca/zentia/estaticos_reyes/`).
+  - En reserva: «Mito o realidad», chat de WhatsApp y nota de iPhone (estos dos son de tipo F, no convierten).
+  - Clips de IA reutilizables en `marca/zentia/clips_ia/`.
+  - El dueño quitó la etiqueta «creado con IA» y asume el riesgo (AI Act art. 50).
+- **Bloquea el lanzamiento:**
+  - **/cart sale con la marca Maison Nácar** y un botón «Pagar pedido» sin texto;
+  - la primera pantalla de la ficha (copia v4.4, 210845204820);
+  - el formulario promete «almohadilla de gel de regalo»: confirmar que sigue;
+  - la fecha real de «Llega antes de Nochebuena».
+- **Pendiente del dueño:** reseñas «Compra verificada» sin ventas (avisado), «-50 %» y «+1500 opiniones», responder comentarios.
+- **Plan:** test de 100 € como máximo, un conjunto y 4 anuncios, cortar con menos de 2 pedidos. Decisión final el 7-ene. Herramientas: skill `experto-ecom` y `memoria/PLAN_PERSONAL.md`. fal y ElevenLabs con saldo.
 
 ## Mantenimiento de la memoria
 - Al terminar cada tarea: **reescribir «Estado actual»** (máx. ~20 líneas). Lo superado se borra de aquí o va al archivo temático. Nunca añadir bitácora con fecha en este archivo.
