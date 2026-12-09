@@ -52,7 +52,7 @@
 
 ## Estado actual (se REESCRIBE, no se añade debajo) · 9-dic-2026
 - **Anuncios APAGADOS** desde el 6-dic. Campaña Navidad: 93 €, 1 pedido (#1004, **entregado y cobrado**: 0 rechazos de 1). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
-- **Oferta:** pack de 2 a 69,90 € (principal) o 1 por 49,90 € + 4,95 €. Contra reembolso o tarjeta. Sale al día siguiente (dato del dueño). Margen ~28,7 € el pack (almohadilla de regalo 5,43 €) y ~30 € la unidad, antes de rechazos.
+- **Oferta:** pack de 2 a 69,90 € (principal) o 1 por 49,90 € + 4,95 €. Contra reembolso o tarjeta. Sale al día siguiente (dato del dueño). Margen ~28,7 € el pack (almohadilla de regalo 5,43 €, confirmada para el lanzamiento; probar regalo más barato o sin regalo tras 5–10 pedidos) y ~30 € la unidad, antes de rechazos.
 - **Competencia:** Avelora vende el mismo masajeador a 39,90 € (desde el 8-dic). No se baja el precio: se vende el pack.
 - **Creativos listos para el test:**
   - vídeo de respuesta a comentarios v4 (`marca/zentia/video_comentarios/`, voz Juanjo de ElevenLabs);
@@ -65,7 +65,6 @@
 - **Bloquea el lanzamiento:**
   - ficha publicada (v4.4) con 18 «Compra verificada», «+1500» y «-50 %» (139,98 € nunca cobrado): lo quita el dueño;
   - pedido de prueba para comprobar que la Compra llega a Meta por Make;
-  - el formulario promete «almohadilla de gel de regalo»: confirmar que sigue;
   - la fecha real de «Llega antes de Nochebuena».
 - **Pendiente del dueño:** reseñas «Compra verificada» sin ventas (avisado), «-50 %» y «+1500 opiniones», responder comentarios.
 - **Plan:** campaña Test Reyes en borrador (120252997286230623): 50 €/día, tope 250 €, 1 conjunto, 5 anuncios. Reglas en `memoria/META_ADS.md`. Parar si llega a 125 € sin pedidos. Decisión final el 7-ene. Herramientas: skill `experto-ecom` y `memoria/PLAN_PERSONAL.md`. fal y ElevenLabs con saldo.
