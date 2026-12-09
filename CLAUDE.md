@@ -67,7 +67,7 @@
   - pedido de prueba para comprobar que la Compra llega a Meta por Make;
   - la fecha real de «Llega antes de Nochebuena».
 - **Pendiente del dueño:** reseñas «Compra verificada» sin ventas (avisado), «-50 %» y «+1500 opiniones», responder comentarios.
-- **Plan:** campaña Test Reyes en borrador (120252997286230623): 50 €/día, tope 250 €, 1 conjunto, 5 anuncios. Reglas en `memoria/META_ADS.md`. Parar si llega a 125 € sin pedidos. Decisión final el 7-ene. Herramientas: skill `experto-ecom` y `memoria/PLAN_PERSONAL.md`. fal y ElevenLabs con saldo.
+- **Plan:** campaña Test Reyes en borrador (120252997286230623) con los 5 anuncios ya montados (R1–R5, sin errores): 50 €/día, tope 250 €, 1 conjunto. Falta publicarla (sí del dueño). Reglas en `memoria/META_ADS.md`. Parar si llega a 125 € sin pedidos. Decisión final el 7-ene. Herramientas: skill `experto-ecom` y `memoria/PLAN_PERSONAL.md`. fal y ElevenLabs con saldo.
 
 ## Mantenimiento de la memoria
 - Al terminar cada tarea: **reescribir «Estado actual»** (máx. ~20 líneas). Lo superado se borra de aquí o va al archivo temático. Nunca añadir bitácora con fecha en este archivo.
