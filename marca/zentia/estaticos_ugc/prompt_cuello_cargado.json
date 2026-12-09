@@ -1,0 +1,10 @@
+{
+ "prompt": "Candid vertical smartphone photo (real iPhone look, slight grain, natural imperfect framing). POV: a woman's hand holds the EXACT neck massager from the reference image close to the camera, sharp and large, filling the middle of the frame, seen from the inside so the 6 round metal pads are clearly visible: two rows of 3 pads, white glossy outer shell, dark grey inside, U shape, the second branch pointing downward. Identical shape, colours, buttons and proportions to the reference; do not invent parts. Background slightly blurred: a home hallway at evening just after work, a work bag and car keys on a sideboard, warm ceiling light. Bold overlay text like a native Instagram story, big white text with black outline at the top: '¿Llegas a las 7 con el cuello cargado?'. Small white rounded label on the left of the product: 'No solo vibra: 6 cabezales + calor'. Bottom: a solid yellow rounded sticker with black bold text: '2 por 69,90 € · Pagas al recibirlo'. Spanish text exactly as written, no other text, no logos, no watermark.",
+ "image_urls": [
+  "(ref producto: scratchpad est/vs.in.json)"
+ ],
+ "aspect_ratio": "4:5",
+ "num_images": 1,
+ "output_format": "png",
+ "segunda_pasada": "Cambiar solo la etiqueta: No vibra: impulsos, / calor y 6 cabezales"
+}
