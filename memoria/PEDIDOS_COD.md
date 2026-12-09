@@ -28,3 +28,5 @@
 
 ## Pago con tarjeta
 - Checkout normal de Shopify. `inventoryPolicy: CONTINUE` en el masajeador (58590728520020) y la almohadilla (58592150585684) porque Dropi PRO no gestiona inventario: vigilar el stock en Dropi.
+
+- Panel de ventas (9-dic): el envío sale de la columna «Estado» (M) de la hoja, porque Shopify no se entera de los envíos de Dropi (#1004 sigue «sin preparar» en Shopify). Escribir ahí: Confirmado → Enviado → Entregado / Rechazado. Meta: el panel lee solo campañas y anuncios activos o en revisión.
