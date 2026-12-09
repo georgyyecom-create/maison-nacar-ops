@@ -1,0 +1,9 @@
+{
+ "prompt": "Candid smartphone photo, vertical, taken from behind and slightly to the side (three-quarter rear view) of a woman around 55 sitting on a grey sofa at night, her face NOT visible. Around the back of her neck she wears EXACTLY the neck massager from the reference image: a smooth U-shaped band, white glossy outer shell with dark grey inner side, the white control panel with small star-shaped buttons faces outward at the back of the neck, the two open ends rest on her collarbones at the front. Same proportions, same colours, same buttons, no extra parts, no H shape. She watches a TV series on a television in a cosy Spanish living room, warm lamp light, plaid blanket and a mug, slightly grainy real iPhone look, imperfect natural framing. Overlay text in native Instagram Stories style (white rounded text box, simple sans-serif, black text), top: '15 minutos así, mientras ves la serie 📺'. Lower third, small white sticker: 'Pack 2 por 69,90 € · pagas al recibirlo'. Spanish text exactly as written, no other text, no logos.",
+ "image_urls": [
+  "(ref producto: scratchpad est/vs.in.json)"
+ ],
+ "aspect_ratio": "4:5",
+ "num_images": 1,
+ "output_format": "png"
+}
