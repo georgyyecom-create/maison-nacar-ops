@@ -66,7 +66,7 @@
 - Descuentos Pack Navidad y almohadilla activos en Shopify. Los pedidos contra reembolso no pasan por Shopify: confirmar con Dropi que la almohadilla va en el pedido.
 
 ## Campaña Test Reyes (borrador creado el 9-dic)
-- Campaña 120252997286230623 «Zentia · Test Reyes · 5 creativos»: Ventas, CBO 50 €/día, límite de gasto 250 €, puja menor coste.
+- Campaña 120252997286230623 «Zentia · Test Reyes · 5 creativos»: Ventas, límite de gasto 250 €. Presupuesto en el CONJUNTO (ABO, 50 €/día, menor coste) desde el 9-dic: con CBO, Meta no deja crear reglas de rendimiento.
 - Conjunto 120252997288130623: España sin Canarias/Ceuta/Melilla, Advantage+ audiencia y ubicaciones, optimiza a Compra (píxel 1097392456530786), 7 días clic + 1 día visualización. DSA: Zentia.
 - Es BORRADOR: al publicarlo en el Administrador sale ACTIVO. El dueño sube los anuncios y publica.
 - Reglas automáticas (las crea el dueño a mano, 9-dic; la conexión no puede y no hay token de API). Nivel anuncio, campaña Test Reyes, gasto de todo el periodo, revisión continua: 5 € y CTR enlace < 1 % → apagar · 10 € y CPC enlace > 1 € → apagar · 29 € y 0 compras → **solo aviso** · 45 € y coste/compra > 29 € → **solo aviso** (Meta no ve todas las compras por las cookies: antes de apagar, contar pedidos en la hoja y en Shopify). Escalar +20 % cada 48–72 h con ≥ 3 pedidos reales a < 29 €. (Margen del pack 28,7 € con la almohadilla a 5,43 €.)
