@@ -64,3 +64,9 @@
 - Píxel: desde el 1-dic no llega ningún InitiateCheckout ni Lead del navegador (ni el día del pedido real). Las Purchase llegan solo por servidor (Make). Hacer pedido de prueba y mirar el Administrador de eventos antes de lanzar.
 - Histórico: ~267 € gastados en la cuenta (cojín y masajeador); CTR de enlace 2,4–5,8 % y CPC de enlace 0,74–0,91 € en los anuncios a ficha; 1 venta real (N3 «6 vs 2 cabezales», 1 unidad, 54,85 €, entregada).
 - Descuentos Pack Navidad y almohadilla activos en Shopify. Los pedidos contra reembolso no pasan por Shopify: confirmar con Dropi que la almohadilla va en el pedido.
+
+## Campaña Test Reyes (borrador creado el 9-dic)
+- Campaña 120252997286230623 «Zentia · Test Reyes · 5 creativos»: Ventas, CBO 50 €/día, límite de gasto 250 €, puja menor coste.
+- Conjunto 120252997288130623: España sin Canarias/Ceuta/Melilla, Advantage+ audiencia y ubicaciones, optimiza a Compra (píxel 1097392456530786), 7 días clic + 1 día visualización. DSA: Zentia.
+- Es BORRADOR: al publicarlo en el Administrador sale ACTIVO. El dueño sube los anuncios y publica.
+- Reglas automáticas (las crea el dueño: la conexión no puede): 10 € y CTR enlace < 1,2 % · 15 € y CPC enlace > 0,90 € · 34 € y 0 compras · 50 € y coste/compra > 34 € → desactivar anuncio. Escalar +20 % cada 3 días con ≥ 3 compras a < 25 €.
