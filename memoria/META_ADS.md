@@ -78,3 +78,5 @@
 - Conjunto 120252997825810623: 50 €/día, menor coste, Compra (píxel 1097392456530786), España sin Canarias/Ceuta/Melilla, Advantage+ audiencia con edad 30-65 como SUGERENCIA (no límite), ubicaciones Advantage+ (todas). Sin SPAIN_FINSERV.
 - Anuncios: R1 120252997826100623 (creativo 29780956098256403) · R2 120252997826530623 (1697856258559518) · R3 120252997826620623 (1719893869686902) · R4 120252997827100623 (1887697975695252, 1080×1350) · R5 120252997827170623 (2096706164500683, 1080×1350). Sin errores.
 - Lección: no tocar ubicaciones por la API (error #2446045); si se quiere quitar Audience Network, a mano en el Administrador.
+
+- 10-dic: R4 «Regalo padres» pausado (4,55 €, 2 clics, 0,9 % de clics al enlace). R1 se mantiene pese a 1,13 €/clic por ser el único creativo con venta real (#1004); apagar si llega a 20 € sin pedidos.
