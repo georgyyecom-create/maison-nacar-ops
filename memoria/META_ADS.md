@@ -88,3 +88,4 @@
 - Campaña: 125 € sin pedidos → parar todo. Con 3 pedidos a < 29 € → subir presupuesto un 20 % cada 48–72 h.
 - No tocar nada más en 72 h (cada cambio reinicia el aprendizaje).
 - 10-dic tarde: R5 «Cuello cargado» pausado a petición del dueño (5,01 €, 1 clic, 5,01 €/clic). Quedan R1, R2 y R3; Meta concentra casi todo en R1.
+- Clarity conectado (10-dic): API de exportación `https://www.clarity.ms/export-data/api/v1/project-live-insights?numOfDays=1..3&dimension1=URL|Browser|OS|Device|Source|Campaign` (token en Network secrets; máx. 10 llamadas/día). 10-dic Test Reyes: 38 sesiones, scroll medio ~15 % (Android Chrome 8 %, FB Android 14 %, IG Android 18 %), 20 s activos de media, 0 clics de rabia; errores de script en ~50 % de las sesiones de las apps de FB/IG en Android (en iOS 0).
