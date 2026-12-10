@@ -80,3 +80,10 @@
 - Lección: no tocar ubicaciones por la API (error #2446045); si se quiere quitar Audience Network, a mano en el Administrador.
 
 - 10-dic: R4 «Regalo padres» pausado (4,55 €, 2 clics, 0,9 % de clics al enlace). R1 se mantiene pese a 1,13 €/clic por ser el único creativo con venta real (#1004); apagar si llega a 20 € sin pedidos.
+
+## Reglas de corte revisadas (10-dic, tras investigar)
+- Lanzar de madrugada no cambia el gasto del día: con presupuesto diario, Meta reparte el día según las horas que quedan (doc. de Meta). El primer día y en aprendizaje gasta más agresivo; con 50 €/día nunca saldrá del aprendizaje (pide ~50 compras/semana): es normal, no es un fallo.
+- CTR y coste por clic = señal de atención, no de beneficio. Solo para apagar lo claramente malo: anuncio con ≥10 € y CTR del enlace < 0,7 % o coste por clic > 1,5 €.
+- Corte principal: anuncio que llega a 29 € (1× margen del pack) sin pedidos en la hoja/Shopify → apagar. R1 incluido (sustituye al corte de 20 €).
+- Campaña: 125 € sin pedidos → parar todo. Con 3 pedidos a < 29 € → subir presupuesto un 20 % cada 48–72 h.
+- No tocar nada más en 72 h (cada cambio reinicia el aprendizaje).
