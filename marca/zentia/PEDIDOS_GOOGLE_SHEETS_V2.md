@@ -151,5 +151,5 @@ function salida(o) {
 
 ## Día a día
 1. Llega el correo y la fila. Toca **«Confirmar por WhatsApp»** en la hoja: abre el chat con el mensaje escrito.
-2. Si confirma: Shopify → **Pedidos → Borradores** → abre el borrador → **Cobrar el pago → Marcar como pendiente** (o «Crear pedido · pago pendiente»). Entonces pasa a Dropi.
+2. Si confirma: en **Dropi** el pedido entra como «Carrito abandonado» (Dropify importa el borrador) → abrirlo → **Confirmar**. El borrador de Shopify se deja como está (la tienda no permite «pago pendiente»; no pulsar «Cobrar pago»). Probado el 10-dic con el pedido de Mercedes (Dropi 3782058).
 3. Si no contesta o cancela: borra el borrador y pon Estado «Rechazado».
