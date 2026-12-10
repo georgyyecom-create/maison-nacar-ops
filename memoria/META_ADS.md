@@ -87,3 +87,4 @@
 - Corte principal: anuncio que llega a 29 € (1× margen del pack) sin pedidos en la hoja/Shopify → apagar. R1 incluido (sustituye al corte de 20 €).
 - Campaña: 125 € sin pedidos → parar todo. Con 3 pedidos a < 29 € → subir presupuesto un 20 % cada 48–72 h.
 - No tocar nada más en 72 h (cada cambio reinicia el aprendizaje).
+- 10-dic tarde: R5 «Cuello cargado» pausado a petición del dueño (5,01 €, 1 clic, 5,01 €/clic). Quedan R1, R2 y R3; Meta concentra casi todo en R1.
