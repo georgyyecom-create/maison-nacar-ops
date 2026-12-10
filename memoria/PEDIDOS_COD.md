@@ -31,3 +31,4 @@
 
 - Panel de ventas (9-dic): el envío sale de la columna «Estado» (M) de la hoja, porque Shopify no se entera de los envíos de Dropi (#1004 sigue «sin preparar» en Shopify). Escribir ahí: Confirmado → Enviado → Entregado / Rechazado. Meta: el panel lee solo campañas y anuncios activos o en revisión.
 - 10-dic: el Apps Script del formulario (no Make) escribía los pedidos por debajo de la fila 1000 por 996 filas vacías con formato. Se borraron las filas 5–1000: ahora los pedidos entran seguidos. Pedidos ocultos encontrados: 5-dic (pack, campaña Navidad, nunca gestionado) y 10-dic (pack, R1 Reyes), misma clienta. Revisar la hoja si vuelven a «desaparecer» pedidos.
+- 10-dic: el Apps Script NO avisa a Make desde el 5-dic: «No tienes permiso para llamar a UrlFetchApp.fetch» (columna O). Falta autorizar el permiso de servicios externos y volver a implementar. Borrador #D2 (Mercedes, 64,90 €) creado a mano por API.
