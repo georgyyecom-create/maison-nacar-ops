@@ -30,3 +30,4 @@
 - Checkout normal de Shopify. `inventoryPolicy: CONTINUE` en el masajeador (58590728520020) y la almohadilla (58592150585684) porque Dropi PRO no gestiona inventario: vigilar el stock en Dropi.
 
 - Panel de ventas (9-dic): el envío sale de la columna «Estado» (M) de la hoja, porque Shopify no se entera de los envíos de Dropi (#1004 sigue «sin preparar» en Shopify). Escribir ahí: Confirmado → Enviado → Entregado / Rechazado. Meta: el panel lee solo campañas y anuncios activos o en revisión.
+- 10-dic: el Apps Script del formulario (no Make) escribía los pedidos por debajo de la fila 1000 por 996 filas vacías con formato. Se borraron las filas 5–1000: ahora los pedidos entran seguidos. Pedidos ocultos encontrados: 5-dic (pack, campaña Navidad, nunca gestionado) y 10-dic (pack, R1 Reyes), misma clienta. Revisar la hoja si vuelven a «desaparecer» pedidos.

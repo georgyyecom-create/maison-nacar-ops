@@ -51,7 +51,7 @@
 | Panel de ventas | https://claude.ai/artifact/U47dwJUvwYkrzkYpqwWyDL (artefacto db1610b2-6bc4-4513-b802-e511d5be34d3: Meta + hoja + Shopify en vivo) |
 
 ## Estado actual (se REESCRIBE, no se añade debajo) · 9-dic-2026
-- **Test Reyes v2 PUBLICADA el 9-dic** (5 anuncios en revisión de Meta). Antes: anuncios apagados desde el 6-dic. Campaña Navidad: 93 €, 1 pedido (#1004, **entregado y cobrado**: 0 rechazos de 1). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
+- **Test Reyes v2 PUBLICADA el 9-dic.** 10-dic: R4 y R5 apagados; R1 trajo 1 pedido de pack con ~23 €. Había pedidos ocultos en la fila 1001+ de la hoja (arreglado, ver `memoria/PEDIDOS_COD.md`). Antes: anuncios apagados desde el 6-dic. Campaña Navidad: 93 €, 2 pedidos (#1004 entregado y cobrado; el del 5-dic estaba oculto y no se gestionó). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
 - **Oferta:** pack de 2 a 69,90 € (principal) o 1 por 49,90 € + 4,95 €. Contra reembolso o tarjeta. Sale al día siguiente (dato del dueño). Margen ~28,7 € el pack (almohadilla de regalo 5,43 €, confirmada para el lanzamiento; probar regalo más barato o sin regalo tras 5–10 pedidos) y ~30 € la unidad, antes de rechazos.
 - **Competencia:** Avelora vende el mismo masajeador a 39,90 € (desde el 8-dic). No se baja el precio: se vende el pack.
 - **Creativos listos para el test:**
