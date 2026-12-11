@@ -50,24 +50,13 @@
 | Dropi | proveedor y logística (MRW), vía Dropify |
 | Panel de ventas | https://claude.ai/artifact/U47dwJUvwYkrzkYpqwWyDL (artefacto db1610b2-6bc4-4513-b802-e511d5be34d3: Meta + hoja + Shopify en vivo) |
 
-## Estado actual (se REESCRIBE, no se añade debajo) · 9-dic-2026
-- **Test Reyes v2 PUBLICADA el 9-dic.** 10-dic: R4 y R5 apagados; R1 trajo 1 pedido de pack con ~23 €. Había pedidos ocultos en la fila 1001+ de la hoja (arreglado, ver `memoria/PEDIDOS_COD.md`). Antes: anuncios apagados desde el 6-dic. Campaña Navidad: 93 €, 2 pedidos (#1004 entregado y cobrado; el del 5-dic estaba oculto y no se gestionó). Detalle en `memoria/META_ADS.md` y `reports/Análisis final campaña Navidad.md`.
-- **Oferta:** pack de 2 a 69,90 € (principal) o 1 por 49,90 € + 4,95 €. Contra reembolso o tarjeta. Sale al día siguiente (dato del dueño). Margen ~28,7 € el pack (almohadilla de regalo 5,43 €, confirmada para el lanzamiento; probar regalo más barato o sin regalo tras 5–10 pedidos) y ~30 € la unidad, antes de rechazos.
-- **Competencia:** Avelora vende el mismo masajeador a 39,90 € (desde el 8-dic). No se baja el precio: se vende el pack.
-- **Creativos listos para el test:**
-  - vídeo de respuesta a comentarios v4 (`marca/zentia/video_comentarios/`, voz Juanjo de ElevenLabs);
-  - vídeo de plastilina v2;
-  - plastilina con ganchos h2 (regalo), h3 (dato) y h4 (miedo);
-  - estáticos «Fisio frente a sofá», «No lo compres si…» y «¿No sabes qué regalarle a tus padres?» (`marca/zentia/estaticos_reyes/`).
-  - En reserva: «Mito o realidad», chat de WhatsApp y nota de iPhone (estos dos son de tipo F, no convierten).
-  - Clips de IA reutilizables en `marca/zentia/clips_ia/`.
-  - El dueño quitó la etiqueta «creado con IA» y asume el riesgo (AI Act art. 50).
-- **Bloquea el lanzamiento:**
-  - ficha publicada (v4.4) con 18 «Compra verificada», «+1500» y «-50 %» (139,98 € nunca cobrado): lo quita el dueño;
-  - pedido de prueba para comprobar que la Compra llega a Meta por Make;
-  - la fecha real de «Llega antes de Nochebuena».
-- **Pendiente del dueño:** reseñas «Compra verificada» sin ventas (avisado), «-50 %» y «+1500 opiniones», responder comentarios.
-- **Plan:** campaña Test Reyes v2 en borrador (120252997825570623, rehecha de cero el 9-dic) con los 5 anuncios ya montados (R1–R5, sin errores): 50 €/día en el conjunto (ABO, para que funcionen las reglas), tope 155 € (Meta no deja menos), 1 conjunto, sin Audience Network ni Reels de IG. Publicada el 9-dic. Faltan las 4 reglas a mano. Reglas en `memoria/META_ADS.md`. Parar si llega a 125 € sin pedidos. Decisión final el 7-ene. Herramientas: skill `experto-ecom` y `memoria/PLAN_PERSONAL.md`. fal y ElevenLabs con saldo.
+## Estado actual (se REESCRIBE, no se añade debajo) · 11-dic-2026
+- **Masajeador (Zentia) parado.** Campaña Test Reyes v2 apagada el 11-dic por el dueño: 88,56 € y 0 clientes nuevos (R1 buen CTR 3,6 %, CPC ~0,8 €, 0 carritos). Navidad: 93 €, 2 pedidos. Conclusión: a ~1 % de conversión cada cliente cuesta ~75 € frente a 28,7 € de margen; mercado saturado (Avelora 39,90 €). Detalle en `memoria/META_ADS.md`.
+- **Pedido vivo:** Mercedes (Rioja), pack a 64,90 € contra reembolso, Dropi 3782058 confirmado el 10-dic. Falta seguimiento → marcar «Enviado» y luego «Entregado» en la hoja (fila 6). Fila 7 = PRUEBA (borrar).
+- **Flujo de pedidos roto a medias:** Apps Script sin permiso UrlFetchApp (la columna O da error). Arreglo pendiente del dueño: appsscript.json → añadir scope `script.external_request` → Ejecutar → Permitir → nueva versión (misma implementación). Los borradores entran en Dropi como «Carrito abandonado» y se confirman allí (Shopify no deja «pago pendiente»).
+- **Ficha v4.4** sigue con «-50 %», tachados, «+1500» y «Compra verificada» (decisión del dueño; avisado de que es ilegal).
+- **Nuevo rumbo (11-dic):** vender webs + automatizaciones a negocios locales. Ver `memoria/SERVICIOS_WEB.md` e informe `reports/Webs y automatizaciones negocios locales.md`. Hoja de captación con 41 centros de estética y fisio de El Ejido. Captación: DM de Instagram desde su cuenta personal + llamada. Siguiente: guion de llamada y demo de web con reservas.
+- **Gastos:** el dueño ha perdido >1.000 € en total. Pendiente: lista de suscripciones para cancelar lo que no haga falta.
 
 ## Mantenimiento de la memoria
 - Al terminar cada tarea: **reescribir «Estado actual»** (máx. ~20 líneas). Lo superado se borra de aquí o va al archivo temático. Nunca añadir bitácora con fecha en este archivo.

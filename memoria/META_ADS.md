@@ -90,3 +90,6 @@
 - 10-dic tarde: R5 «Cuello cargado» pausado a petición del dueño (5,01 €, 1 clic, 5,01 €/clic). Quedan R1, R2 y R3; Meta concentra casi todo en R1.
 - Clarity conectado (10-dic): API de exportación `https://www.clarity.ms/export-data/api/v1/project-live-insights?numOfDays=1..3&dimension1=URL|Browser|OS|Device|Source|Campaign` (token en Network secrets; máx. 10 llamadas/día). 10-dic Test Reyes: 38 sesiones, scroll medio ~15 % (Android Chrome 8 %, FB Android 14 %, IG Android 18 %), 20 s activos de media, 0 clics de rabia; errores de script en ~50 % de las sesiones de las apps de FB/IG en Android (en iOS 0).
 - 10-dic noche: quitados Audience Network (18 clics basura por 1 €) e Instagram Reels (6,65 €, 1 clic) del conjunto de Test Reyes v2 por API, publicado sin error (ubicaciones manuales: FB todas, IG feed/stories/explorar/perfil/búsqueda, Threads). Límite de gasto de la campaña bajado a 155 € (Meta no dejaba menos de 152,14 €). Corte real: 125 € sin clientes nuevos (el pedido de R1 era de una clienta de Navidad).
+
+## Cierre Test Reyes v2 (11-dic)
+- Apagada por el dueño con 88,56 € gastados, 0 clientes nuevos. R1: 66,88 €, 83 clics, CTR 3,6 %, 0 carritos. Masajeador parado.
