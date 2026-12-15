@@ -2,7 +2,7 @@
 
 **Responde SIEMPRE en español.** Respuestas cortas y directas, sin repasar el historial. El dueño trabaja desde el móvil.
 
-> **Estado (24-nov-2026): Maison Nácar ya NO es el negocio activo.** El dueño está con otra tienda de descanso, probando productos de uno en uno (nombre pendiente). Objetivo a medio plazo: capitalizarse (10.000–15.000 €) para crear una marca propia de suplementos con formato novedoso (referentes: Grüns, Bloom, AG1). Documento de la idea: https://claude.ai/artifact/NDZnDd1VPAdEKb4z25WGiX
+> **Estado (dic-2026): Maison Nácar y el dropshipping están abandonados** (perdió dinero sin llegar a beneficios). Ahora se capitaliza ofreciendo **servicios de IA, webs y automatizaciones a negocios locales en Almería**. Ahorros: ~2.000 €. Objetivo a medio plazo: reunir 10.000–15.000 € para lanzar **6DOSE**, su marca de gominolas multivitamínicas (6 colores, sobre diario, misma fórmula; Drop 001 de 7 días → 6DOSE Club de 30 días; mercado España y luego Europa). Documento: https://claude.ai/artifact/NDZnDd1VPAdEKb4z25WGiX · Presentación: https://claude.ai/artifact/MfvCy6vGTrtySdqcVDWx4d
 
 ## Negocio
 - Tienda Shopify de joyería en dropshipping. Dominio: **maisonnacar.com** (tienda `11d01y-zk`). Público: España peninsular y Baleares.
