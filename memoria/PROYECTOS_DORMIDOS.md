@@ -21,3 +21,22 @@
 
 ## Criterios para elegir producto (16-nov)
 Problema real · explicable en 3 s · urgencia real · margen ≥ 20 € por pedido (o recompra) · recurrencia · buena oferta (pack, regalo, suscripción). Candidato aparcado: fuente para gatos + filtros en suscripción.
+
+## Importación de coches de Alemania, Holanda y Francia por encargo (idea del 15-dic-2026, aparcada)
+- **Modelo viable sin capital:** comisión por gestionar la compra; el cliente compra a su nombre. Se cobran 600–1.500 € por coche (en el mercado). Exige alta de autónomo: la consulta DGT V1041-24 trata justo la intermediación en importación desde Alemania.
+- **Costes de traer un coche:**
+  - transporte: 600–1.500 €;
+  - impuesto de matriculación: 0–14,75 % según el CO2;
+  - ITV de importación: 30–80 €;
+  - DGT: ~100 €;
+  - COC: 50–150 €;
+  - gestoría.
+  
+  Total, unos 2.500–4.000 €. Solo compensa en coches de más de ~15–20.000 €.
+- **Riesgos:**
+  - fraude del vendedor, kilómetros manipulados, daños ocultos, cargas;
+  - sin historial ni reseñas, cuesta que confíen;
+  - mucha competencia ya montada (needcarhelp, eurococ, importarvehiculo…).
+- **Ventaja:** el dueño es ingeniero mecánico.
+- **Decisión:** aparcada hasta tener el primer cliente de webs. Validación barata posible: preguntas reales en grupos de Facebook del Poniente, sin cobrar.
+- **Cruce útil:** las compraventas de coches del Poniente como nicho de **clientes de web y automatización**.
