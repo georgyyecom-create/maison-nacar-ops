@@ -99,3 +99,40 @@ Pistas, de la más a la menos sólida:
 ## 7. Implicaciones para 6DOSE
 - GUUDIES valida la demanda del formato en el Reino Unido, pero es un **proyecto pequeño de un emprendedor sin inversión externa**. No tiene un foso defensivo: ni fábrica propia, ni marca en la UE, ni patente.
 - El cuello de botella de 6DOSE es el mismo que el suyo: **encontrar un OEM que fabrique 6 SKU de pectina y además haga el sachet mixto**, con lotes mínimos asumibles. Hay que pedir presupuesto tanto a OEM de la UE (España, Polonia, Italia, Turquía) como de China para comparar.
+
+---
+
+## Actualización 16-dic-2026 · datos de Minea y web (aportados por el dueño)
+
+**Web (Black Friday):**
+- Producto: «6-in-1 Daily Stack». Cada gominola tiene una forma y un activo distintos:
+  - Metabolism Bolt (rayo rojo)
+  - Sea Moss Heart (corazón azul)
+  - Collagen Star (estrella naranja)
+  - Multivitamin Bear (osito verde)
+  - Mushroom Mix (seta marrón)
+  - Apple Cider Vinegar (manzana amarilla)
+- Precios:
+  - Suscripción de 1 mes: 39,99 £ (precio tachado 64,99 £, −40 %). Una bolsa de 28 tomas cada 4 semanas, unas 1,43 £ al día.
+  - 3 meses: 104,99 £.
+  - Compra única: 64,99 £ por bolsa.
+- Envío gratis. Cada gominola tiene 3 kcal y 0,4 g de azúcar. Dicen tener más de 10.000 clientes; es una cifra suya, no verificada.
+
+**Minea (estimaciones, poco fiables):**
+- Ingresos de unos 512 $ al día, es decir, unos 15.000 $ al mes y unos 300–400 pedidos al mes.
+- Anuncios: 6 activos de 932 en total. Han dejado casi de invertir en publicidad.
+- Visitas: 17.700 en septiembre, 41.400 en octubre y 16.800 en noviembre, una caída del 60 %.
+- La tienda se creó el 22 de enero de 2025, antes que GUUD GROUP LTD (13 de octubre de 2025), así que probablemente hubo otra sociedad antes.
+- País de origen: Reino Unido. El «100 % del tráfico desde EE. UU.» casi seguro es un error de Minea.
+- Productos: GUUDIES a 79,95 £, el pack de prueba de 3 días gratis (creado el 14 de febrero de 2026) y un pack de 3 días de pago.
+- Tema Shapes. Fuentes: Plus Jakarta Sans y DM Sans.
+- Instagram: unos 5.000 seguidores.
+
+**Conclusiones para 6DOSE:**
+1. Hay demanda real del formato, pero no explosiva, ni siquiera en Reino Unido.
+2. Su crecimiento depende de los anuncios: al cortarlos, el tráfico cae. Les falta comunidad.
+3. La ventaja de 6DOSE tiene que ser la marca y la comunidad: TikTok orgánico, el socio como cara de la marca, HYROX y fitness, y los Drops numerados.
+4. Entrar en Holland & Barrett parece su salida cuando la venta online se estanca, el mismo camino que siguió B3TTER.
+5. Plan en dos fases:
+   - Drop 001 con una sola fórmula en 6 colores, y si se puede en 6 formas (cambiar el molde, no la receta).
+   - Cuando haya volumen, pasar a 6 fórmulas distintas, como hace Guudies.
