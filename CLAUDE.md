@@ -4,6 +4,39 @@
 
 > **Estado (dic-2026): Maison Nácar y el dropshipping están abandonados** (perdió dinero sin llegar a beneficios). Ahora se capitaliza ofreciendo **servicios de IA, webs y automatizaciones a negocios locales en Almería**. Ahorros: ~2.000 €. Objetivo a medio plazo: reunir 10.000–15.000 € para lanzar **6DOSE**, su marca de gominolas de suplementos (sobre diario con 6 gominolas de colores; **una sola fórmula: las 6 son iguales por dentro, solo cambian color y, si se puede, sabor**; Drop 001 de 7 días → 6DOSE Club de 30 días; mercado España y luego Europa). Documento: https://claude.ai/artifact/NDZnDd1VPAdEKb4z25WGiX · Presentación: https://claude.ai/artifact/TZoaWboNRy33ML3k451pm7
 
+## 6DOSE · plan (16-dic-2026)
+Informe completo: `reports/6DOSE plan para subir a 9.md`. Fabricantes contactados: `research_notes/6DOSE viabilidad/contactos_fabricantes.md`.
+- **Lo que decide todo:**
+  1. Sobre de 6 gominolas a **≤0,50 €**; por encima de ~0,65 € el negocio no funciona.
+  2. Los 6 colores salen de **una sola cocción de 100 kg** (Gumio pide 100 kg por color, es decir, 600 kg).
+  3. **Preventa antes de fabricar:** 250–300 cajas a 24,90 € en la tienda propia (Indiegogo prohíbe los suplementos).
+- **Fases (si no se cumple el objetivo, se para):**
+  - F0 Fabricante (dic–ene): precio ≤0,50 € y muestras aprobadas.
+  - F1 Legal y comunidad (feb–mar): pacto de socios firmado y ≥2.000 personas en la lista de espera.
+  - F2 Preventa: ≥250 cajas pagadas.
+  - F3 Entrega: ≥25 % pasa al Club.
+  - F4 Club (3 meses): baja mensual ≤8 % desde el mes 3.
+- **Dinero:** no gastar más de ~1.000 € antes de la preventa; la preventa paga la fabricación.
+- **Viabilidad (hoy 5/10):**
+  - 7: precio firmado + pacto de socios + marca registrada en la OEPM (~294 €).
+  - 8: ≥250 cajas cobradas.
+  - 9: retención del Club por encima de la media.
+- **Reglas de mensaje:**
+  - Los colores son estética y ritual; **nunca** asociar cada color a una vitamina.
+  - Solo declaraciones de salud autorizadas (Reglamento 432/2012).
+  - Influencers pagados siempre con #publi.
+  - El socio habla como fundador, no como testimonio de salud.
+- **Trámites:**
+  - Registro sanitario RGSEAA (~26 €) y una sola notificación (~103 €) para todos los colores y sabores.
+  - IVA del 10 %.
+  - Ayuda de la Junta al alta de autónomo (3.800–5.500 €): darse de alta solo con la convocatoria abierta.
+  - ENISA, más adelante (pide SL y préstamos desde 25.000 €).
+- **Próximos pasos:**
+  - Respuestas de fabricantes y muestras.
+  - Registrar la marca 6DOSE.
+  - Pacto con el socio.
+  - Abrir la lista de espera con referidos.
+
 ## Negocio
 - Tienda Shopify de joyería en dropshipping. Dominio: **maisonnacar.com** (tienda `11d01y-zk`). Público: España peninsular y Baleares.
 - Proveedor: **Yehwang** (Países Bajos). Un collar suelto cuesta ~18,23 € en Yehwang (pieza + envío + IVA). Desactivar la sincronización de precios de Yehwang.
