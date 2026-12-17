@@ -55,7 +55,7 @@
 - **Pedido vivo:** Mercedes (Rioja), pack a 64,90 € contra reembolso, Dropi 3782058 confirmado el 10-dic. Falta seguimiento → marcar «Enviado» y luego «Entregado» en la hoja (fila 6). Fila 7 = PRUEBA (borrar).
 - **Flujo de pedidos roto a medias:** Apps Script sin permiso UrlFetchApp (la columna O da error). Arreglo pendiente del dueño: appsscript.json → añadir scope `script.external_request` → Ejecutar → Permitir → nueva versión (misma implementación). Los borradores entran en Dropi como «Carrito abandonado» y se confirman allí (Shopify no deja «pago pendiente»).
 - **Ficha v4.4** sigue con «-50 %», tachados, «+1500» y «Compra verificada» (decisión del dueño; avisado de que es ilegal).
-- **Nuevo rumbo (11-dic):** vender webs + automatizaciones a negocios locales. Ver `memoria/SERVICIOS_WEB.md` e informe `reports/Webs y automatizaciones negocios locales.md`. Hoja de captación con 41 centros de estética y fisio de El Ejido. Captación: DM de Instagram desde su cuenta personal + llamada. Siguiente: guion de llamada y demo de web con reservas.
+- **Rumbo confirmado (17-dic):** webs + automatizaciones IA para estética y fisio del Poniente, como paquete cerrado (alta + cuota mensual). Validado en `reports/Modelos de negocio online 2027.md`. Material en repo georgy-servicios1 (`research_notes/youtube/CATALOGO_PRACTICO.md`). Hoja con 41 centros. Captación: DM personalizado con muestra visual + llamada. Primer objetivo: Eva (Santa María del Águila). Corte: 100 DMs + 30 llamadas sin cliente → cambiar de nicho. Alta de autónomo antes de facturar.
 - **Gastos:** el dueño ha perdido >1.000 € en total. Pendiente: lista de suscripciones para cancelar lo que no haga falta.
 
 ## Mantenimiento de la memoria
