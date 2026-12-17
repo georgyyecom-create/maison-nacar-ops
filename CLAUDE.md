@@ -21,6 +21,7 @@ Informe completo: `reports/6DOSE plan para subir a 9.md`. Fabricantes contactado
   - 7: precio firmado + pacto de socios + marca registrada en la OEPM (~294 €).
   - 8: ≥250 cajas cobradas.
   - 9: retención del Club por encima de la media.
+- **Estética:** al dueño **no le gusta el lima/fosforito** (#C6EA5A del brand book). No usarlo como acento. La landing de lista de espera queda aparcada (es pronto).
 - **Reglas de mensaje:**
   - Los colores son estética y ritual; **nunca** asociar cada color a una vitamina.
   - Solo declaraciones de salud autorizadas (Reglamento 432/2012).
