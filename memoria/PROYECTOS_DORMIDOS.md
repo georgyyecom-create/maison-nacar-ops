@@ -17,7 +17,7 @@
 - Investigación: abierto simplificado sumario (art. 159.6, < 60.000 €) y contratos menores; ROLECE obligatorio en simplificados; alta de autónomo 88,64 €/mes. Mediana 3 licitadores y 20,6 % de rebaja. Idea de negocio: radar vertical por suscripción (`servicios/INVESTIGACION_GLOBAL_NEGOCIOS_ONLINE.md`).
 
 ## Visión a largo plazo (19-nov)
-- Las tiendas tipo Zentia sirven para **capitalizarse**. Meta real: **marca propia de suplementación para gente joven** (tipo Grüns, Bloom, AG1), España, con suscripción; fabricante propio, microinfluencers de TikTok, TikTok Shop + Meta + tienda. Cuando haya capital: estudio de viabilidad (AESAN, RD 1487/2009, Reglamento 1924/2006). Informe: `reports/Marca DTC con recurrencia.md`.
+- Las tiendas tipo Zentia sirven para **capitalizarse**. Meta real: **marca propia de suplementación para gente joven, nombre 6DOSE** (el dueño calcula que necesita más de 10.000 € para lanzarla) (tipo Grüns, Bloom, AG1), España, con suscripción; fabricante propio, microinfluencers de TikTok, TikTok Shop + Meta + tienda. Cuando haya capital: estudio de viabilidad (AESAN, RD 1487/2009, Reglamento 1924/2006). Informe: `reports/Marca DTC con recurrencia.md`.
 
 ## Criterios para elegir producto (16-nov)
 Problema real · explicable en 3 s · urgencia real · margen ≥ 20 € por pedido (o recompra) · recurrencia · buena oferta (pack, regalo, suscripción). Candidato aparcado: fuente para gatos + filtros en suscripción.
