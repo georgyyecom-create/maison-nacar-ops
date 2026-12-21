@@ -53,3 +53,18 @@
 - [Glasp: tarifas por idioma](https://glasp.co/posts/ai-data-work-pay-languages)
 - [Paid to Train AI: opiniones](https://paidtotrainai.com/outlier-review)
 - [Para Labs: opiniones](https://parailabs.com/reviews/outlier-ai)
+
+## 7. LinkedIn desde cero (copiar y pegar)
+- **Foto:** de frente, fondo liso y buena luz, sin gafas de sol.
+- **Titular:** Junior Engineer at Geysen Robotics | SolidWorks · AutoCAD · Lantek | Mechanical Engineering student (UAL) | AI evaluation · Spanish native
+- **Acerca de:**
+  > Junior engineer at Geysen Robotics in Almería. I produce manufacturing drawings every day in SolidWorks and AutoCAD and prepare DWG files for laser cutting in Lantek. I also modify and design parts with the engineering team. Mechanical Engineering student at Universidad de Almería (on hold 2026-27), strongest in mechanisms, CAD and technical drawing.
+  > I use AI tools daily (Claude, Claude Code, Gemini) for research, web development and image generation, and always check their answers against real sources. Native Spanish speaker. Open to AI training and evaluation work in Spanish and engineering.
+- **Experiencia:**
+  - Geysen Robotics, con los 3 puntos del CV.
+  - Proyectos de ecommerce e IA, como proyecto personal.
+  - Caddy master.
+- **Educación:** UAL, Grado en Ingeniería Mecánica, 2022–actualidad.
+- **Aptitudes (las 5 primeras):** SolidWorks, AutoCAD, Technical Drawing, Prompt Engineering, Spanish.
+- **Ubicación:** Almería. Ajustes → «Open to work», solo visible para reclutadores.
+- **URL personalizada:** linkedin.com/in/georgy-symonov (o la que esté libre). Después, se añade al CV.
