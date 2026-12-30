@@ -15,10 +15,8 @@
 2. **LinkedIn, igual que el CV.** Resumen para el «Acerca de»:
    > Junior design engineer at Geysen Robotics (SolidWorks, AutoCAD) and Mechanical Engineering student at Universidad de Almería. Native Spanish speaker. I use AI tools (Claude, Claude Code, Gemini) every day for research, web development and image generation, and I always check their output against real sources. Interested in AI training and evaluation projects in Spanish and engineering.
 
-## 3. A qué proyectos apuntarte (en este orden)
-1. **Spanish (Spain): Writer, Evaluator, Generalist.** Es tu mayor ventaja. Media publicada ~25 $/h.
-2. **STEM / Engineering / Physics.** Son los proyectos mejor pagados. Te harán una prueba de la materia en inglés.
-3. **Russian speaking/voice**, si aparece (media ~30 $/h, pero solo los proyectos de voz).
+## 3. A qué proyectos apuntarte
+Ver `PREPARACION_PRUEBAS.md` (30-dic-2026): lista de plataformas comprobadas para España. En Outlier, español de España primero; STEM solo si el proyecto no pide título.
 
 ## 4. La prueba (sin pagar, 30–90 minutos, apto o no apto)
 - **Lee las instrucciones enteras dos veces antes de empezar.** La mayoría suspende por no seguirlas al pie de la letra.
